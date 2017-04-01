@@ -1,0 +1,1 @@
+here is the guide to get started with the game
