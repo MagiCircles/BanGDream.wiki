@@ -39,6 +39,8 @@ Important technical requirements
 
 - When there are multiple tabs, fill the different tabs depending on the grammar that corresponds to that number. Make sure always include the same `%(length)s` (see previous statement).
 
+![](http://i.imgur.com/CrrsJ9D.png)
+
 - DON'T add extra spaces or carriage return at the end or beginning of the sentences.
 
 - You should have the exact same number of `{}` in your translation than in the original sentence.
@@ -51,3 +53,7 @@ Update the site
 ---
 
 **The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, **ask an admin to update the translation**.
+
+***
+
+Thank you so much for helping us with the translation of the website! Many people can't understand English very well, so by doing so, you're helping hundreds of people access the information we provide easily and comfortably. You're awesome ♥︎
