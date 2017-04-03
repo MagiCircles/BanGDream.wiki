@@ -1,6 +1,5 @@
 Thank you so much for your help!
 
-
 ### [Click here to join the group of translators](https://poeditor.com/join/project/h6kGEpdnmM)
 
 We use a tool called POEditor. It's very easy to use!
@@ -19,20 +18,32 @@ How does it work?
 
 - ​You should translate the terms the same way you would talk to a friend in your language about the game. For instance, if you say "Smile" and "idolized" without translating, then you shouldn't translate the terms. If you translate "card" orally, then you should translate.
 
+- If your language uses gendered pronouns (or else, like numeral adjectives, etc.) and you need more context, just ask in the comments. In some cases, we can't tell the exact contest. For example, in the sentence "This {thing} is the best", the `{thing}` could get replaced with any noun. In that case, use a generic translation with multiple words, such as "She/He/They is/are the best!" or "That's him(her)!".
+
 - For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate.
+
+- In some languages, though we use the same term when we say it out loud, it's different in writings because the alphabet is different (katakana in Japanese, different characters in Korean or Russian, etc). Use the writing version. If you're not sure about that, think about how you usually write it when you talk about the game with your friends in your language in text chats.
+
+- If your alphabet is different and you think the logo should be different, [[Contact us]] and we'll make a different logo.
+
+Example:
+
+![](http://i.imgur.com/BPxuN2J.png)
 
 Important technical requirements
 ---
 
-_Any of these mistakes might make the site unusable in your language._
+⚠️ _Any of these mistakes might make the site UNUSABLE in your language._ ⚠️
 
 - Be very careful with the special words such as `%(length)s` or `%(counter)s`. You have to write the **same word** between parentheses, and don't forget the `%` and `s` at the end. If it appears in the original sentence, it has to appear in your translated sentence.
 
 - When there are multiple tabs, fill the different tabs depending on the grammar that corresponds to that number. Make sure always include the same `%(length)s` (see previous statement).
 
-- Don't add extra spaces or carriage return at the end or beginning of the sentences.
+- DON'T add extra spaces or carriage return at the end or beginning of the sentences.
 
 - You should have the exact same number of `{}` in your translation than in the original sentence.
+
+- If you see a word between `{}` (example "Your {thing} has been reported."), make sure you write the exact same word between the `{}`. Example: `この{thing}は報告されています。`. It's not a word, it's a variable name and it will be replaced by another value.
 
 - Use the same punctuation (if there's no `.` at the end, don't add one, if there's one, don't forget it).
 
