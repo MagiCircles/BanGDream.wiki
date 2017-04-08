@@ -244,6 +244,6 @@ I've never really been a mod of an internet community or website before, but I'm
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
 - **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete),*
-- **Community Entertainment** *(organize contests, giveaways, games, etc)
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I want to help the new players understand the game better so they can enjoy it like I do, along with keeping harmony in the community.
