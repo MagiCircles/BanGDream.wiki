@@ -1,36 +1,115 @@
-#### Twitter Communication
+#### Our Managers
 
-*follow the game, tweet/post about game news, tweet/post about the website*
+The leaders of our staff team are here to make sure that the website and its staff team are doing well! They make sure we all get things done together and the website keeps getting new users everyday.
+
+- [Vio](#-vio)
+- [Ambi](#-ambi)
+- [Ally](#-ally)
+- [Eden](#-eden)
+- [Passionate](#-passionate)
+- [Shiny](#-shiny)
+
+#### Our Twitter Community Managers
+
+Bandori Party got you covered with all the game news on Twitter! Thanks to our active team, you know that by following [@BandoriParty on Twitter](https://twitter.com/BandoriParty), you'll never miss anything!
 
 - [Natsushi](#-natsushi)
 - [Vio](#-vio)
 - [Ambi](#-ambi)
 - [triangle](#-triangle)
 
-External Communication (post on reddit/facebook/forums about game news with links to the site)
- 
+#### Our External Community Managers & Promoters
 
-Social Media Support (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...)
+We're also very active on other social media, such as Facebook, reddit and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
  
+- [Vio](#-vio)
+- [Ambi](#-ambi)
+- [Shiny](#-shiny)
 
-Manager (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well)
- 
+# Our "Users Happiness" Social Media Support
 
-Database Maintenance (keep the database up to date with the game, manually enter missing info)
- 
- 
+If you need help with anything regarding our website, we're here for you! You can [[contact us|Contact us]] anytime, we'll do our best to help you! They also maintain [our wiki](http://bandori.party/help/) updated to cover all your questions.
 
-Active Moderation (use the site everyday and report anything inappropriate or invalid)
- 
- 
+Twitter DMS:
 
-Decisive Moderation (go through reported things and edit or delete)
- 
+- [Natsushi](#-natsushi)
+- [Vio](#-vio)
+- [Ambi](#-ambi)
+- [Shiny](#-shiny)
 
-Community Entertainment (organize contests, giveaways, games, etc)
- 
+Emails:
 
+- [Ambi](#-ambi)
+- [Ally](#-ally)
+- [Shiny](#-shiny)
 
+Reddit:
+
+- [Ambi](#-ambi)
+
+Facebook:
+
+- [Vio](#-vio)
+
+#### Database Maintenance
+
+We gather all the game data in one convenient place for you~ Some of our team members extract the assets and data directly from the game, some enter missing info manually. We do our best to publish all the game data as soon as it gets published!
+
+Game extract / API updates
+
+- [triangle](#-triangle)
+
+Manual
+
+- [Natsushi](#-natsushi)
+- [SVKV](#-svkv)
+- [Passionate](#-passionate)
+- [Shiny](#-shiny)
+
+#### Active Moderation
+
+We want all of our users of all ages to have a pleasant a safe stay in our website. That's why our team of moderators use the website everyday and report anything that might be inappropriate or invalid!
+
+- [Draq](#-draq) 
+- [Natsushi](#-natsushi)
+- [SVKV](#-svkv)
+- [Vio](#-vio)
+- [Ambi](#-ambi)
+- [Ally](#-ally)
+- [Passionate](#-passionate)
+- [Shiny](#-shiny)
+
+#### Decisive Moderation
+
+When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
+
+- [Draq](#-draq)
+- [Ambi](#-ambi)
+- [Thug](#-thugolivialivy)
+- [Eden](#-eden)
+- [Shiny](#-shiny)
+
+#### Community Entertainment
+
+We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
+
+- [Draq](#-draq) 
+- [Vio](#-vio)
+- [triangle](#-triangle)
+- [Ally](#-ally)
+- [Eden](#-eden)
+- [Passionate](#-passionate)
+- [Shiny](#-shiny)
+
+#### Graphic Designers / Artists
+
+We have an amazing team of graphic designers who help with all of our websites! We don't have an exhaustive list because it changes very often, but we credit and promote our artists loudly on social media and everywhere we use their beautiful creations.
+
+#### Translators
+
+The website is translated by lots of amazing volunteers! Unfortunately, the tool we use doesn't let us extract the list of contributors, but we're extremely thankful for their contributions to making our website more accessible around the world.
+
+***
 
 # ![](http://www.gravatar.com/avatar/1a7a056ddf943cb14d3212bebbf9874a?s=80&d=%2F%2Fi.schoolido.lu%2Fstatic%2Fkotori.jpg) Draq
 
@@ -48,7 +127,7 @@ Active moderator on School Idol Tomodachi, apart of the Ensemble Festival projec
 
 ##### Roles
 
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
 - **Decisive Moderation** *(go through reported things and edit or delete),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
@@ -71,9 +150,9 @@ UHHHhh, I've been doing graphics since 2012 and evolved since. uhh, I'm an admin
 ##### Roles
 
 - **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** (use the site everyday and report anything inappropriate or invalid)*
+- **Active Moderation** (use the website everyday and report anything inappropriate or invalid)*
 
 BanG Dream is probably going to be one of those long term games for me, so I'm up to date with pretty much everything. I like editing info and being informative and educational so there's that. I'm kinda just here and want everyone to have a good time. :D
 
@@ -94,9 +173,9 @@ I have moderated a few, albeit small Discord servers and worked in team settings
 ##### Roles
 
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid)*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid)*
 
-Help with updating card stats and other mechanics of the game as they are added to the site, Creation of quick guides/infodumps for more indepth mechanics and additions to the game
+Help with updating card stats and other mechanics of the game as they are added to the website, Creation of quick guides/infodumps for more indepth mechanics and additions to the game
 
 # ![](http://www.gravatar.com/avatar/4d437d73288fa6b850bd199189453db8?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2Fvioletzura%2F) Vio
 
@@ -108,7 +187,7 @@ Help with updating card stats and other mechanics of the game as they are added 
 
 ##### Experience
 
-Honestly I wasn't involved much with Bandori's community until the game came out. I was watching the anime and trying to keep track of when the game would come out before becoming involved since the community was actually really small and information wasn't all available. As soon as the game came out however, I become active in the Reddit answering game questions and joining the discord even if I didn't talk alot. I really wanted to get involved in the community and was really happy when this site was announced!
+Honestly I wasn't involved much with Bandori's community until the game came out. I was watching the anime and trying to keep track of when the game would come out before becoming involved since the community was actually really small and information wasn't all available. As soon as the game came out however, I become active in the Reddit answering game questions and joining the discord even if I didn't talk alot. I really wanted to get involved in the community and was really happy when this website was announced!
 
 I used to run forums when I was younger but I really haven't done anything recently outside of school team projects. I adminstrated some deviant art groups as well.
 
@@ -116,9 +195,9 @@ I used to run forums when I was younger but I really haven't done anything recen
 
 - **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
 - **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
-- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the website),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I wouldn't mind doing anything tbh. I can also send art and design as well.
@@ -138,10 +217,10 @@ Got into the game after my friends were talking about Bang Dream, and joined whe
 ##### Roles
 
 - **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
-- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the website),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
 - **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete)*
 
 I don't have many abilities that would be better than someone else, but i can definitely help around when needed. im also a graphic designer so if you need something last minute i can get it done.
@@ -182,12 +261,12 @@ I can also do graphics and things
 
 I verify!
 
-Used to make my own sites!
+Used to make my own websites!
 
 ##### Roles
 
 - **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 Anything that is needed!
@@ -248,13 +327,13 @@ I am still a student, so I have no professional experience with this kind of fie
 
 ##### Roles
 
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
 - **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
-I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? Honestly, I can do everything on the list above, though since I'm not super-famous on social media sites, I'd only be able to manage the official one if I were to do those.
+I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? Honestly, I can do everything on the list above, though since I'm not super-famous on social media websites, I'd only be able to manage the official one if I were to do those.
 
 # ![](http://www.gravatar.com/avatar/056d2bac99b0f9e48c8799d079fda1a6?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2Fshinylyni%2F) Shiny
 
@@ -273,10 +352,10 @@ I've never really been a mod of an internet community or website before, but I'm
 ##### Roles
 
 - **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the website),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the website, ...),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
+- **Active Moderation** *(use the website everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
