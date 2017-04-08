@@ -36,12 +36,14 @@ Twitter DMS:
 - [Vio](#-vio)
 - [Ambi](#-ambi)
 - [Shiny](#-shiny)
+- [Passionate](#-passionate)
 
 Emails:
 
 - [Ambi](#-ambi)
 - [Ally](#-ally)
 - [Shiny](#-shiny)
+- [Passionate](#-passionate)
 
 Reddit:
 
