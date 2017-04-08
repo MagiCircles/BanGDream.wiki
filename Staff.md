@@ -287,9 +287,12 @@ Anything that is needed!
 
 ### Experience
 
-Honestly the Sukutomo community has led me to make so many close friends that I trust and love. Like Ffion, Téa, Ambi, Astin, Summa, Meow, Passionate and Draq. I love and care for them very much and they're always there for me <3 i especially love everyone in this community for being amazing and being themselves. I'm pretty shy IRL, but once I get online, Im reallllllly weird. If you couldn't tell by my posts, I'm pretty damn weird ^_^;
+I am an Active Moderator & Verifier for Sukutomo.
 
-Though I don't really like working with most people IRL (unless their friends or family) I hate working in groups. But on the Internet I can actually get along with people like me. So many people around the world have the same interests as I do, and I find it amazing how I live in Texas and I could be toning to someone from like the UK (FFION), just by sitting  in a chair while I do nothing all day :,) I love people on the Internet (and some in RL) but the Internet is where I come if I'm feeling sad, or if I need someone to talk too.
+A few things I would like to say: 
+Honestly the Sukutomo community has led me to make so many close friends that I trust and love. For Example: Ffion, Téa, Ambi, Astin, Summa, Meow, Passionate and Draq. I love and care for them very much and they're always there for me <3 i especially love everyone in this community for being amazing and being themselves. I'm pretty shy IRL, but once I get online, Im REALLY crazy! I'd also like to thank db0, and everyone who has worked hard to make Sukutomo, and this website possible. <3
+
+I don't really like working with most people IRL (unless they're friends or family). But on the Internet I can actually get along with people like me. Many people around the world have the same interests as I do, and I find it amazing how I live in Texas, and I could be talking to someone from like the UK (AKA: FFION), just by sitting  in a chair while I do nothing all day :,) I love people on the Internet (and some in RL) but the Internet is where I come if I'm feeling sad, or if I need someone to talk too.
 
 ### Roles
 
