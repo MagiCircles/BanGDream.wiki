@@ -26,7 +26,7 @@ We're also very active on other social media, such as Facebook, reddit and vario
 - [Ambi](#-ambi)
 - [Shiny](#-shiny)
 
-# Our "Users Happiness" Social Media Support
+#### Our Users Support Team
 
 If you need help with anything regarding our website, we're here for you! You can [[contact us|Contact us]] anytime, we'll do our best to help you! They also maintain [our wiki](http://bandori.party/help/) updated to cover all your questions.
 
@@ -51,7 +51,7 @@ Facebook:
 
 - [Vio](#-vio)
 
-#### Database Maintenance
+#### Our Database Maintainers
 
 We gather all the game data in one convenient place for you~ Some of our team members extract the assets and data directly from the game, some enter missing info manually. We do our best to publish all the game data as soon as it gets published!
 
@@ -66,7 +66,7 @@ Manual
 - [Passionate](#-passionate)
 - [Shiny](#-shiny)
 
-#### Active Moderation
+#### Our Active Moderators
 
 We want all of our users of all ages to have a pleasant a safe stay in our website. That's why our team of moderators use the website everyday and report anything that might be inappropriate or invalid!
 
@@ -79,7 +79,7 @@ We want all of our users of all ages to have a pleasant a safe stay in our websi
 - [Passionate](#-passionate)
 - [Shiny](#-shiny)
 
-#### Decisive Moderation
+#### Our Decisive Moderators
 
 When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
 
@@ -89,7 +89,7 @@ When something gets reported, our team of decisive moderators will make a decisi
 - [Eden](#-eden)
 - [Shiny](#-shiny)
 
-#### Community Entertainment
+#### Our Community Entertainers
 
 We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
 
@@ -101,11 +101,11 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 - [Passionate](#-passionate)
 - [Shiny](#-shiny)
 
-#### Graphic Designers / Artists
+#### Our Graphic Designers / Artists
 
 We have an amazing team of graphic designers who help with all of our websites! We don't have an exhaustive list because it changes very often, but we credit and promote our artists loudly on social media and everywhere we use their beautiful creations.
 
-#### Translators
+#### Our Translators
 
 The website is translated by lots of amazing volunteers! Unfortunately, the tool we use doesn't let us extract the list of contributors, but we're extremely thankful for their contributions to making our website more accessible around the world.
 
