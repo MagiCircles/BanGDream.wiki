@@ -39,7 +39,7 @@ UHHHhh, I've been doing graphics since 2012 and evolved since. uhh, I'm an admin
 - **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
 - **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** (use the site everyday and report anything inappropriate or invalid)
+- **Active Moderation** (use the site everyday and report anything inappropriate or invalid)*
 
 BanG Dream is probably going to be one of those long term games for me, so I'm up to date with pretty much everything. I like editing info and being informative and educational so there's that. I'm kinda just here and want everyone to have a good time. :D
 
