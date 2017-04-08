@@ -1,6 +1,7 @@
 # The Game
 
 - [[Get started with BanG Dream! Girls Band Party|Home]]
+- [[BanG Dream! Girls Band Party Story Translations](http://saion4718.wixsite.com/translations/bang-dream-gbp)]]
 
 # This website
 
