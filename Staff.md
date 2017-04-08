@@ -327,9 +327,9 @@ I want to help make sure that the website is helpful and to make sure that every
 
 ### Experience
 
-A member of the discord channel, regularly chats and joins in on multi-lives. Well, that was up until I lost my account... ;-; Will probably continue this once I either get my account back or raise another decent account. Not much experience with Bandori outside of this, since this is still a growing game, though I am a member of SIT and is used to how it works.
+A member of the discord channel, regularly chats and joins in on multi-lives. Well, that was up until I lost my account... ;-; Will probably continue this once I either get my account back or raise another decent account. Not much experience with Bandori outside of this, since this is still a growing game, though I am a member of SIT and is used to how it works (plus I have inside info >;3c)...
 
-I am still a student, so I have no professional experience with this kind of field. However, I have experience with working as a moderator in casual online environments (chatrooms) as well as managing the school newspaper (done online). Additionally, I've also partly managed the social media network for my JA company (shared responsibility overall), and have experience working with people there as well. I also set up events for Model UN events at my school, so I guess that could also count as working with people?
+I am still a student, so this is my first time doing things in a professional setting, and I'm excited for it! However, I have experience with working as a moderator/manager in informal enviroments, as well as managing social media accounts through various activities I've done... I'm rather shy, but I love to work with people~
 
 ### Roles
 
@@ -339,7 +339,7 @@ I am still a student, so I have no professional experience with this kind of fie
 - **Active Moderation** *(use the website everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
-I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? Honestly, I can do everything on the list above, though since I'm not super-famous on social media websites, I'd only be able to manage the official one if I were to do those.
+I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? I might be a bit insensitive or blunt, so if I ever hurt anyone, just let me know... Happy to work with you all~
 
 # ![](http://www.gravatar.com/avatar/056d2bac99b0f9e48c8799d079fda1a6?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2Fshinylyni%2F) Shiny
 
