@@ -13,3 +13,4 @@
 
 - [[Translate the website]]
 - [Donate](http://bandori.party/donate/)
+- [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
