@@ -60,7 +60,7 @@ I have moderated a few, albeit small Discord servers and worked in team settings
 ##### Roles
 
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid)*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid)*
 
 Help with updating card stats and other mechanics of the game as they are added to the site, Creation of quick guides/infodumps for more indepth mechanics and additions to the game
 
@@ -80,12 +80,12 @@ I used to run forums when I was younger but I really haven't done anything recen
 
 ##### Roles
 
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
-- **External Communication** * (post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I wouldn't mind doing anything tbh. I can also send art and design as well.
 
@@ -103,11 +103,11 @@ Got into the game after my friends were talking about Bang Dream, and joined whe
 
 ##### Roles
 
-- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
-- **External Communication** * (post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
+- **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete)*
 
 I don't have many abilities that would be better than someone else, but i can definitely help around when needed. im also a graphic designer so if you need something last minute i can get it done.
@@ -130,9 +130,9 @@ I look at the reddit sometimes and am active on discord
 
 ##### Roles
 
-- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
+- **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc),*
+- **Community Entertainment** *(organize contests, giveaways, games, etc),*
 
 I can also do graphics and things
 
@@ -152,9 +152,9 @@ Used to make my own sites!
 
 ##### Roles
 
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 Anything that is needed!
 
@@ -192,9 +192,9 @@ About two years ago I was the only active mod on the Reddit for Honorbound. The 
 
 ##### Roles
 
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
 - **Decisive Moderation** *(go through reported things and edit or delete),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I want to help make sure that the website is helpful and to make sure that everyone can enjoy the game and community as much as I have.
 
@@ -214,11 +214,11 @@ I am still a student, so I have no professional experience with this kind of fie
 
 ##### Roles
 
-- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? Honestly, I can do everything on the list above, though since I'm not super-famous on social media sites, I'd only be able to manage the official one if I were to do those.
 
@@ -238,12 +238,12 @@ I've never really been a mod of an internet community or website before, but I'm
 
 ##### Roles
 
-- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Manager** *(know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
 - **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
-- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
-- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
+- **Active Moderation** *(use the site everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete),*
-- **Community Entertainment** * (organize contests, giveaways, games, etc)
+- **Community Entertainment** *(organize contests, giveaways, games, etc)
 
 I want to help the new players understand the game better so they can enjoy it like I do, along with keeping harmony in the community.
