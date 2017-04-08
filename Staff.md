@@ -103,6 +103,12 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 - [Passionate](#-passionate)
 - [Shiny](#-shiny)
 
+#### Our Developer, Maintainer and Financial Manager
+
+The website has been developed and is currently maintained by [db0](#-db0), who also takes care of funding the servers, supported by community donations.
+
+- [db0](#-db0)
+
 #### Our Graphic Designers / Artists
 
 We have an amazing team of graphic designers who help with all of our websites! We don't have an exhaustive list because it changes very often, but we credit and promote our artists loudly on social media and everywhere we use their beautiful creations.
@@ -110,12 +116,6 @@ We have an amazing team of graphic designers who help with all of our websites! 
 #### Our Translators
 
 The website is translated by lots of amazing volunteers! Unfortunately, the tool we use doesn't let us extract the list of contributors, but we're extremely thankful for their contributions to making our website more accessible around the world.
-
-#### Our Developer, Maintainer and Financial Manager
-
-The website has been developed and is currently maintained by [db0](#-db0), who also takes care of funding the servers, supported by community donations.
-
-- [db0](#-db0)
 
 ***
 
