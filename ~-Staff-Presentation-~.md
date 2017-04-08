@@ -1,8 +1,9 @@
 # ![](http://www.gravatar.com/avatar/1a7a056ddf943cb14d3212bebbf9874a?s=80&d=%2F%2Fi.schoolido.lu%2Fstatic%2Fkotori.jpg) Draq
 
 - She/her
-- @iwamineshoe on Twitter
-- [Profile]()
+- Discord: canadiandraqula
+- Twitter: @iwamineshoe on Twitter
+- Bandori Party: ??
 - ⏰ MST *Available at all hours on weekends. On weekdays, 4:30 PM*
 
 ##### Experience
@@ -45,7 +46,9 @@ BanG Dream is probably going to be one of those long term games for me, so I'm u
 # ![](http://www.gravatar.com/avatar/a37be14d7afc5801d2b58daaf141eb08?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) SVKV
 
 - He/him
+- Discord: SVKV
 - Twitter: sv_kv
+- Bandori Party: [SVKV](http://bandori.party/user/SVKV/)
 - ⏰ EST *(Available: All week, Noon-ish until 1AM EST, Subject to change as i'm job hunting currently)*
 
 ##### Experience
@@ -114,6 +117,7 @@ I don't have many abilities that would be better than someone else, but i can de
 - He/him
 - Discord: 彰子#9036
 - Twitter: n_triangle_dev
+- Bandori Party: [triangle](http://bandori.party/user/triangle/)
 - ⏰ PST *Available: PST normie hours on weekends, probably weekdays too if you ping me*
 
 ##### Experience
@@ -223,6 +227,7 @@ I'm willing to do anything as long as I have the time/ability to do so - which m
 - He/him
 - Discord: ShinyLyni
 - Twitter: @ShinyLyni
+- Bandori Party: [ShinyLyni](http://bandori.party/user/ShinyLyni/)
 - ⏰ Austin, TX *Available: MWF - 3pm-1am TTH - 12pm-1am Sat - 12pm-5pm, 8pm-1am Sun - 12pm-1am*
 
 ##### Experience
