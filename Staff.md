@@ -1,4 +1,4 @@
-#### Our Managers
+## Our Managers
 
 The leaders of our staff team are here to make sure that the website and its staff team are doing well! They make sure we all get things done together and the website keeps getting new users everyday.
 
