@@ -243,11 +243,9 @@ I don't have many abilities that would be better than someone else, but i can de
 
 ### Experience
 
-I look at the reddit sometimes and am active on discord
+I'm pretty good at programming, I guess.
 
-- going into my 3rd year of uni soon
-- lots of programming experience (mostly centered in the Mac/iOS world, but extends to command-line things too)
-- I have a laissez-faire approach to moderation (read: I don't do anything)
+![](https://cdn.discordapp.com/emojis/258805026477047808.png)
 
 ### Roles
 
