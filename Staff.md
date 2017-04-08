@@ -327,7 +327,7 @@ I want to help make sure that the website is helpful and to make sure that every
 
 ### Experience
 
-A member of the discord channel, regularly chats and joins in on multi-lives. Well, that was up until I lost my account... ;-; Will probably continue this once I either get my account back or raise another decent account. Not much experience with Bandori outside of this, since this is still a growing game, though I am a member of SIT and is used to how it works (plus I have inside info >;3c)...
+I'm member of the discord channel, and regularly chats and joins in on multi-lives. Well, that was up until I lost my account... ;-; Will probably continue this once I either get my account back or raise another decent account. Not much experience with Bandori outside of this, since this is still a growing game, though I am a member of SIT and is used to how it works (plus I have inside info... >;3c).
 
 I am still a student, so this is my first time doing things in a professional setting, and I'm excited for it! However, I have experience with working as a moderator/manager in informal enviroments, as well as managing social media accounts through various activities I've done... I'm rather shy, but I love to work with people~
 
