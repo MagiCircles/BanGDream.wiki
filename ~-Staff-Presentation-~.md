@@ -2,13 +2,8 @@
 
 - She/her
 - @iwamineshoe on Twitter
+- [Profile]()
 - ⏰ MST *Available at all hours on weekends. On weekdays, 4:30 PM*
-
-##### Roles
-
-- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
-- **Decisive Moderation** *(go through reported things and edit or delete),*
-- **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 ##### Experience
 
@@ -16,4 +11,234 @@ I don't have much experience with the game's community and the only person I rea
 
 Active moderator on School Idol Tomodachi, apart of the Ensemble Festival project.
 
+##### Roles
+
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Decisive Moderation** *(go through reported things and edit or delete),*
+- **Community Entertainment** *(organize contests, giveaways, games, etc)*
+
 I just want everyone to enjoy and have fun with the game as much as I have been. I anticipate the coming of the website!
+
+# ![](http://www.gravatar.com/avatar/a86e44c4fcce608ae8e5e0ded20ae73a?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2FKudossko%2F) Natsushi
+
+- She/her
+- Discord: natsushi #6873
+- Twitter: @Kudossko
+- Bandori Party: [Kudossko](http://bandori.party/user/Kudossko/)
+- ⏰ PST *Available Weekdays: 4pm to 10pm. Weekends: It kinda depends on what I plan on doing, but it's usually all day*
+
+##### Experience
+
+I haven't gotten into much of the community... But!!! it seems really nice, from what I've seen!! I've been playing since it came out, and have gathered quite a bit of knowledge to get through the game without needing help!! I just like sharing knowledge!
+
+UHHHhh, I've been doing graphics since 2012 and evolved since. uhh, I'm an admin on the IDOLiSH7 wikia???? I'm not sure what else to say..
+
+##### Roles
+
+- **Twitter Communication** *(follow the game, tweet/post about game news, tweet/post about the website),*
+- **Social Media Support** *(reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
+- **Active Moderation** (use the site everyday and report anything inappropriate or invalid)
+
+BanG Dream is probably going to be one of those long term games for me, so I'm up to date with pretty much everything. I like editing info and being informative and educational so there's that. I'm kinda just here and want everyone to have a good time. :D
+
+# ![](http://www.gravatar.com/avatar/a37be14d7afc5801d2b58daaf141eb08?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) SVKV
+
+- He/him
+- Twitter: sv_kv
+- ⏰ EST *(Available: All week, Noon-ish until 1AM EST, Subject to change as i'm job hunting currently)*
+
+##### Experience
+
+I have been very active in the GBP community, hosting many multiplayer lobbies in the Reddit BanG Dream Discord, Helping new players, theory crafting mechanics related to events, team building, and best song usage, as well as putting together a fully detailed card list for the game just days after launch. Through all of this I seem to have become a very well known name in the community, at the least in the Reddit/Discord/Tumblr sides of it.
+
+I have moderated a few, albeit small Discord servers and worked in team settings throughout 2 years in a app development class
+
+##### Roles
+
+- **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid)*
+
+Help with updating card stats and other mechanics of the game as they are added to the site, Creation of quick guides/infodumps for more indepth mechanics and additions to the game
+
+# ![](http://www.gravatar.com/avatar/4d437d73288fa6b850bd199189453db8?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2Fvioletzura%2F) Vio
+
+- She/her
+- Discord: @violetr#7525
+- Twitter: @violetzura
+- Bandori Party: [violetR](http://bandori.party/user/violetR/)
+- ⏰ Oklahoma City / CST *Available: Usually after 5pm til about 2am*
+
+##### Experience
+
+Honestly I wasn't involved much with Bandori's community until the game came out. I was watching the anime and trying to keep track of when the game would come out before becoming involved since the community was actually really small and information wasn't all available. As soon as the game came out however, I become active in the Reddit answering game questions and joining the discord even if I didn't talk alot. I really wanted to get involved in the community and was really happy when this site was announced!
+
+I used to run forums when I was younger but I really haven't done anything recently outside of school team projects. I adminstrated some deviant art groups as well.
+
+##### Roles
+
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
+- **External Communication** * (post on reddit/facebook/forums about game news with links to the site),*
+- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+
+I wouldn't mind doing anything tbh. I can also send art and design as well.
+
+# ![](http://www.gravatar.com/avatar/57469085565a3ee4b93bd8f503375715?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) Ambi
+
+- She/her
+- Discord: AmbiBambi
+- Twitter: AmbiBamiiii
+- Bandori Party: [AmbiBambi](http://bandori.party/user/AmbiBambi/)
+- ⏰ EST *Available: Everyday 05:00-22:00*
+
+##### Experience
+
+Got into the game after my friends were talking about Bang Dream, and joined when db0 said she was looking for staff. hopefully will be a casual player once i get a good starter account with best girl.
+
+##### Roles
+
+- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
+- **External Communication** * (post on reddit/facebook/forums about game news with links to the site),*
+- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
+- **Decisive Moderation** *(go through reported things and edit or delete)*
+
+I don't have many abilities that would be better than someone else, but i can definitely help around when needed. im also a graphic designer so if you need something last minute i can get it done.
+
+# ![](http://www.gravatar.com/avatar/a8bf3235b1549b43bd6a1219c2c97026?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) triangle
+
+- He/him
+- Discord: 彰子#9036
+- Twitter: n_triangle_dev
+- ⏰ PST *Available: PST normie hours on weekends, probably weekdays too if you ping me*
+
+##### Experience
+
+I look at the reddit sometimes and am active on discord
+
+- going into my 3rd year of uni soon
+- lots of programming experience (mostly centered in the Mac/iOS world, but extends to command-line things too)
+- I have a laissez-faire approach to moderation (read: I don't do anything)
+
+##### Roles
+
+- **Twitter Communication** * (follow the game, tweet/post about game news, tweet/post about the website),*
+- **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc),*
+
+I can also do graphics and things
+
+# ![](http://www.gravatar.com/avatar/5bcf6ffdf37ba4cacf22b41d52cadd5f?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) Ally
+
+- She/her
+- Discord: Allytria
+- Twitter: Allytria_SIG
+- Bandori Party: [Allytria](http://bandori.party/user/Allytria/)
+- ⏰ EST *Available: Weekends*
+
+##### Experience
+
+I verify!
+
+Used to make my own sites!
+
+##### Roles
+
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+
+Anything that is needed!
+
+# ![](http://www.gravatar.com/avatar/954e5cb89eddd804b6c8c4fb78930d54?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2FItsLivy36%2F) Thug/Olivia/Livy
+
+- She/her
+- Discord: Thugisa
+- Twitter: ItsLivy36
+- Bandori Party: [Thugisa](http://bandori.party/user/Thugisa/)
+- ⏰ Texassss yeehaw bois (UTC) *Available: Most days / mostly weekends*
+
+##### Experience
+
+Honestly the Sukutomo community has led me to make so many close friends that I trust and love. Like Ffion, Téa, Ambi, Astin, Summa, Meow, Passionate and Draq. I love and care for them very much and they're always there for me <3 i especially love everyone in this community for being amazing and being themselves. I'm pretty shy IRL, but once I get online, Im reallllllly weird. If you couldn't tell by my posts, I'm pretty damn weird ^_^;
+
+Though I don't really like working with most people IRL (unless their friends or family) I hate working in groups. But on the Internet I can actually get along with people like me. So many people around the world have the same interests as I do, and I find it amazing how I live in Texas and I could be toning to someone from like the UK (FFION), just by sitting  in a chair while I do nothing all day :,) I love people on the Internet (and some in RL) but the Internet is where I come if I'm feeling sad, or if I need someone to talk too.
+
+##### Roles
+
+- **Decisive Moderation** *(go through reported things and edit or delete)*
+
+# ![]() Eden
+
+- He/him
+- Discord: Magical Girl Eden
+- Twitter: Aldog2k14
+- Bandori Party: ?
+- ⏰ EST *Available: On weekdays I get home at about 10pm. My weekends are usually open, except for late Sunday afternoon.*
+
+##### Experience
+
+So far I haven't had any problems with the community and I've enjoyed interacting. There've been a decent number of conversations I've had that I liked.
+
+About two years ago I was the only active mod on the Reddit for Honorbound. The community was great until it died when people just stopped coming and playing the game.
+
+##### Roles
+
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Decisive Moderation** *(go through reported things and edit or delete),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+
+I want to help make sure that the website is helpful and to make sure that everyone can enjoy the game and community as much as I have.
+
+# ![](http://www.gravatar.com/avatar/98ecfeb0a0c566d5ce6f2d8e18be15e2?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) Passionate
+
+- He/him
+- Discord: Passionate
+- Twitter: PassionateSIT
+- Bandori Party: [Passionate](http://bandori.party/user/Passionate/)
+- ⏰ Calgary (MST, with daylight savings) *Available: Usually between 4:30 - 11:30 PM on weekdays, and 8:00 AM - 11:30 PM on weekends. However, on Tuesday/Thursday/Friday, will not be available between 7:30 - 9:30 PM (will be available at these times from mid-May and on), and on Sundays, will not be available between 11:00 AM - 3:00 PM.*
+
+##### Experience
+
+A member of the discord channel, regularly chats and joins in on multi-lives. Well, that was up until I lost my account... ;-; Will probably continue this once I either get my account back or raise another decent account. Not much experience with Bandori outside of this, since this is still a growing game, though I am a member of SIT and is used to how it works.
+
+I am still a student, so I have no professional experience with this kind of field. However, I have experience with working as a moderator in casual online environments (chatrooms) as well as managing the school newspaper (done online). Additionally, I've also partly managed the social media network for my JA company (shared responsibility overall), and have experience working with people there as well. I also set up events for Model UN events at my school, so I guess that could also count as working with people?
+
+##### Roles
+
+- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid), Decisive Moderation (go through reported things and edit or delete),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc)*
+
+I'm willing to do anything as long as I have the time/ability to do so - which might be lacking once this week ends, as I will be back to school, and will probably be a lot busier... However, my schedule loosens up considerably after April, so I'll have more time to do things after then. I've also been told I'm a quick learner, so I'll probably be able to do anything (as long as it's not super-complicated) once I'm taught how to do it? Honestly, I can do everything on the list above, though since I'm not super-famous on social media sites, I'd only be able to manage the official one if I were to do those.
+
+# ![](http://www.gravatar.com/avatar/056d2bac99b0f9e48c8799d079fda1a6?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2Fshinylyni%2F) Shiny
+
+- He/him
+- Discord: ShinyLyni
+- Twitter: @ShinyLyni
+- ⏰ Austin, TX *Available: MWF - 3pm-1am TTH - 12pm-1am Sat - 12pm-5pm, 8pm-1am Sun - 12pm-1am*
+
+##### Experience
+
+I've done some giveaways and sometimes post on the reddit regarding meta and teambuilding and stuff, that's about it
+
+I've never really been a mod of an internet community or website before, but I'm close friends with all the mods of a Pokemon community and I had a chat RP group I was the main admin for; I mainly dealt with organization and planning to be honest
+
+##### Roles
+
+- **Manager** * (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well),*
+- **External Communication** *(post on reddit/facebook/forums about game news with links to the site),*
+- **Social Media Support** * (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...),*
+- **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
+- **Active Moderation** * (use the site everyday and report anything inappropriate or invalid),*
+- **Decisive Moderation** *(go through reported things and edit or delete),*
+- **Community Entertainment** * (organize contests, giveaways, games, etc)
+
+I want to help the new players understand the game better so they can enjoy it like I do, along with keeping harmony in the community.
