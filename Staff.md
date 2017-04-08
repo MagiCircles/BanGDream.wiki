@@ -111,6 +111,12 @@ We have an amazing team of graphic designers who help with all of our websites! 
 
 The website is translated by lots of amazing volunteers! Unfortunately, the tool we use doesn't let us extract the list of contributors, but we're extremely thankful for their contributions to making our website more accessible around the world.
 
+#### Our Developer, Maintainer and Financial Manager
+
+The website has been developed and is currently maintained by [db0](#-db0), who also takes care of funding the servers, supported by community donations.
+
+- [db0](#-db0)
+
 ***
 
 # ![](http://www.gravatar.com/avatar/1a7a056ddf943cb14d3212bebbf9874a?s=80&d=%2F%2Fi.schoolido.lu%2Fstatic%2Fkotori.jpg) Draq
@@ -362,3 +368,22 @@ I've never really been a mod of an internet community or website before, but I'm
 - **Community Entertainment** *(organize contests, giveaways, games, etc)*
 
 I want to help the new players understand the game better so they can enjoy it like I do, along with keeping harmony in the community.
+
+# ![](http://www.gravatar.com/avatar/8e731f8661ed8a4549e5445ccffe388a?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) db0
+
+- any pronoun
+- Discord: db0
+- Twitter: @db0company
+- Bandori Party: [db0](http://bandori.party/user/db0/)
+- ⏰ Singapore, UTC+08:00 *Available: weekdays 6pm-8pm, weekends vary*
+
+##### Experience
+
+- Web + Mobile development / Community Management / Social Media / Fundraising.
+- My resume: http://db0.company/resume/
+- My portfolio: http://db0.company/projects/
+
+##### Roles
+
+- **Developer** *(develops and maintain the site, fix bugs, add features)*,
+- **Finances Manager** *(pays for the server, raises funds to cover expenses, send rewards to donators)*
