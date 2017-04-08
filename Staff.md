@@ -147,13 +147,13 @@ I just want everyone to enjoy and have fun with the game as much as I have been.
 - Discord: natsushi #6873
 - Twitter: @Kudossko
 - Bandori Party: [Kudossko](http://bandori.party/user/Kudossko/)
-- ⏰ PST *Available Weekdays: 4pm to 10pm. Weekends: It kinda depends on what I plan on doing, but it's usually all day*
+- ⏰ PST *I'm kinda just off and on. Just contact me whenever and I will be able to contact you within 24 hours. Unless something happened to me then maybe wait a week or so.*
 
 ### Experience
 
-I haven't gotten into much of the community... But!!! it seems really nice, from what I've seen!! I've been playing since it came out, and have gathered quite a bit of knowledge to get through the game without needing help!! I just like sharing knowledge!
+I haven't experienced too much of the community... But!!! it seems really nice, from what I've seen!! I've been playing since BanG Dream came out, well, a week after it came out since I was a bit skeptical about adding another mobage to my phone. sorrymasen my 32gb phone. I know quite a bit of the game, so I can probably help with any technical difficulties you have!
 
-UHHHhh, I've been doing graphics since 2012 and evolved since. uhh, I'm an admin on the IDOLiSH7 wikia???? I'm not sure what else to say..
+I'm just your local (meme) graphic artist that manga colors. I've been doing gfx since 2012 and just, gained more experience as time went on. It's my only talent, without it I am nothing. LOL it's just a small hobby I like to do, nothing much to it. Manga coloring is the same, but I do manga coloring more than graphics.
 
 ### Roles
 
@@ -162,7 +162,7 @@ UHHHhh, I've been doing graphics since 2012 and evolved since. uhh, I'm an admin
 - **Database Maintenance** *(keep the database up to date with the game, manually enter missing info),*
 - **Active Moderation** (use the website everyday and report anything inappropriate or invalid)*
 
-BanG Dream is probably going to be one of those long term games for me, so I'm up to date with pretty much everything. I like editing info and being informative and educational so there's that. I'm kinda just here and want everyone to have a good time. :D
+BanG Dream is probably going to be one of those long term games for me, so I'm up to date with pretty much everything. I like editing info and being informative and educational so there's that. I'm kinda just here and want everyone to have a good time. (๑•̀ㅂ•́)و✧
 
 # ![](http://www.gravatar.com/avatar/a37be14d7afc5801d2b58daaf141eb08?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) SVKV
 
