@@ -1,3 +1,34 @@
+#### Twitter Communication
+
+*follow the game, tweet/post about game news, tweet/post about the website*
+
+- [Natsushi](#Natsushi)
+
+External Communication (post on reddit/facebook/forums about game news with links to the site)
+ 
+
+Social Media Support (reply to messages on Twitter/Facebook/Reddit/Email/etc: questions about the game, questions about the site, ...)
+ 
+
+Manager (know everybody's job in the staff team, follow what we are doing, coordinate special events, make sure everybody is happy and doing well)
+ 
+
+Database Maintenance (keep the database up to date with the game, manually enter missing info)
+ 
+ 
+
+Active Moderation (use the site everyday and report anything inappropriate or invalid)
+ 
+ 
+
+Decisive Moderation (go through reported things and edit or delete)
+ 
+
+Community Entertainment (organize contests, giveaways, games, etc)
+ 
+
+
+
 # ![](http://www.gravatar.com/avatar/1a7a056ddf943cb14d3212bebbf9874a?s=80&d=%2F%2Fi.schoolido.lu%2Fstatic%2Fkotori.jpg) Draq
 
 - She/her
