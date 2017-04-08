@@ -348,14 +348,13 @@ I'm willing to do anything as long as I have the time/ability to do so - which m
 - He/him
 - Discord: ShinyLyni
 - Twitter: @ShinyLyni
+- Tumblr: shinylyni
 - Bandori Party: [ShinyLyni](http://bandori.party/user/ShinyLyni/)
 - ⏰ Austin, TX *Available: MWF - 3pm-1am TTH - 12pm-1am Sat - 12pm-5pm, 8pm-1am Sun - 12pm-1am*
 
 ### Experience
 
-I've done some giveaways and sometimes post on the reddit regarding meta and teambuilding and stuff, that's about it
-
-I've never really been a mod of an internet community or website before, but I'm close friends with all the mods of a Pokemon community and I had a chat RP group I was the main admin for; I mainly dealt with organization and planning to be honest
+I've done some giveaways and sometimes post on the reddit regarding meta and teambuilding and stuff, but otherwise I've never really been a mod of an internet community or website before, but I'm close friends with all the mods of a Pokemon community and I had a chat RP group I was the main admin for; I mainly dealt with organization and planning to be honest
 
 ### Roles
 
