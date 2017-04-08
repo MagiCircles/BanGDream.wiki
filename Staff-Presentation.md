@@ -2,7 +2,10 @@
 
 *follow the game, tweet/post about game news, tweet/post about the website*
 
-- [Natsushi](#Natsushi)
+- [Natsushi](#-natsushi)
+- [Vio](#-vio)
+- [Ambi](#-ambi)
+- [triangle](#-triangle)
 
 External Communication (post on reddit/facebook/forums about game news with links to the site)
  
