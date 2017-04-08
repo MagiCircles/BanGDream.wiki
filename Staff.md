@@ -220,7 +220,7 @@ I wouldn't mind doing anything tbh. I can also send art and design as well.
 
 ### Experience
 
-Got into the game after my friends were talking about Bang Dream, and joined when db0 said she was looking for staff. hopefully will be a casual player once i get a good starter account with best girl.
+I don't have anything outstanding work experience, but I don't mind helping anyone when they need it and give my two cents. I'm also a staff member on School Idol Tomodachi, and my roles for Sukutomo and here are similar. Likes to tinker with digital media and graphic design. 
 
 ### Roles
 
@@ -231,7 +231,7 @@ Got into the game after my friends were talking about Bang Dream, and joined whe
 - **Active Moderation** *(use the website everyday and report anything inappropriate or invalid),*
 - **Decisive Moderation** *(go through reported things and edit or delete)*
 
-I don't have many abilities that would be better than someone else, but i can definitely help around when needed. im also a graphic designer so if you need something last minute i can get it done.
+I'm really excited to see the game takeoff :) I hope to be a casual player as soon as I get a good account. Have fun!
 
 # ![](http://www.gravatar.com/avatar/a8bf3235b1549b43bd6a1219c2c97026?s=80&d=http%3A%2F%2Fi.bandori.party%2Fstatic%2Fimg%2Favatar.png) triangle
 
