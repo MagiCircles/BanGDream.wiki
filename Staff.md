@@ -2,29 +2,29 @@
 
 The leaders of our staff team are here to make sure that the website and its staff team are doing well! They make sure we all get things done together and the website keeps getting new users everyday.
 
-- [Vio](#-vio)
-- [Ambi](#-ambi)
-- [Ally](#-ally)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Ally](#-http-www-gravatar-com-avatar-5bcf6ffdf37ba4cacf22b41d52cadd5f-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ally)
 - [Eden](#-eden)
-- [Passionate](#-passionate)
-- [Shiny](#-shiny)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Twitter Community Managers
 
 Bandori Party got you covered with all the game news on Twitter! Thanks to our active team, you know that by following [@BandoriParty on Twitter](https://twitter.com/BandoriParty), you'll never miss anything!
 
-- [Natsushi](#-natsushi)
-- [Vio](#-vio)
-- [Ambi](#-ambi)
-- [triangle](#-triangle)
+- [Natsushi](#-http-www-gravatar-com-avatar-a86e44c4fcce608ae8e5e0ded20ae73a-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fkudossko-2f-natsushi)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [triangle](#-http-www-gravatar-com-avatar-a8bf3235b1549b43bd6a1219c2c97026-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-triangle)
 
 ## Our External Community Managers & Promoters
 
 We're also very active on other social media, such as Facebook, reddit and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
 
-- [Vio](#-vio)
-- [Ambi](#-ambi)
-- [Shiny](#-shiny)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Users Support Team
 
@@ -32,26 +32,26 @@ If you need help with anything regarding our website, we're here for you! You ca
 
 Twitter DMS:
 
-- [Natsushi](#-natsushi)
-- [Vio](#-vio)
-- [Ambi](#-ambi)
-- [Shiny](#-shiny)
-- [Passionate](#-passionate)
+- [Natsushi](#-http-www-gravatar-com-avatar-a86e44c4fcce608ae8e5e0ded20ae73a-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fkudossko-2f-natsushi)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
 
 Emails:
 
-- [Ambi](#-ambi)
-- [Ally](#-ally)
-- [Shiny](#-shiny)
-- [Passionate](#-passionate)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Ally](#-http-www-gravatar-com-avatar-5bcf6ffdf37ba4cacf22b41d52cadd5f-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ally)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
 
 Reddit:
 
-- [Ambi](#-ambi)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
 
 Facebook:
 
-- [Vio](#-vio)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
 
 ## Our Database Maintainers
 
@@ -59,55 +59,55 @@ We gather all the game data in one convenient place for you~ Some of our team me
 
 Game extract / API updates
 
-- [triangle](#-triangle)
+- [triangle](#-http-www-gravatar-com-avatar-a8bf3235b1549b43bd6a1219c2c97026-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-triangle)
 
 Manual
 
-- [Natsushi](#-natsushi)
-- [SVKV](#-svkv)
-- [Passionate](#-passionate)
-- [Shiny](#-shiny)
+- [Natsushi](#-http-www-gravatar-com-avatar-a86e44c4fcce608ae8e5e0ded20ae73a-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fkudossko-2f-natsushi)
+- [SVKV](#-http-www-gravatar-com-avatar-a37be14d7afc5801d2b58daaf141eb08-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-svkv)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Active Moderators
 
 We want all of our users of all ages to have a pleasant a safe stay in our website. That's why our team of moderators use the website everyday and report anything that might be inappropriate or invalid!
 
-- [Draq](#-draq)
-- [Natsushi](#-natsushi)
-- [SVKV](#-svkv)
-- [Vio](#-vio)
-- [Ambi](#-ambi)
-- [Ally](#-ally)
-- [Passionate](#-passionate)
-- [Shiny](#-shiny)
+- [Draq](#-http-www-gravatar-com-avatar-1a7a056ddf943cb14d3212bebbf9874a-s-80-d-2f-2fi-schoolido-lu-2fstatic-2fkotori-jpg-draq)
+- [Natsushi](#-http-www-gravatar-com-avatar-a86e44c4fcce608ae8e5e0ded20ae73a-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fkudossko-2f-natsushi)
+- [SVKV](#-http-www-gravatar-com-avatar-a37be14d7afc5801d2b58daaf141eb08-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-svkv)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Ally](#-http-www-gravatar-com-avatar-5bcf6ffdf37ba4cacf22b41d52cadd5f-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ally)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Decisive Moderators
 
 When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
 
-- [Draq](#-draq)
-- [Ambi](#-ambi)
-- [Thug](#-thugolivialivy)
+- [Draq](#-http-www-gravatar-com-avatar-1a7a056ddf943cb14d3212bebbf9874a-s-80-d-2f-2fi-schoolido-lu-2fstatic-2fkotori-jpg-draq)
+- [Ambi](#-http-www-gravatar-com-avatar-57469085565a3ee4b93bd8f503375715-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ambi)
+- [Thug](#-http-www-gravatar-com-avatar-954e5cb89eddd804b6c8c4fb78930d54-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fitslivy36-2f-thug-olivia-livy)
 - [Eden](#-eden)
-- [Shiny](#-shiny)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Community Entertainers
 
 We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
 
-- [Draq](#-draq)
-- [Vio](#-vio)
-- [triangle](#-triangle)
-- [Ally](#-ally)
+- [Draq](#-http-www-gravatar-com-avatar-1a7a056ddf943cb14d3212bebbf9874a-s-80-d-2f-2fi-schoolido-lu-2fstatic-2fkotori-jpg-draq)
+- [Vio](#-http-www-gravatar-com-avatar-4d437d73288fa6b850bd199189453db8-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fvioletzura-2f-vio)
+- [triangle](#-http-www-gravatar-com-avatar-a8bf3235b1549b43bd6a1219c2c97026-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-triangle)
+- [Ally](#-http-www-gravatar-com-avatar-5bcf6ffdf37ba4cacf22b41d52cadd5f-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-ally)
 - [Eden](#-eden)
-- [Passionate](#-passionate)
-- [Shiny](#-shiny)
+- [Passionate](#-http-www-gravatar-com-avatar-98ecfeb0a0c566d5ce6f2d8e18be15e2-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-passionate)
+- [Shiny](#-http-www-gravatar-com-avatar-056d2bac99b0f9e48c8799d079fda1a6-s-80-d-http-3a-2f-2fbandori-party-2ftwitter_avatar-2fshinylyni-2f-shiny)
 
 ## Our Developer, Maintainer and Financial Manager
 
-The website has been developed and is currently maintained by [db0](#-db0), who also takes care of funding the servers, supported by community donations.
+The website has been developed and is currently maintained by [db0](#-http-www-gravatar-com-avatar-8e731f8661ed8a4549e5445ccffe388a-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-db0), who also takes care of funding the servers, supported by community donations.
 
-- [db0](#-db0)
+- [db0](#-http-www-gravatar-com-avatar-8e731f8661ed8a4549e5445ccffe388a-s-80-d-http-3a-2f-2fi-bandori-party-2fstatic-2fimg-2favatar-png-db0)
 
 ## Our Graphic Designers / Artists
 
