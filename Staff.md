@@ -292,7 +292,7 @@ I am an Active Moderator & Verifier for Sukutomo.
 A few things I would like to say: 
 Honestly the Sukutomo community has led me to make so many close friends that I trust and love. For Example: Ffion, Téa, Ambi, Astin, Summa, Meow, Passionate and Draq. I love and care for them very much and they're always there for me <3 I especially love everyone in this community for being amazing and being themselves. I'm pretty shy IRL, but once I get online, Im REALLY crazy! I'd also like to thank db0, and everyone who has worked hard to make Sukutomo, and this website possible. <3
 
-I don't really like working with most people IRL (unless they're friends or family). But on the Internet I can actually get along with people like me. Many people around the world have the same interests as I do, and I find it amazing how I live in Texas, and I could be talking to someone from like the UK (AKA: FFION), just by sitting  in a chair while I do nothing all day :,) I love people on the Internet (and some in RL) but the Internet is where I come if I'm feeling sad, I need to be cheered up, or if I need someone to talk too. 
+I don't really like working with most people IRL (unless they're friends or family). But on the Internet I can actually get along with people like me. Many people around the world have the same interests as I do, and I find it amazing how I live in Texas, and I could be talking to someone from like the UK (AKA: FFION), just by sitting  in a chair while I do nothing all day :,) I love people on the Internet (and some in RL) but the Internet is where I come if I'm feeling sad, I need to be cheered up, or if I need someone to talk too. "Married" to [Passionate](http://bandori.party/user/Passionate/) <3
 
 ### Roles
 
