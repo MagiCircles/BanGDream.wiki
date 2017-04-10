@@ -6,6 +6,7 @@
 # This website
 
 - [[How to change your profile picture?|Avatar]]
+- [[How to use a different profile picture for each different site?|Different Avatars]]
 - [[How to add your location on the map?|Add your location on the map]]
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How to recover my password, username or email?|Recover your password, username or email]]
