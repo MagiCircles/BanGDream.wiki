@@ -277,7 +277,7 @@ Used to make my own websites!
 
 Anything that is needed!
 
-# ![](http://www.gravatar.com/avatar/954e5cb89eddd804b6c8c4fb78930d54?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2FItsLivy36%2F) Thug/Olivia/Livy
+# ![](http://www.gravatar.com/avatar/954e5cb89eddd804b6c8c4fb78930d54?s=80&d=http%3A%2F%2Fbandori.party%2Ftwitter_avatar%2FItsLivy36%2F) Thug
 
 - She/her
 - Discord: Thugisa
