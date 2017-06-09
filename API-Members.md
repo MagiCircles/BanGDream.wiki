@@ -23,6 +23,34 @@
 `GET http://bandori.party/api/members/`
 
 **Response:** Paginated array of member objects.
+
+##### Optional Filter Parameters
+|          Key          |        Example Value        |                 Notes                 |
+|:---------------------:|:---------------------------:|:-------------------------------------:|
+|        `i_band`       |              29             | Member object's band ID               |
+|        `school`       | Hanasakigawa Girls' Academy | Exact value of member object's school |
+|    `i_school_year`    |              1              | **See below**                         |
+| `i_astrological_sign` |              1              |                                       |
+
+**Choices**
+* School Year
+   - 0 : First
+   - 1 : Second
+   - 2 : Third
+* Astrological Sign
+   - 0 : Leo
+   - 1 : Aries
+   - 2 : Libra
+   - 3 : Virgo
+   - 4 : Scorpio
+   - 5 : Capricorn
+   - 6 : Pisces
+   - 7 : Gemini
+   - 8 : Cancer
+   - 9 : Sagittarius
+   - 10 : Aquarius
+   - 11 : Taurus
+
 ### Get a member by ID
 `GET http://bandori.party/api/members/{ID}/`
 
