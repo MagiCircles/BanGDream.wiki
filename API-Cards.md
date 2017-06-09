@@ -29,6 +29,34 @@
 `GET http://bandori.party/api/cards/`
 
 **Response:** Paginated array of card objects.
+
+##### Optional Filter Parameters
+|       Key      | Example Value |          Notes          |
+|:--------------:|:-------------:|:-----------------------:|
+|   `member_id`  |       29      | Member object's ID      |
+|  `member_band` |       3       | Member object's band ID |
+|   `i_rarity`   |       1       |                         |
+|  `i_attribute` |       1       |                         |
+|   `trainable`  |       3       |                         |
+| `i_skill_type` |       1       |                         |
+
+**Choices**
+* Rarity
+   - Self-explanatory
+* Attribute
+   - 1 : Power
+   - 2 : Cool
+   - 3 : Pure
+   - 4 : Happy
+* Trainable
+   - 1 : Both
+   - 2 : Trainable
+   - 3 : Not Trainable
+* Skill Type
+   - 1 : Score Up
+   - 2 : Life Recovery
+   - 3 : Perfect Lock
+
 ### Get a card by ID
 `GET http://bandori.party/api/cards/{ID}/`
 
