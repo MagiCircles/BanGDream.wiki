@@ -4,7 +4,7 @@
 |:------------------:|:---------------------------:|:------:|:-------------------------------------------------------------------------:|
 |                    | ``id``                      |   Int  |                                    511                                    |
 |                    | ``member``                  |   Int  |                                     8                                     |
-|                    | ``i_rarity``                | String |                                 戸山 香澄                                 |
+|                    | ``i_rarity``                |   Int  |                                     3                                 |
 |                    | ``i_attribute``             | String |                                    Cool                                   |
 |                    | ``name``                    | String |                             Mustering Courage                             |
 |                    | ``japanese_name``           | String |                               振り絞った勇気                              |
