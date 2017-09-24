@@ -2,7 +2,7 @@ BanG Dream! Girls Band Party (Garupa / Galpa) is a rhythm game developed between
 
 ## Meet the Band!
 
-The game's goal is simple: clear songs and make high scores! Unlock more _songs_ with music drops, obtained by clearing the band and main stories. You do this with collecting girls from 5 _different bands_, leveling them and training them with _jewels_ from live shows to unlock their full potential! Score depends on a multitude of things, such as _band equipment and food_ just to name a few. You can check out our handy [item list]() here, composed by staff member LatidoReMe!
+The game's goal is simple: clear songs and make high scores! Unlock more _songs_ with music drops, obtained by clearing the band and main stories. You do this with collecting girls from 5 _different bands_, leveling them and training them with _jewels_ from live shows to unlock their full potential! Score depends on a multitude of things, such as _band equipment and food_ just to name a few. You can check out our handy [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/edit?usp=sharing) here, composed by staff member LatidoReMe!
 
 ![](http://i.imgur.com/wpIvhfA.png)
 
