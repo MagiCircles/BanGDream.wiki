@@ -2,12 +2,11 @@
 Welcome to our landing page for our event, "Battle of the Bands"! The schedule at which we hold these are a little irregular, but we try to host them during break times around school schedules for younger players, and peak times of work requests off for the older! You can follow our [Twitter](http://www.twitter.com/BandoriParty) for the most recent updates, and when we announce a new one you'll catch it! There is also a [discord server](http://www.discord.gg/JQhA47Z) for our community, so come hang out!
 
 ### Past Winners
-***
-**Battle of the Bands: Round 1** // Held May 19-21, 2017
-* Pastel*Palettes [??? Total Points]
+> **Battle of the Bands: Round 1** // Held May 19-21, 2017
+> * Pastel*Palettes [??? Total Points]
 
-**Battle of the Bands: Round 2** // Held July 29 thru August 1, 2017
-* Afterglow [10755 Total Points]
+> **Battle of the Bands: Round 2** // Held July 29 thru August 1, 2017
+> * Afterglow [10755 Total Points]
 
 ## What is it?
 This is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for your favorite band. Sign up sheets will include desired band (and a back up band if the desired one fills up), in-game name (ign), twitter/discord tags, and availability of play. This is to ensure we will have the most people taking part at a given time frame. 
