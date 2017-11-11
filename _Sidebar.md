@@ -12,6 +12,7 @@
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How to recover my password, username or email?|Recover your password, username or email]]
 - [[Report a Bug or Suggest a Feature]]
+- [[Battle of the Bands]]
 
 # Support us ♥︎
 
