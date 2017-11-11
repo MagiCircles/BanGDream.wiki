@@ -3,9 +3,11 @@ Welcome to our landing page for our event, "Battle of the Bands"! The schedule a
 
 ### Past Winners
 > **Battle of the Bands: Round 1** // Held May 19-21, 2017
+
 > Pastel*Palettes [??? Total Points]
 
 > **Battle of the Bands: Round 2** // Held July 29 thru August 1, 2017
+
 > Afterglow [10755 Total Points]
 
 ## What is it?
