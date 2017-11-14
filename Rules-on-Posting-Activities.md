@@ -1,6 +1,9 @@
+
+***
+
 Welcome to Bandori.Party! With the launch of activities, we have decided to implement a terms of usage. This is both for the user of the website's guidance, and for staff to use in their moderation. In the case that an offense falls into multiple categories, the incident will fall under whichever category has a more severe punishment.
 
-## Rudeness & Harassment
+# Rudeness & Harassment
 
 ### What is rudeness and harassment?
 On this site, the terms ‘rudeness’ and ‘harassment’ will be defined as such:
