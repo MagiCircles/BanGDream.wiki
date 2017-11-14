@@ -1,5 +1,7 @@
 Welcome to Bandori.Party! With the launch of activities, we have decided to implement a terms of usage. This is both for the user of the website's guidance, and for staff to use in their moderation. In the case that an offense falls into multiple categories, the incident will fall under whichever category has a more severe punishment.
 
+In short, **we ask you not post pornographic images, threaten or display violence in any matter of way, communicate about illegal drug usage within the site or display personal information that would incriminate you, and the excessive use of explicit language**. These are all general offenses and should be no-brainers, but we wanted to cover it anyway to make sure you're aware.
+
 # Rudeness & Harassment
 
 ### What is rudeness and harassment?
