@@ -12,7 +12,7 @@ Rudeness will only be warned, and users are expected to apologize. However, ther
 
 * If a user asks you to stop something, and you continue to do it, that is considered harassment. Of course, this is provided that they asked you to stop something, and it is within reasonable bounds.
 * Asking another user to stop flaming somebody’s best girl is an appropriate request. However, asking them to stop promoting their own best girl (provided they don’t slander others) is not - they are merely expressing their own opinions about their best girl.
-* Any attempts to put another user down will be considered harassment, and immediate disciplinary action will be taken. Staff members reserve the right to mute, kick, or ban such users without warning when it comes to harassment.
+* Any attempts to put another user down will be considered harassment, and immediate disciplinary action will be taken. Staff members reserve the right to delete posts and accounts, as well as apply any other applicable punishments towards such users without warning when it comes to harassment.
 * All of the above applies to mods as well. Disrespecting or harassing us will be treated just like it would with any other user, and you will be punished accordingly. Conversely, these rules also apply to the mods themselves. Please report such behaviour through the report system.
 * Racism, hate speech, and other such actions are inexcusable, and the user will have their accounts removed until a resolution is reached.
 * Even if you are not involved and see any bullying or users threatening real-harm, report the behaviour ASAP and send a DM on Twitter so that we can take action quickly.
@@ -26,7 +26,7 @@ For this site, the term “spam” will be defined as:
 In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offences will be applicable to account restriction.
 
 # Regarding Artwork
-All artwork not made by yourself MUST be correctly sourced to the original artist. We have a **0 Tolerance** policy for unsourced and stolen artwork. If you use official Bandori images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own art work, be sure to link all information about exchanging money or goods off of the site.
+All artwork not made by yourself MUST be correctly sourced to the original artist. We have a **Zero Tolerance** policy for unsourced and stolen artwork. If you use official Bandori images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own art work, be sure to link all information about exchanging money or goods off of the site.
 
 
 # Transactions
