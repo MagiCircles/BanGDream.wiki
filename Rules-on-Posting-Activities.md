@@ -1,6 +1,3 @@
-
-***
-
 Welcome to Bandori.Party! With the launch of activities, we have decided to implement a terms of usage. This is both for the user of the website's guidance, and for staff to use in their moderation. In the case that an offense falls into multiple categories, the incident will fall under whichever category has a more severe punishment.
 
 # Rudeness & Harassment
@@ -19,7 +16,7 @@ Rudeness will only be warned, and users are expected to apologize. However, ther
 * All of the above applies to mods as well. Disrespecting or harassing us will be treated just like it would with any other user, and you will be punished accordingly. Conversely, these rules also apply to the mods themselves. Please report such behaviour through the report system.
 * Racism, hate speech, and other such actions are inexcusable, and the user will have their accounts removed until a resolution is reached.
 * Even if you are not involved and see any bullying or users threatening real-harm, report the behaviour ASAP and send a DM on Twitter so that we can take action quickly.
-
+***
 ## Spam & Multiposting
 For this site, the term “spam” will be defined as:
 * Spam: Excessive copypasta, emoting, advertising, and random lines of text.
@@ -27,10 +24,10 @@ For this site, the term “spam” will be defined as:
 * Repetitive image posting with no context.
 
 In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offences will be applicable to account restriction.
-
+***
 ## Regarding Artwork
 All artwork not made by yourself MUST be correctly sourced to the original artist. We have a **0 Tolerance** policy for unsourced and stolen artwork. If you use official Bandori images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own art work, be sure to link all information about exchanging money or goods off of the site.
-
+***
 ## Transactions
 Commercial transactions are prohibited anywhere on the site. Users are expected to take this off-site and not involve the Bandori.Party site with their dealings. This is defined as selling, and/or trading of goods and services. Users will have their activity deleted and will receive the standard message from our system as a reminder. Consistent commercial posts will result in account restriction. It is OK for you to redirect someone if they ask where to purchase official merchandised goods that support the *BanG Dream!* Franchise. It is also okay to post about the upcoming goods and discussing splitting or purchasing, as long as the arrangements are made off of the site.
 
