@@ -14,18 +14,14 @@ This is a special event hosted by the staff of Bandori.Party and other community
 A new slot system is implemented from the second Battle of the Bands onwards: meaning availability will be proposed in slots, so that we will know there will be one person for each band available when a match occurs. This will become the duty of the BoB staff / team captains to schedule people available at these times. The event will run in between events to best match participants’ time constraints, so don’t worry!
 
 ## How does it work?
-To collect points for your band, you must take part in moderated private multilive rooms. These rooms will be run by at least one band captain, and communicate via Discord when they open. Tentative design of play is as follows:
-A band captain will host a room at a designated time slot.
+To collect points for your band, you must take part in moderated private multilive rooms. These rooms will be run by at least one band captain, and communicate via Discord when they open.
 
-Then, ONE randomly selected member from from all other bands will be selected to fill up that room.
-In the case there are enough participants/captains available at one time, we may be running multiple rooms at once.
-Please do NOT enter a room that you are not designated to enter - it makes things harder to organize, and reduces playtime.
+* A band captain will host a room at a designated time slot.
+* Then, ONE randomly selected member from from all other bands will be selected to fill up that room.
+* Please do NOT enter a room that you are not designated to enter - it makes things harder to organize, and reduces playtime.
+* Additionally, if we are missing a member from a team during a scheduled or wildcard match, a BoB staff member can elect to play for that team.
 
-Additionally, if we are missing a member from a team during a scheduled or wildcard match, a BoB staff member can elect to play for that team.
-
-Everyone wants to play their best teams and accumulate as much points as possible. While there are no team constraints, we ask that Perfect Lock leaders are not used - because performance is used to judge the score/rankings of each participant at the end of a live, Perfect Lock skills will likely affect the outcome of these lives. Lives with a Perfect Lock leaders will be judged invalid, and room re-made should it have been a ‘mandatory song’.
-
-Songs for the event will run on a rotation-based system at first - one original song and one cover song from each band will be played for the first 10 lives (players may choose/vote for any song, provided they fit into the ‘theme’ of that round). After that, players may choose any song they wish - however, we ask for no repeat songs!
+Everyone wants to play their best teams and accumulate as much points as possible. While there are no team constraints, we ask that Perfect Lock leaders are not used - because performance is used to judge the score/rankings of each participant at the end of a live, Perfect Lock skills will likely affect the outcome of these lives. Lives with a Perfect Lock leaders will be judged invalid, and room re-made. Song selection is randomized and organized into categories by band, original or cover song, or just plain "ANY".
 
 ## How is this judged?
 The scoring system is based off a “Perfect Million” scoring system, where each player will be scored out of one million points based on their performance. More details and formula is available here. Players will also receive bonuses to their score based on their chosen difficulty and combo.
