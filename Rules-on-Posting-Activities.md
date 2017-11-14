@@ -19,12 +19,11 @@ Rudeness will only be warned, and users are expected to apologize. However, ther
 
 # Spam & Multiposting
 For this site, the term “spam” will be defined as:
-* Spam: Excessive copypasta, emoting, advertising, and random lines of text.
+* Excessive copypasta, emoting, advertising, and random lines of text.
 * Repetitive posting without any real content.
 * Repetitive image posting with no context.
 
 In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offences will be applicable to account restriction.
-
 
 # Regarding Artwork
 All artwork not made by yourself MUST be correctly sourced to the original artist. We have a **0 Tolerance** policy for unsourced and stolen artwork. If you use official Bandori images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own art work, be sure to link all information about exchanging money or goods off of the site.
