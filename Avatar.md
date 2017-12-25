@@ -2,6 +2,15 @@
 
 - If you want another avatar, go to **[Gravatar.com](https://en.gravatar.com/)** and create an account using the same email address you used to sign up, then upload your avatar. If you're having trouble settings that up, follow [the guide below](#how-to-upload-your-own-avatar).
 
+## Using a different avatar on different websites
+
+If you're also on School Idol Tomodachi and you want to show a different avatar at for the 2 websites but still use the same e-mail address, here is how you can do it:
+
+- Go to [your settings on Bandori Party](http://bandori.party/settings/#form) and change your email address to add `+bandoriparty` before the @. For example: `db0company@gmail.com` becomes `db0company+bandoriparty@gmail.com`. Don't worry, you'll still receive all the emails Bandori Party will send you!
+- Go to [gravatar](https://gravatar.com/) and link this new email address to the image you want to use on Bandori Party. See also [Gravatar F.A.Q.](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-change-your-avatar%3F)
+
+That's it!
+
 Frequent problems
 -----
 
