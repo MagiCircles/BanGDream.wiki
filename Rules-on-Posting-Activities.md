@@ -9,7 +9,7 @@ On this site, the terms ‘rudeness’ and ‘harassment’ will be defined as s
 * **Rudeness:** Disrespect and/or foul language in regards to another user.
 * **Harassment:** To create an unpleasant or hostile situation for others especially by uninvited and unwelcome conduct (feat. Merriam-Webster Dictionary), i.e. putting somebody down, or doing something beyond what others are comfortable with.
 
-### What actions will mods take against these?
+### What actions will mods take against these issues?
 Rudeness will only be warned, and users are expected to apologize. However, there is a VERY fine line between rudeness and harassment.Harassment, on the other hand, will not be tolerated. When dealing with harassment, much will be left to staff discretion. This includes the following:
 
 * If a user asks you to stop something, and you continue to do it, that is considered harassment. Of course, this is provided that they asked you to stop something, and it is within reasonable bounds.
@@ -18,6 +18,14 @@ Rudeness will only be warned, and users are expected to apologize. However, ther
 * All of the above applies to mods as well. Disrespecting or harassing us will be treated just like it would with any other user, and you will be punished accordingly. Conversely, these rules also apply to the mods themselves. Please report such behaviour through the report system.
 * Racism, hate speech, and other such actions are inexcusable, and the user will have their accounts removed until a resolution is reached.
 * Even if you are not involved and see any bullying or users threatening real-harm, report the behaviour ASAP and send a DM on Twitter so that we can take action quickly.
+
+### "Discourse" Posting
+We will consider "discourse posting" as apart of harassment/rudeness at varying degrees. From overseeing our sister sites, we thought it best to nip this problematic and upsetting vernacular in the bud.
+On this site, the term 'discourse' will be defined as the following:
+* Intentionally posting memes/images/text to upset a significant or particular part of the fanbase.
+* Harmful "unpopular opinion" posts. (Example: "Unpopular Opinion but Lisa is a sh*tty character!")
+* Discussion that leads to no conclusion and ends up in hate-posts toward characters or individual users because of said discussion.
+* Debate on sexual intention/sexualization of characters in official art, fan works, etc.
 
 # Spam & Multiposting
 For this site, the term “spam” will be defined as:
