@@ -36,55 +36,71 @@ The Battle of the Bands is a special event hosted by the staff of Bandori.Party 
 **5.** Once the BoB has ended, the final results will be calculated and posted ASAP. All participants will receive a participation badge, and the winners will get a special winners badge too! With that, this BoB will conclude, and you’ll be left to enjoy our server until the next one
 
 ## How is this judged?
-The scoring system is based off a “Perfect Million” scoring system, where each player will be scored out of one million points based on their performance. More details and formula is available here. Players will also receive bonuses to their score based on their chosen difficulty and combo.
+The scoring system is based off a “Perfect Million” scoring system, where each player will be scored out of one million points based on their performance. More details and formulas are available here. Players will also receive bonuses to their score based on their chosen difficulty and combo.
 
-* 10% of score will be given based on the chosen difficulty:
-* 100 000 * (level chosen by player/level of Expert difficulty)
-* 5% of score will be given based on the combo AND chosen difficulty:
-* 50 000 * (level chosen by player/level of Expert difficulty) * (combo count/full combo)
-* 85% of score will be determined based off the previous scoring formula.
+**Performance**
+* Worth 85% of total score
+
+* Calculated by the following formula:
+
+*Scoring Constant (5)=850,000/[# of notes in a song]*
+
+*((5x1.0)x[# of Perfects])+((5x.7)x[# of Greats])+((5x.4)x[# of Goods])+((5x.2)x[# of Bads])*
+
+**Combo**
+* Worth 7.5% of total score
+
+* Calculated by the following formula:
+
+*75,000x([player's combo]/[full combo on EX])*
+
+**Difficulty**
+* Worth 7.5% of total score
+
+* Calculated by the following formula:
+
+*75,000x([difficulty selected]/difficulty on EX])*
+
+The changes to the scoring formula were made based off the results from previous matches. This time, you won’t be able to beat people with just the difficulty bonus - so be sure to be playing at an appropriate difficulty!
 
 Players are then ranked based off of their score from the above scoring system, and awarded according to their rank. The point system toward the member’s bands are broken down as such:
-
-* 1st Place → 50 pts. 
+* 1st Place → 50 pts.
+ 
 * 2nd Place → 40 pts. 
+
 * 3rd Place →  30 pts. 
-* 4th Place → 20 pts. 
+
+* 4th Place → 20 pts.
+ 
 * 5th Place → 10 pts. 
 
-If a member of the team is exhausted by the end of the run, there is a deduction of 15 points (not score!) to that run - however, you cannot get negative points from a round. So please, even if you ranked higher than another player thanks to the difficulty bonus, be sure to be playing at an appropriate difficulty! At the same time, there will also be a bonus of 1 point on Easy, 2 points on Normal, 3 points on Hard, and 5 points on Expert should a player achieve a Full Combo, so keep this in mind!
-
-Team captains will be in charge of taking screenshots of each player’s performance, as well as taking note of any exhausted members. Each day we will post each band’s score for the sessions played via Discord. A tentative schedule will be posted on the Discord channel and updated regularly, so stay tuned!
+If a member of the team is exhausted by the end of the run, there is a deduction of 15 points (not score!) to that run - however, you cannot get negative points from a round. So please, be sure to be playing at a difficulty you can manage! At the same time, there will also be a bonus of 1 point on Easy, 2 points on Normal, 3 points on Hard, and 5 points on Expert should a player achieve a Full Combo, so keep this in mind!
 
 ## Missions
 Introduced during the last Battle of the Bands, missions are a way to gain points for your team outside of official matches! The IE team (the people in charge of missions) assigns groupies challenges each day at 6PM UTC in #missions_info, and upon completion they are awarded extra points for their team!
 
-**What types of missions are there?**
-* Individuals:
+###What types of missions are there?
+* **Individuals:**
 
 These are daily missions that an individual can complete! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions have difficulty levels, and a groupie can complete only 2 of these a day.
-
 *Ex. [Hard] FC Determination Symphony on Hard+*
 
-* Group: 
+* **Group:** 
 
 These are daily missions that 5 groupies can complete together! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions will reward 5 points to each individual, and there will only be 1 of these missions a day.
-
 *Ex. [Medium] With a team of all unique HHW centers, have at least 2 groupies FC Don’t be afraid*
 
-* Mini-Group:
+* **Mini-Group:**
 
 These are daily missions that 2-3 groupies can complete together! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions will reward 5 points to each individual, and there will only be one of these missions a day.
-
 *Ex. [Easy] With centers of Kokoro and Kaoru, clear ロメオ with everyone having at least a 237 combo*
 
-* Extended:
+* **Extended:**
 
 These are missions that are available from the start of the BoB, and will end 24 hours from the last missions announcement! There are 9 missions total in this category--3 of each difficulty--and a groupie can complete up to three of these! Each difficulty of mission will reward the same amount of points, however a bonus is given if a groupie completes all missions of a difficulty, with the bonus scaling to difficulty. 
-
 *Ex. [Hard] FC Don’t Say Lazy on Hard+*
 
-**How to submit missions?**
+###How to submit missions?
 
 Go to #missions_submissions, and make a post with the following:
 * The Mission Type and Identifier (ex.Individual Hard)
