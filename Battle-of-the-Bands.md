@@ -8,20 +8,32 @@ Welcome to our landing page for our event, "Battle of the Bands"! The schedule a
 **Battle of the Bands: Round 2** // Held July 29 thru August 1, 2017
 * Afterglow [10755 Total Points]
 
-## What is it?
-This is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for your favorite band. Sign up sheets will include desired band (and a back up band if the desired one fills up), in-game name (ign), twitter/discord tags, and availability of play. This is to ensure we will have the most people taking part at a given time frame. 
+## General Outline
+The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for the band you represent! After filling out the [sign-up sheet], @Discord Staff will assign you to a team based off of personal preference, skill level, and availability. Once sign-ups are complete, the BoB will commence! Through official matches and missions,  you’ll earn points for the team you’re representing. Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
 
-A new slot system is implemented from the second Battle of the Bands onwards: meaning availability will be proposed in slots, so that we will know there will be one person for each band available when a match occurs. This will become the duty of the BoB staff / team captains to schedule people available at these times. The event will run in between events to best match participants’ time constraints, so don’t worry!
 
 ## How does it work?
-To collect points for your band, you must take part in moderated private multilive rooms. These rooms will be run by at least one band captain, and communicate via Discord when they open.
+**1.** Once the BoB is underway, assuming you've signed up and joined the [discord server](http://www.discord.gg/JQhA47Z), you will be placed on your team. 
 
-* A band captain will host a room at a designated time slot.
-* Then, ONE randomly selected member from from all other bands will be selected to fill up that room.
-* Please do NOT enter a room that you are not designated to enter - it makes things harder to organize, and reduces playtime.
-* Additionally, if we are missing a member from a team during a scheduled or wildcard match, a BoB staff member can elect to play for that team.
+**2.** Before the first round of matches begin, hang out on the server, get to know people, and just get hyped for the BoB that is about to start!
 
-Everyone wants to play their best teams and accumulate as much points as possible. While there are no team constraints, we ask that Perfect Lock leaders are not used - because performance is used to judge the score/rankings of each participant at the end of a live, Perfect Lock skills will likely affect the outcome of these lives. Lives with a Perfect Lock leaders will be judged invalid, and room re-made. Song selection is randomized and organized into categories by band, original or cover song, or just plain "ANY".
+**3.** Once the BoB starts, there are two ways you can gain your team points! The first way is by head on over to #bob_matchmaking during an enemy captain’s scheduled block time to begin playing matches for your team! 
+
+* When the @here signups message pops up, react with your team logo for a chance to rep your team!
+
+* Using our trusty bot zippy, we randomly choose between you and any other of your teammates who signed up to play that match! We also use zippy to randomly choose a song theme for the round, and then all is set!
+
+* If you got picked, then once @ed by the captain with a room code, you enter the private multilive room code provided and begin the round! You either choose a song from the theme or select [Any], and then you give it your all in the live! Once the live finishes, you’ve completed a match! You don’t have to do anything else to earn your team points for this match.
+
+* After that captain’s block(s), they will calculate the results (check out Scoring System for details), and post them ASAP! With those results, you’ll get to see how many points you contributed to your team.
+
+* Ta-da! You’ve played an official match of the BoB, and earned your team some points!
+
+* The other way to earn points is through the Missions System! It is elaborated on more down below, but every day a few missions are given to team members to complete, and upon success you will reward your team some points! It’s a very simple but fun way to contribute to your team even if you don’t have time to play a lot of matches, so we suggest you check them out as well!
+
+**4.** The BoB will continue for 2 days until the break! During the break you get to relax, hang out, or just wait for more matches, until finally #3 resumes until the end of the BoB.
+
+**5.** Once the BoB has ended, the final results will be calculated and posted ASAP. All participants will receive a participation badge, and the winners will get a special winners badge too! With that, this BoB will conclude, and you’ll be left to enjoy our server until the next one
 
 ## How is this judged?
 The scoring system is based off a “Perfect Million” scoring system, where each player will be scored out of one million points based on their performance. More details and formula is available here. Players will also receive bonuses to their score based on their chosen difficulty and combo.
@@ -43,3 +55,50 @@ Players are then ranked based off of their score from the above scoring system, 
 If a member of the team is exhausted by the end of the run, there is a deduction of 15 points (not score!) to that run - however, you cannot get negative points from a round. So please, even if you ranked higher than another player thanks to the difficulty bonus, be sure to be playing at an appropriate difficulty! At the same time, there will also be a bonus of 1 point on Easy, 2 points on Normal, 3 points on Hard, and 5 points on Expert should a player achieve a Full Combo, so keep this in mind!
 
 Team captains will be in charge of taking screenshots of each player’s performance, as well as taking note of any exhausted members. Each day we will post each band’s score for the sessions played via Discord. A tentative schedule will be posted on the Discord channel and updated regularly, so stay tuned!
+
+## Missions
+Introduced during the last Battle of the Bands, missions are a way to gain points for your team outside of official matches! The IE team (the people in charge of missions) assigns groupies challenges each day at 6PM UTC in #missions_info, and upon completion they are awarded extra points for their team!
+
+**What types of missions are there?**
+* Individuals:
+
+These are daily missions that an individual can complete! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions have difficulty levels, and a groupie can complete only 2 of these a day.
+
+*Ex. [Hard] FC Determination Symphony on Hard+*
+
+* Group: 
+
+These are daily missions that 5 groupies can complete together! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions will reward 5 points to each individual, and there will only be 1 of these missions a day.
+
+*Ex. [Medium] With a team of all unique HHW centers, have at least 2 groupies FC Don’t be afraid*
+
+* Mini-Group:
+
+These are daily missions that 2-3 groupies can complete together! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions will reward 5 points to each individual, and there will only be one of these missions a day.
+
+*Ex. [Easy] With centers of Kokoro and Kaoru, clear ロメオ with everyone having at least a 237 combo*
+
+* Extended:
+
+These are missions that are available from the start of the BoB, and will end 24 hours from the last missions announcement! There are 9 missions total in this category--3 of each difficulty--and a groupie can complete up to three of these! Each difficulty of mission will reward the same amount of points, however a bonus is given if a groupie completes all missions of a difficulty, with the bonus scaling to difficulty. 
+
+*Ex. [Hard] FC Don’t Say Lazy on Hard+*
+
+**How to submit missions?**
+
+Go to #missions_submissions, and make a post with the following:
+* The Mission Type and Identifier (ex.Individual Hard)
+* The User(s): (ex. @LatidoReMe, @Passionate, and @Trashi)
+* The Specified Screenshot: *each mission will have the specified screenshots needed to prove completion. Either insert a link to them or upload them directly with your posting so that we can verify you completed the mission*
+
+We’ll react with either a ✅ or a ❌ to indicate the status of your submission (❌ means there was something wrong with your submission and we’ll inform you how to fix it, and ✅ means you’re good) and you’re done! You’ve submitted your mission.
+
+## Banned Cards
+
+All cards with Perfect Lock skills are banned from being your center in this event, as they'd give an unfair advantage to certain players. 
+
+To figure out whether your center has a Perfect Lock skill or not, go to the Cards section of our site and filter cards based off the Perfect Lock side skill (represented by the lock icon)
+
+## Frequently Asked Questions
+
+To check out our FAQ, go to our [BanPa BoB Playguide](https://docs.google.com/document/d/1wo9C-KYSgauLFoWJBvYnURf2L5xliRIGHMeYZyTLINg/view#) and scroll to the bottom.
