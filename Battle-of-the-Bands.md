@@ -79,7 +79,7 @@ If a member of the team is exhausted by the end of the run, there is a deduction
 ## Missions
 Introduced during the last Battle of the Bands, missions are a way to gain points for your team outside of official matches! The IE team (the people in charge of missions) assigns groupies challenges each day at 6PM UTC in #missions_info, and upon completion they are awarded extra points for their team!
 
-###What types of missions are there?
+### What types of missions are there?
 * **Individuals:**
 
 These are daily missions that an individual can complete! They’ll be announced everyday at 6PM UTC, and groupies will have 24 hours to complete them! These missions have difficulty levels, and a groupie can complete only 2 of these a day.
@@ -100,7 +100,7 @@ These are daily missions that 2-3 groupies can complete together! They’ll be a
 These are missions that are available from the start of the BoB, and will end 24 hours from the last missions announcement! There are 9 missions total in this category--3 of each difficulty--and a groupie can complete up to three of these! Each difficulty of mission will reward the same amount of points, however a bonus is given if a groupie completes all missions of a difficulty, with the bonus scaling to difficulty. 
 *Ex. [Hard] FC Don’t Say Lazy on Hard+*
 
-###How to submit missions?
+### How to submit missions?
 
 Go to #missions_submissions, and make a post with the following:
 * The Mission Type and Identifier (ex.Individual Hard)
