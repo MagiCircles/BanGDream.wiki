@@ -9,7 +9,7 @@ Welcome to our landing page for our event, "Battle of the Bands"! The schedule a
 * Afterglow [10755 Total Points]
 
 ## General Outline
-The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for the band you represent! After filling out the [sign-up sheet], @Discord Staff will assign you to a team based off of personal preference, skill level, and availability. Once sign-ups are complete, the BoB will commence! Through official matches and missions,  you’ll earn points for the team you’re representing. Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
+The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for the band you represent! After filling out the [sign-up sheet](https://goo.gl/forms/Us0UtzOTyv0PpeXO2), @Discord Staff will assign you to a team based off of personal preference, skill level, and availability. Once sign-ups are complete, the BoB will commence! Through official matches and missions,  you’ll earn points for the team you’re representing. Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
 
 
 ## How does it work?
