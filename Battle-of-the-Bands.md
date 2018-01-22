@@ -13,7 +13,7 @@ The Battle of the Bands is a special event hosted by the staff of Bandori.Party 
 
 
 ## How does it work?
-**1.** Once the BoB is underway, assuming you've signed up and joined the [discord server](http://www.discord.gg/JQhA47Z), you will be placed on your team. 
+**1.** Before the BoB begins, you'll be assigned to a team as either a [Groupie](https://t.co/xMfzwuZMeg) or a [SubCaptain](https://t.co/ur9FtsEKmX). 
 
 **2.** Before the first round of matches begin, hang out on the server, get to know people, and just get hyped for the BoB that is about to start!
 
