@@ -21,7 +21,7 @@ The Battle of the Bands is a special event hosted by the staff of Bandori.Party 
 
 * When the @here signups message pops up, react with your team logo for a chance to rep your team!
 
-* Using our trusty bot zippy, we randomly choose between you and any other of your teammates who signed up to play that match! We also use zippy to randomly choose a song theme for the round, and then all is set!
+* Using our trusty bot @zippy (Tatsumaki, we randomly choose between you and any other of your teammates who signed up to play that match! We also use zippy to randomly choose a song theme for the round, and then all is set!
 
 * If you got picked, then once @ed by the captain with a room code, you enter the private multilive room code provided and begin the round! You either choose a song from the theme or select [Any], and then you give it your all in the live! Once the live finishes, you’ve completed a match! You don’t have to do anything else to earn your team points for this match.
 
