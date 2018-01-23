@@ -9,7 +9,7 @@ Welcome to our landing page for our event, "Battle of the Bands"! The schedule a
 * Afterglow [10755 Total Points]
 
 ## General Outline
-The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for the band you represent! After filling out the [sign-up sheet](https://goo.gl/forms/Us0UtzOTyv0PpeXO2), @Discord Staff will assign you to a team based off of personal preference, skill level, and availability. Once sign-ups are complete, the BoB will commence! Through official matches and missions,  you’ll earn points for the team you’re representing. Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
+The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! The main idea of the event is to rack up points for the band you represent! After filling out the [sign-up sheet](https://goo.gl/forms/Us0UtzOTyv0PpeXO2), Discord Staff will assign you to a team based off of personal preference, skill level, and availability. Once sign-ups are complete, the BoB will commence! Through official matches and missions,  you’ll earn points for the team you’re representing. Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
 
 
 ## How does it work?
@@ -21,7 +21,7 @@ The Battle of the Bands is a special event hosted by the staff of Bandori.Party 
 
 * When the @here signups message pops up, react with your team logo for a chance to rep your team!
 
-* Using our trusty bot @zippy (Tatsumaki, we randomly choose between you and any other of your teammates who signed up to play that match! We also use zippy to randomly choose a song theme for the round, and then all is set!
+* Using our trusty bot zippy (Tatsumaki), we randomly choose between you and any other of your teammates who signed up to play that match! We also use zippy to randomly choose a song theme for the round, and then all is set!
 
 * If you got picked, then once @ed by the captain with a room code, you enter the private multilive room code provided and begin the round! You either choose a song from the theme or select [Any], and then you give it your all in the live! Once the live finishes, you’ve completed a match! You don’t have to do anything else to earn your team points for this match.
 
