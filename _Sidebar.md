@@ -15,6 +15,7 @@
 - [[How to add your location on the map?|Add your location on the map]]
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How to recover my password, username or email?|Recover your password, username or email]]
+- [[How to access Bandori.Party's API?|BanG Dream! Girls Band API]]
 - [[Report a Bug or Suggest a Feature]]
 
 # Support us ♥︎
