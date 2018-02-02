@@ -23,8 +23,8 @@ The guaranteed JSON fields are marked with :white_check_mark:. You can consider 
 ## Endpoints and Methods
 ###### Girls Band Party Game
 1. **[[Cards|API Cards]]**
-   - [Objects](https://github.com/SchoolIdolTomodachi/BanGDream/wiki/API-Cards#objects)
-   - [Methods](https://github.com/SchoolIdolTomodachi/BanGDream/wiki/API-Cards#methods)
+   - [Objects](//bandori.party/help/API-Cards#objects)
+   - [Methods](//bandori.party/help/API-Cards#methods)
 2. **[[Members|API Members]]**
-   - [Objects](https://github.com/SchoolIdolTomodachi/BanGDream/wiki/API-Members#objects)
-   - [Methods](https://github.com/SchoolIdolTomodachi/BanGDream/wiki/API-Members#methods)
+   - [Objects](//bandori.party/help/API-Members#objects)
+   - [Methods](//bandori.party/help/API-Members#methods)
