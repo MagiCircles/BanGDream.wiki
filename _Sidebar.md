@@ -9,17 +9,6 @@
 - [[Battle of the Bands]]
 - [[Rules on Posting Activities]]
 
-# Need Help?
-- [[How to change your profile picture?|Avatar]]
-- [[How to use a different profile picture for each different website?|Different Avatars]]
-- [[How to add your location on the map?|Add your location on the map]]
-- [[How can I format my description and my activities with Markdown?|Markdown]]
-- [[How to recover my password, username or email?|Recover your password, username or email]]
-- [[How to access Bandori.Party's API?|BanG Dream! Girls Band API]]
-- [[Report a Bug or Suggest a Feature]]
+# API
 
-# Support us ♥︎
-
-- [[Translate the website]]
-- [Donate](http://bandori.party/donate/)
-- [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
+- [[BanG Dream! Girls Band API]]
