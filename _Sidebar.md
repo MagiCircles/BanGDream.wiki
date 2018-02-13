@@ -12,3 +12,5 @@
 # API
 
 - [[BanG Dream! Girls Band API]]
+
+# [Help](https://bandori.party/help/)
