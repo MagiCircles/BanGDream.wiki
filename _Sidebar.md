@@ -1,8 +1,7 @@
 # The Game
 
 - [[Get started with BanG Dream! Girls Band Party|Home]]
-- [BanG Dream! Girls Band Party Story Translations](http://saion4718.wixsite.com/translations/bang-dream-gbp)
-- [[Bang Dream! Girls Band Party Events]]
+- [[BanG Dream! Girls Band Party Events]]
 
 # Our Activities
 
@@ -12,6 +11,7 @@
 # Get Some Help
 
 - [BanG Dream! Account Recovery Guide](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit?usp=drive_web)
+-- [BanG Dream! Girls Band Party Story Translations](http://saion4718.wixsite.com/translations/bang-dream-gbp)
 
 # API
 
