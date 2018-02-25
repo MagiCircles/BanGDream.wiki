@@ -4,8 +4,8 @@ Events are __limited-time__ campaigns that provide players with various rewards 
 
 If there is an event currently going on in the game, then you can access its page by:
 ![How to access events](https://i.imgur.com/fyQ8BBb.png)
-* Clicking its image from the rotating banners
-* Accessing its mini banner on the live page 
+* Clicking the event banner from the carousel
+* Accessing the event mini banner from the live page 
 
 By visiting the event page, you can watch the event story, read the instructions on how to play, discover your event tier, and see all the rewards available! Common rewards for events include limited 2⭐ and 3⭐’s, exclusive titles, and much more!
 
@@ -51,7 +51,7 @@ Normal events are pretty basic, but there are still a few things we can give you
 #### Play Multilives for extra points
 You can play in whichever live room you want, but multilive rooms give significantly more points! Free lives are still good for those who like consistency _(multilives are more prone to DC's and varied scores)_ or have weak internet connections, but you should shoot for multilive rooms to maximize your point gain!
 
-#### There is no song tiers, so play whatever you want!
+#### There are no song tiers, so play whatever you want!
 Lots of event types have tiers for your score on a song, but not normal events! Normal events feature only point tiers, so you should just play whatever song suits your fancy _(that you don't exhaust on)_
 
 ## Challenge Events
@@ -62,7 +62,26 @@ Lots of event types have tiers for your score on a song, but not normal events! 
 * 3⭐ Point Goal: 100,000P
 * Quirks: CP & Challenge Lives
 
-These are events where you need to FC all three songs on all 3 difficulties and play as normal
+Introduced 4 months after the game's release, this event type offers us a break from the constant cycle of playing multilives with a bigger focus on individual play. 
+
+Just like with normal events, you can earn points through both free and multi lives! After playing a live you get points based off your performance, and all's good. However, unlike normal events, you gain CP instead of tokens, which enables you to play challenge lives! 
+
+### Challenge Lives
+Now, you might be asking, "What are Challenge Lives?"
+
+Challenge Lives are __limited-time__ lives you can participate in for extra points and song score tiering! By heading over to the Free Challenge Live room, you can play one of the three featured songs for 200, 400, or 800 CP _(CP functions like boosts, with x1, x2, and x4 point gain)_. You get to pick your team just like in a normal free live room, seeing how strong each of your teams are _(we'll expand on this later)_, and then you just play the live as you normally would! After playing the song, you'll gain a significant amount of points! If you beat your latest record on the song, you also get a new __song score tier!__
+
+Song score tier? Yes, just like for points, there are tiers for your performance on the event song! The rewards for different song tiers can be found on the event page, but these tiers are primarily pursued by whales, as it focuses entirely on your team strength.
+
+### Challenge Event Tips
+
+With challenge lives in the mix, this event gains a different type of tip list.
+
+#### Don't waste CP
+CP is valuable, as they can gain you a substantial amount of bonus points! Whether you use 200, 400, or 800CP at a time doesn't matter, as long as you end up using it all in the end. If you aren't confident on how you'll perform on a song, we suggest you only use 200CP, saving the large amounts of CP for the songs you're best at! 
+
+#### Play every event song at every difficulty possible
+During free and multilives your song choice doesn't matter, but you shouldn't stick to just your favorite event song when doing challenge lives! There are a seperate set of rewards for the event songs, so even if you SS'd and FC'd the song before, you can still get some new goodies. Also, even if you aren't consistently good at higher difficulties, all it takes is one solid play of a song to get you a good song score ranking. The rewards for song score are low, but still worthwhile, so try to reach the highest rank you can!
 
 ## Band Battle Events
 
