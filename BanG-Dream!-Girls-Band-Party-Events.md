@@ -1,6 +1,8 @@
 Events are limited-time campaigns that provide players with various rewards for playing!
 
 If there is an event currently going on in the game, then you can access its page by:
+
+![How to access events](https://i.imgur.com/fyQ8BBb.png)
 * Clicking its image from the rotating banners
 * Accessing its mini banner on the live page 
 
