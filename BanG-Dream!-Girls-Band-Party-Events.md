@@ -134,7 +134,14 @@ That's about it for Marina's Gacha! It should be noted that you're pulling in bo
 ### Band Battle Event Tips
 With there being so many different things in band battles, it only makes sense for us to lend you some new tips!
 
+#### Don't DC/Dodge
+We don't promote people DC-ing or dodging during events in the first place, but it is critical during this event type. Unlike with all the other events, your flames are consumed once you enter song selection. There'll be an indicator the first time you try to enter a band battle live telling you this, so you're expected to know this going in. Alongside this, we also suggest that you try to use 1 boost at a time when possible, since all it takes is someone with a weak connection to make you lose all your flames. 
 
+#### Prioritize team strength
+Just like with challenge lives, band battle events also contribute extra card power to each card with the featured attribute and girls, instead of a point boost. Since you only gain event points through band battle lives in this event, there is no reason to build a team just for point boost. Using the BP indicator on the top left of the band battle lives page, find the appropriate balance of boosts to maximize your team strength.
+
+#### Play in the Event Song room
+Even if you hate the event song, you should play it at least once for the song score tier. The rewards, while miniscule, are worth it. Also, if you don't have a lot of time on your hands or love to tier, this room can save you a solid 10~40 seconds per match! Every skipped song selection adds up over time, so make sure to take advantage of its benefits. 
 
 ## Live Try Events
 
