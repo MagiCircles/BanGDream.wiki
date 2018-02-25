@@ -45,7 +45,12 @@ No matter the method, the result is the same, so make sure to visit the token sh
 
 ### Normal Event Tips
 
-Normal events are pretty basic, so there isn't many tips to be given. Follow the general event tips and you should be good! 
+Normal events are pretty basic, but there are still a few things we can give you on them!
+#### Play Multilives for extra points
+You can play in whichever live room you want, but multilive rooms give significantly more points! Free lives are still good for those who like consistency _(multilives are more prone to DC's and varied scores)_ or have weak internet connections, but you should shoot for multilive rooms to maximize your point gain!
+
+#### There is no song tiers, so play whatever you want!
+Lots of event types have tiers for your score on a song, but not normal events! Normal events feature only point tiers, so you should just play whatever song suits your fancy _(that you don't exhaust on)_
 
 ## Challenge Events
 
