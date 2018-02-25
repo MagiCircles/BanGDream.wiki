@@ -1,3 +1,5 @@
+__Quick Access:__ [Normal Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#normal-events) | [Challenge Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#challenge-events) | [Band Battle Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#band-battle-events) | [Live Try Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#live-try-events) 
+
 Events are __limited-time__ campaigns that provide players with various rewards for playing!
 
 If there is an event currently going on in the game, then you can access its page by:
