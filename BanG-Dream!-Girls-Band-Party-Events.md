@@ -1,5 +1,5 @@
 __Quick Access:__ [Normal Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#normal-events) | [Challenge Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#challenge-events) | [Band Battle Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#band-battle-events) | [Live Try Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#live-try-events) 
-
+***
 Events are __limited-time__ campaigns that provide players with various rewards for playing!
 
 If there is an event currently going on in the game, then you can access its page by:
@@ -12,6 +12,7 @@ By visiting the event page, you can watch the event story, read the instructions
 To learn about each event's little quirks as well as how to get the most out of events, check out the sections down below↓
 
 ## General Event Tips
+***
 It can be hard to know how to increase your point gain, or how to achieve higher song scores. Luckily, we've got a tip area right here to get you set on the right path!
 #### Build your team around the featured attribute and characters
 If you didn't already know, events have featured girls for every event! There are multiple areas where you can find this info _(event instructions, point gain page, etc.)_, but our favorite is the team building screen!
@@ -21,7 +22,7 @@ During an event, the chibis of all the featured girls will be shown along with t
 When you're playing an event, you will always at one point have some boosts to use. Unlike for most live rewards, during events, each boost will give you x5 more points, even if stacked. If you're someone without a lot of time on their hands, this can be extremely beneficial. 
 
 ## Normal Events
-
+***
 * Type of lives: Free and Multi lives
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: 50,000P
@@ -55,7 +56,7 @@ You can play in whichever live room you want, but multilive rooms give significa
 Lots of event types have tiers for your score on a song, but not normal events! Normal events feature only point tiers, so you should just play whatever song suits your fancy _(that you don't exhaust on)_
 
 ## Challenge Events
-
+**
 * Type of lives: Free, Multi, and Challenge lives
 * 2⭐ Point Goal: 20,000P
 * Sticker Point Goal: 30,000P
@@ -89,7 +90,7 @@ While the general tips speaks about how the featured attribute and characters gi
 To build an optimal team for challenge lives, we suggest you start by building the strongest team you can _(Go to gameplay to find out how]_, and then start adding in cards of the featured attribute and girls! Check out the team select screen before a challenge live to see a team's current strength, and continue this process of trial-and-error until you've got the strongest team possible! 
 
 ## Band Battle Events
-
+***
 * Type of lives: Band Battle Lives
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: ???P
@@ -125,7 +126,7 @@ That's about it! There are also private rooms and daily rooms for band battles, 
 Band Battle Coin Gachas are accessed from the event page, and there you trade in coins for items from Marina. 
 
 ## Live Try Events
-
+***
 * Type of lives: Free and Multi lives
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: ???P
