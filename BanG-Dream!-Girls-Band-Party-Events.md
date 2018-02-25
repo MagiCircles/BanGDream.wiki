@@ -1,4 +1,12 @@
-We play events to earn points which are exchanged for goods and girls
+Events are limited-time campaigns that provide players with various rewards for playing!
+
+If there is an event currently going on in the game, then you can access its page by:
+* Clicking its image from the rotating banners
+* Accessing its mini banner on the live page 
+
+By visiting the event page, you can watch the event story, read the instructions on how to play, discover your event tier, and see all the rewards available! Common rewards for events include limited 2⭐ and 3⭐’s, exclusive titles, and much more!
+
+To learn more about each event and their own little quirks, check out their own respective wiki sections down below↓
 
 ## Regular Events
 
