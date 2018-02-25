@@ -30,10 +30,18 @@ As these events debuted with GBP, it only makes sense for them to be the simples
 
 To start earning some points in this event, head on over to either a free or multilive room to do a live! After you're done, points will be calculated and tokens rewarded based off your performance and the members in your team. This is all you need to do to participate in this event and earn some awesome rewards!
 
-###Token Exchange Shop
-The token exchange shop is a 
+### Token Exchange Shop
+The token exchange shop is a place where you can exhange tokens for some sweet rewards! For every event, you can earn some basic rewards such as gems, drops, gold, and training tickets. However, you can also get more rare items, such as michelle cookies, or a girl-specific skill ticket! With so much to offer, players often find themselves visiting this place. 
 
-Now, for those of you wanting to [be more efficent/effective/etc.] with this event, we've got some tips↓
+To take advantage of the token exchange shop, one must first go to it! 
+![How to access token exchange shop](https://i.imgur.com/gIVNy9U.png)
+The first way to do this is through the __exchange menu__!
+From Menu, click on the Exchange button, and then the current event's banner! From there, you should arrive at the token exchange shop.
+
+The second way is through the __event page__ itself!
+When on the event page, click on your token count to arrive at the token exchange shop! 
+
+No matter the method, the result is the same, so make sure to visit the token shop once in a while during a normal event.
 
 ## Challenge Events
 
