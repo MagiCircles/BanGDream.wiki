@@ -95,13 +95,13 @@ To build an optimal team for challenge lives, we suggest you start by building t
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: ???P
 * 3⭐ Point Goal: 75,000P
-* Quirks: Band Battle Coins & Band Battles
+* Quirks: VS Coins & Band Battles
 
 Introduced only 2 months after challenge events, this event does a complete 180 from challenge events by completely taking them free lives out of the mix! 
 
-Band Battle events focus on 5 bands battling against each other in special "band battle" lives! Based off your performance, you get points and band battle coins, which can be used in the band battle coin gacha! 
+Band Battle events focus on 5 bands battling against each other in special "band battle" lives! Based off your performance, you get points and VS coins, which can be used in Marina's Gacha! 
 
-Band battle lives? Band battle coin gachas? No other events feature these, so they take a bit of explaining.
+Band battle lives? Marina's Gacha? No other events feature these, so they take a bit of explaining.
 
 ### Band Battle Lives
 
@@ -109,7 +109,7 @@ Band Battle lives are the band battle equivalent of a challenge live! Just like 
 
 To start, the gameplay for band battles are the same as free lives! You see all the chibis of the girls on your team instead of everybody's center, and the skills that activate are strictly your own. In the top left you can see the other 4 player's combos, as well as their current scores _(their icon outline matches with the score bar)_, but you are much more seperated from them then in usual multilives. 
 
-After the live, unlike normal multilives, you receive placements based off your overall score! Once you arrive at the point gain screen, you will gain points and band battle coins based off your performance and placement. After that, you return to the band battle select screen, ready to play another live. 
+After the live, unlike normal multilives, you receive placements based off your overall score! Once you arrive at the point gain screen, you will gain points and VS coins based off your performance and placement. After that, you return to the band battle select screen, ready to play another live. 
 
 ### Band Battle Live Rooms
 
@@ -121,9 +121,20 @@ The second room, dubbed the Music Selection room, is a band battle room where yo
 
 That's about it! There are also private rooms and daily rooms for band battles, but those are handled the same as they are in multilive rooms, so there is no need to concern yourself with those. Band battle lives initially seem confusing, but after a few plays you'll get use to them!
 
-### Band Battle Coin Gacha 
+### Marina's Gacha 
 
-Band Battle Coin Gachas are accessed from the event page, and there you trade in coins for items from Marina. 
+Marina's Gacha is a __limited-time__ gacha where you can trade in VS coins for a pull in a large pool of items!
+
+To start taking advantage of this gacha, you'll obviously have to go to it! To access Marina's Gacha, visit the event page, and click on the button that looks like a pouch! _(It should be beside your VS coin counter)_
+
+Once there, you'll see Marina on the left side of the screen, and then a whole bunch of gacha-related things to the right. For a translation of everything on this page you can check out the image down below, but the only parts you need to understand are the two buttons below the VS coin counter. The button to the left does 1 pull in the gacha for 10 VS coins, while the button to the right does 2~10 pulls _(depends on how much you can afford)_ all at the same time, with the cost stacking accordingly. 
+
+That's about it for Marina's Gacha! It should be noted that you're pulling in boxes with limited contents, so you get to clear out a gacha box before getting a fresh one! It can be tedious for those who get the items they want early on, but for those with questionable luck, it guarantees that eventually you'll get that one special item! 
+
+### Band Battle Event Tips
+With there being so many different things in band battles, it only makes sense for us to lend you some new tips!
+
+
 
 ## Live Try Events
 
