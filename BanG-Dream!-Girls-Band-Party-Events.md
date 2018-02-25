@@ -75,7 +75,7 @@ Song score tier? Yes, just like for points, there are tiers for your performance
 
 ### Challenge Event Tips
 
-Challenge events share many tips with normal events, however there are a few discrepencies.
+Challenge events share many tips with normal events, however there are a few differences.
 
 #### Don't waste CP
 CP is valuable, as they can gain you a substantial amount of bonus points! Whether you use 200, 400, or 800CP at a time doesn't matter, as long as you end up using it all in the end. If you aren't confident on how you'll perform on a song, we suggest you only use 200CP, saving the large amounts of CP for the songs you're best at! 
@@ -90,13 +90,39 @@ To build an optimal team for challenge lives, we suggest you start by building t
 
 ## Band Battle Events
 
-* Type of lives: Band Battle Live Room
+* Type of lives: Band Battle Lives
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: ???P
 * 3⭐ Point Goal: 75,000P
 * Quirks: Band Battle Coins & Band Battles
 
-These are events where you fight people in the pit and try to best their scores and then you take battle tokens to Marina to roll for special items and stuff
+Introduced only 2 months after challenge events, this event does a complete 180 from challenge events by completely taking them free lives out of the mix! 
+
+Band Battle events focus on 5 bands battling against each other in special "band battle" lives! Based off your performance, you get points and band battle coins, which can be used in the band battle coin gacha! 
+
+Band battle lives? Band battle coin gachas? No other events feature these, so they take a bit of explaining.
+
+### Band Battle Lives
+
+Band Battle lives are the band battle equivalent of a challenge live! Just like for challenge lives, the button to access the lives are purple, but they are beside the multilive button. The reason for this is that band battles are essentially multilives, just with a few differences. 
+
+To start, the gameplay for band battles are the same as free lives! You see all the chibis of the girls on your team instead of everybody's center, and the skills that activate are strictly your own. In the top left you can see the other 4 player's combos, as well as their current scores _(their icon outline matches with the score bar)_, but you are much more seperated from them then in usual multilives. 
+
+After the live, unlike normal multilives, you receive placements based off your overall score! Once you arrive at the point gain screen, you will gain points and band battle coins based off your performance and placement. After that, you return to the band battle select screen, ready to play another live. 
+
+### Band Battle Live Rooms
+
+The differences for band battles don't just stop in their gameplay, as even the available rooms and how they function for matchmaking change too!
+
+The first room to the left is the Event Song room. In this room, you can play a band battle live of the event song for points, as well as for song score tier! You enter the room like normal, but once everyone is inside, the event song is immediately chosen! Once every player is ready to go, you play the song, receive your placement, and gain your rewards. If you got a new record your song score tier will increase, but elsewise that's it! 
+
+The second room, dubbed the Music Selection room, is a band battle room where you can't receive a song score tier, and where you get to choose the song you play. Everything else is exactly the same as Event Song rooms, so these rooms should be sought after by those who get tired of playing the same song over and over again. 
+
+That's about it! There are also private rooms and daily rooms for band battles, but those are handled the same as they are in multilive rooms, so there is no need to concern yourself with those. Band battle lives initially seem confusing, but after a few plays you'll get use to them!
+
+### Band Battle Coin Gacha 
+
+Band Battle Coin Gachas are accessed from the event page, and there you trade in coins for items from Marina. 
 
 ## Live Try Events
 
