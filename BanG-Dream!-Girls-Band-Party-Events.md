@@ -1,4 +1,4 @@
-Events are **limited-time** campaigns that provide players with various rewards for playing!
+Events are __limited-time__ campaigns that provide players with various rewards for playing!
 
 If there is an event currently going on in the game, then you can access its page by:
 ![How to access events](https://i.imgur.com/fyQ8BBb.png)
@@ -7,15 +7,33 @@ If there is an event currently going on in the game, then you can access its pag
 
 By visiting the event page, you can watch the event story, read the instructions on how to play, discover your event tier, and see all the rewards available! Common rewards for events include limited 2⭐ and 3⭐’s, exclusive titles, and much more!
 
-To learn more about each event and their own little quirks, check out their own respective wiki sections down below↓
+To learn about each event's little quirks as well as how to get the most out of events, check out the sections down below↓
 
-## Regular Events
+## General Event Tips
+It can be hard to know how to increase your point gain, or how to achieve higher song scores. Luckily, we've got a tip area right here to get you set on the right path!
+#### Build your team around the featured attribute and characters
+If you didn't already know, events have featured girls for every event! There are multiple areas where you can find this info _(event instructions, point gain page, etc.)_, but our favorite is the team building screen!
+![Teambuild view of featured attribute and girls](https://i.imgur.com/409r9rD.png)
+During an event, the chibis of all the featured girls will be shown along with the featured attribute, so you can instantly know how much of a point boost you'll be gaining with your team! _(Remember that while point boosts are nice, you still need to focus on your score too. If the featured attributes and girls cause you to gain too low a score, you'll end up with less points overall)_
+#### Don't worry about boost usage
+When you're playing an event, you will always at one point have some boosts to use. Unlike for most live rewards, during events, each boost will give you x5 more points, even if stacked. If you're someone without a lot of time on their hands, this can be extremely beneficial. 
+
+## Normal Events
 
 * Type of lives: Free and Multi lives
 * 2⭐ Point Goal: ???P
 * Sticker Point Goal: 50,000P
 * 3⭐ Point Goal: 150,000P
 * Quirks: Token Exchange Shop
+
+As these events debuted with GBP, it only makes sense for them to be the simplest! 
+
+To start earning some points in this event, head on over to either a free or multilive room to do a live! After you're done, points will be calculated and tokens rewarded based off your performance and the members in your team. This is all you need to do to participate in this event and earn some awesome rewards!
+
+###Token Exchange Shop
+The token exchange shop is a 
+
+Now, for those of you wanting to [be more efficent/effective/etc.] with this event, we've got some tips↓
 
 ## Challenge Events
 
