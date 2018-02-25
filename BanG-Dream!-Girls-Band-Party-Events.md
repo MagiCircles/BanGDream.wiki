@@ -69,19 +69,24 @@ Just like with normal events, you can earn points through both free and multi li
 ### Challenge Lives
 Now, you might be asking, "What are Challenge Lives?"
 
-Challenge Lives are __limited-time__ lives you can participate in for extra points and song score tiering! By heading over to the Free Challenge Live room, you can play one of the three featured songs for 200, 400, or 800 CP _(CP functions like boosts, with x1, x2, and x4 point gain)_. You get to pick your team just like in a normal free live room, seeing how strong each of your teams are _(we'll expand on this later)_, and then you just play the live as you normally would! After playing the song, you'll gain a significant amount of points! If you beat your latest record on the song, you also get a new __song score tier!__
+Challenge Lives are __limited-time__ lives you can participate in for extra points and song score tiering! By heading over to the Free Challenge Live room, you can play one of the three featured songs for 200, 400, or 800 CP _(CP functions like boosts, with x1, x2, and x4 point gain)_. You get to pick your team just like in a normal free live room, and then you just play the live as you normally would! After playing the song, you'll gain a significant amount of points! If you beat your latest record on the song, you also get a new __song score tier!__
 
 Song score tier? Yes, just like for points, there are tiers for your performance on the event song! The rewards for different song tiers can be found on the event page, but these tiers are primarily pursued by whales, as it focuses entirely on your team strength.
 
 ### Challenge Event Tips
 
-With challenge lives in the mix, this event gains a different type of tip list.
+Challenge events share many tips with normal events, however there are a few discrepencies.
 
 #### Don't waste CP
 CP is valuable, as they can gain you a substantial amount of bonus points! Whether you use 200, 400, or 800CP at a time doesn't matter, as long as you end up using it all in the end. If you aren't confident on how you'll perform on a song, we suggest you only use 200CP, saving the large amounts of CP for the songs you're best at! 
 
 #### Play every event song at every difficulty possible
 During free and multilives your song choice doesn't matter, but you shouldn't stick to just your favorite event song when doing challenge lives! There are a seperate set of rewards for the event songs, so even if you SS'd and FC'd the song before, you can still get some new goodies. Also, even if you aren't consistently good at higher difficulties, all it takes is one solid play of a song to get you a good song score ranking. The rewards for song score are low, but still worthwhile, so try to reach the highest rank you can!
+
+#### Teambuild for challenge lives seperately
+While the general tips speaks about how the featured attribute and characters give you more points, this doesn't work out the same with challenge lives. In challenge lives, your card's power gets boosted instead of your point gain. This means that some of your weaker cards that were giving you all these extra points aren't nearly as helpful as before, and should be replaced. 
+
+To build an optimal team for challenge lives, we suggest you start by building the strongest team you can _(Go to gameplay to find out how]_, and then start adding in cards of the featured attribute and girls! Check out the team select screen before a challenge live to see a team's current strength, and continue this process of trial-and-error until you've got the strongest team possible! 
 
 ## Band Battle Events
 
