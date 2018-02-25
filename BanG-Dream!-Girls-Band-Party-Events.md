@@ -43,6 +43,10 @@ When on the event page, click on your token count to arrive at the token exchang
 
 No matter the method, the result is the same, so make sure to visit the token shop once in a while during a normal event.
 
+### Normal Event Tips
+
+Normal events are pretty basic, so there isn't many tips to be given. Follow the general event tips and you should be good! 
+
 ## Challenge Events
 
 * Type of lives: Free, Multi, and Challenge lives
