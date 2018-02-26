@@ -3,6 +3,7 @@
 - [[Get started with BanG Dream! Girls Band Party|Home]]
 - [[BanG Dream! Girls Band Party Events]]
 - [[Cards & Gacha Overview]]
+- [[Translations Hub]]
 
 # Our Activities
 
