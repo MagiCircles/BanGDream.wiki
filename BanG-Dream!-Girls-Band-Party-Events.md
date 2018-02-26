@@ -153,4 +153,26 @@ Even if you hate the event song, you should play it at least once for the song s
 
 ![Collage with translations of in-game instruction for Live Try events](https://i.imgur.com/mVHhqok.png)
 
-This is basically the same but you need to do some special goals like FC every song in the game for some sparkly purple title that says I try real hard.
+Released almost a whole year after the game's release, this event type is by far the freshest. While this event primarily functions the same as a normal event, the addition of __live trials__ makes it a seperate entity.
+
+### Live Trials
+
+Live Trials are challenges the player can complete for additional rewards during the event! By clicking the checkmark on the event page, you can see your current set of trials! 
+
+During a live, if you fulfill the trial's requirements, you'll complete it, and then get a new trial to complete. Every trial completion rewards a considerable amount of extra points, but other goodies such as gold and training tickets are also common. 
+
+There are 5 types of trials with 10 seperate trials, and if you complete all of these you will receive the "Trial Master" title for that event, and unlock __EX trials__. EX Trials are 5 more difficult trials for each category, and if you can complete all of these, you will receive another event-themed title called "EX Trial Master". 
+
+That's it for Live Trials! They're no huge deal, but the extra rewards offered are worth at least a few tries!  
+
+### List of Live Trials (WIP)
+
+If you can't read Japanese, it can be really hard to know what live trials you have to complete! Luckily, Bandori.Party user [Daily](http://bandori.party/user/4290/Daily/) has provided us with translations of all the available trials! Please refer to the image below to see what trials you currently have. 
+
+### Live Trial Event Tips
+
+#### Try completing live trials in free live
+While you might not get as many normal event points from free live, for harder trials, the benefits of having your whole team's skills available become much more substantial. You get a flat amount of points per trial completed, so the trial completion reward will be just like you completed them in multilives. We also suggest you try these in free live when you have no boosts left, as then you won't be wasting x5 point gain from multilives on a trial. _(None of this applies for Co-Op trials of course, as those require multilives)_ 
+
+#### Build teams to complete live trials
+If you follow the tip up above for completing live trials, then you should be able to easily swap between teams. If you need to FC a song, or get less than 10 greats, then try making a team with only Perfect Lock cards. A healing team would be perfect for any life try, and if you really need a high individual score, then maybe a team of scorers will help! This doesn't help for Co-Op tries, but it should you with the majority of trials. 
