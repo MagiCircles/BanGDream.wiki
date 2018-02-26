@@ -11,7 +11,7 @@
 
 # Miscellaneous
 
-- [BanG Dream! Account Recovery Guide](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit?usp=drive_web)
+- [[Account Recovery Guide]]
 - [BanG Dream! Girls Band Party Story Translations](http://saion4718.wixsite.com/translations/bang-dream-gbp)
 - [[Translations Hub]]
 
