@@ -47,8 +47,6 @@ When on the event page, click on your token count to arrive at the token exchang
 No matter the method, the result is the same, so make sure to visit the token shop once in a while during a normal event.
 
 ### Normal Event Tips
-
-Normal events are pretty basic, but there are still a few things we can give you on them!
 #### Play Multilives for extra points
 You can play in whichever live room you want, but multilive rooms give significantly more points! Free lives are still good for those who like consistency _(multilives are more prone to DC's and varied scores)_ or have weak internet connections, but you should shoot for multilive rooms to maximize your point gain!
 
@@ -75,9 +73,6 @@ Challenge Lives are __limited-time__ lives you can participate in for extra poin
 Song score tier? Yes, just like for points, there are tiers for your performance on the event song! The rewards for different song tiers can be found on the event page, but these tiers are primarily pursued by whales, as it focuses entirely on your team strength.
 
 ### Challenge Event Tips
-
-Challenge events share many tips with normal events, however there are a few differences.
-
 #### Don't waste CP
 CP is valuable, as they can gain you a substantial amount of bonus points! Whether you use 200, 400, or 800CP at a time doesn't matter, as long as you end up using it all in the end. If you aren't confident on how you'll perform on a song, we suggest you only use 200CP, saving the large amounts of CP for the songs you're best at! 
 
@@ -132,8 +127,6 @@ Once there, you'll see Marina on the left side of the screen, and then a whole b
 That's about it for Marina's Gacha! It should be noted that you're pulling in boxes with limited contents, so you get to clear out a gacha box before getting a fresh one! It can be tedious for those who get the items they want early on, but for those with questionable luck, it guarantees that eventually you'll get that one special item! 
 
 ### Band Battle Event Tips
-With there being so many different things in band battles, it only makes sense for us to lend you some new tips!
-
 #### Don't Dodge Songs
 We don't promote people dodging in the first place, but it is critical during this event type. Unlike with all the other events, your flames are consumed once you enter song selection. There'll be an indicator the first time you try to enter a band battle live telling you this, so you're expected to know this going in. Alongside this, we also suggest that you try to use 1 boost at a time when possible, since all it takes is someone with a weak connection to make you lose all your flames. 
 
