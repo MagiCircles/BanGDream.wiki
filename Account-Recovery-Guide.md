@@ -12,9 +12,7 @@ If you lost your account, then you need to get in contact with CraftEgg. The way
 
 >    ■お問い合わせ内容：
 
->    ■発生日時：
-
->    　年　月　日　時　分頃
+>    ■発生日時： 年　月　日　時　分頃
 
 >    端末情報：
 
