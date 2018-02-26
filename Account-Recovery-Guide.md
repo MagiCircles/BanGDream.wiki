@@ -6,21 +6,10 @@ The guide that will be presented below is a shortened version of Bandori.Party s
 
 If you lost your account, then you need to get in contact with CraftEgg. The way to do this is through email! You'll need to send an email to "support_gbp@craftegg.co.jp" with at least the following:
 
->    プレイヤー名：[Player Name]
-
->    プレイヤーID：[ID ###]
-
->    ■お問い合わせ内容：
-
->    ■発生日時： 年　月　日　時　分頃
-
->    端末情報：
-
->    OS：[phone OS]
-
->    ご利用機種名：[phone model]
-
->    アプリバージョン：[bandori version]
+| JAPANESE | ENGLISH |
+|---------|-------------------|
+| 引き継ぎID及びパスワード | Transfer ID + Password |
+| プレイヤー名 | Player ID |
 
 If you have screenshots or any more info you can provide to identify the account, then add that in too. 
 
