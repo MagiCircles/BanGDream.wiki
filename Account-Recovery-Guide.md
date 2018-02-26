@@ -28,7 +28,7 @@ The first bullet point is suppose to be you explaining your inquiry. You could g
 
 ![Picture of two suggested phrases to use](https://i.imgur.com/siHMWDN.png)
 
-The second is the date and time of occurence, so fill that out in the format of Year/Month/Date/Hour/Minute
+The second is the date and time of occurence, so fill that out in the format of Year-Month-Day-Hour-Minute
 
 Once you have all this info, hit send, and wait for a reply.
 
