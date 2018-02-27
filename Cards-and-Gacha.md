@@ -21,8 +21,10 @@ In short, cards are the units that support you during lives. However, there are 
 |First Episode||A story specific to a card. This can be unlocked any time with the right materials|
 |Memorial Episode||A story specific to a card. This story can be unlocked after a card reaches its max level, assuming they have the right materials|
 
+### Practicing
+
 ### Skills
-As previously stated, skills are special abilities cards have that activate when a golden note is tapped in a live. There are a variety of skills in the game, but these are 5 main types.
+As previously stated, skills are special abilities cards have that activate when a __golden__ note is tapped in a live. There are a variety of skills in the game, but these are __5__ main types.
 
 |Skill Type|Japanese|English|
 |---------|---------|---------|
@@ -31,6 +33,10 @@ As previously stated, skills are special abilities cards have that activate when
 |Perfect Lock|__X__ 以上がすべてPERFECTになり 、__Z__ 秒間スコアが __Y__%UPする|All __X__+ notes turn into PERFECT notes and boosts score of all notes by __Y__% for the next __Z__ seconds|
 |Stamina-Based Score Up|__W__ 秒間スコアが __Y__%UP、発動時に自分のライフが __X__ 以上の場合はスコアが __Z__%UPする |For the next __W__ seconds, if life is above __X__, score boosted by __Y__%, otherwise, score boosted by __Z__% |
 |PERFECT Note Score Up|__X__ 秒間PERFECTのときのみ、スコアが __Y__% UPする|For the next __X__ seconds, score of PERFECT notes boosted by by __Y__% |
+
+Every skill in the game can be skill leveled with skill EXP. To get skill EXP, you must go to the __Skill Practice__ submenu, which is within the __Band__ menu. This menu will lead you to a menu very similar to the __Practice__ submenu, where you can choose a card to skill practice!
+
+To skill practice a card, you will either need to practice away duplicate cards, or practice with skill EXP tickets _(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)_. Once you skill leveled a card, the duration of their skill will increase! Cards can be skill leveled a maximum of 4 times. 
 
 ### Training
 
