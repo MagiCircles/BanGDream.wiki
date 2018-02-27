@@ -3,7 +3,6 @@
 In short, cards are the units that support you during lives. However, there are a lot of components that create a card
 
 ### Elements of a card
-
 |Name|Distinction|Effect|
 |---------|---------|---------|
 |Title||Title of the card. Used for identification purposes only|
@@ -23,6 +22,15 @@ In short, cards are the units that support you during lives. However, there are 
 |Memorial Episode||A story specific to a card. This story can be unlocked after a card reaches its max level, assuming they have the right materials|
 
 ### Skills
+As previously stated, skills are special abilities cards have that activate when a golden note is tapped in a live. There are a variety of skills in the game, but these are 5 main types.
+
+|Skill Type|Japanese|English|
+|---------|---------|---------|
+|Score Up|__X__ スコアが __Y__％UPする |For the next __X__ seconds, score of all notes boosted by __Y__%|
+|Life Recovery|ライフが __X__ 回復し 、__Z__ 秒間スコアが __Y__%UPする|Restores life by __X__ and boosts score of all notes by __Y__% for the next __Z__ seconds
+|Perfect Lock|__X__ 以上がすべてPERFECTになり 、__Z__ 秒間スコアが __Y__%UPする|All __X__+ notes turn into PERFECT notes and boosts score of all notes by __Y__% for the next __Z__ seconds|
+|Stamina-Based Score Up|__W__ 秒間スコアが __Y__%UP、発動時に自分のライフが __X__ 以上の場合はスコアが __Z__%UPする |For the next __W__ seconds, if life is above __X__, score boosted by __Y__%, otherwise, score boosted by __Z__% |
+|PERFECT Note Score Up|__X__ 秒間PERFECTのときのみ、スコアが __Y__% UPする|For the next __X__ seconds, score of PERFECT notes boosted by by __Y__% |
 
 ### Training
 
