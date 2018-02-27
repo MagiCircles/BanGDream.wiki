@@ -4,28 +4,55 @@ The guide that will be presented below is a shortened version of Bandori.Party s
 
 ## How to contact CraftEgg
 
-If you lost your account, then you need to get in contact with CraftEgg. The way to do this is through email! You'll need to send an email to "support_gbp@craftegg.co.jp" with at least the following:
+If you lost your account, then you need to get in contact with CraftEgg. The way to do this is through email! You'll need to send an email to "support_gbp@craftegg.co.jp" with as much of the following as possible:
 
 | JAPANESE | ENGLISH |
 |---------|-------------------|
 | 引き継ぎID及びパスワード | Transfer ID + Password |
 | プレイヤー名 | Player ID |
+|ランク|Player Rank|
+|所持スター数|Amount of stars|
+|メインバンドのメンバー|Members on main team (the team that shows up on your profile)|
+|スター購入履歴|Star purchase history- date when purchased especially useful|
+ゲーム内で最後に取った行動|Last thing you did in-game|
+|最後にログインした時間帯|Time you last logged in
+|ご利用当時の機種名【※必須※】|Model of your phone|
+|登録の誕生年月|Birthday (year and month only)|
+|アプリご利用開始日|Start date of account|
+|バンドランクが一番高いバンド名とランク|Highest ranking band|
+|バンド名：|Highest ranking band name|
+|ランク：|Highest ranking band rank|
+|(購入履歴がある場合)レシートメールを添付|Receipts on purchases|
 
 If you have screenshots or any more info you can provide to identify the account, then add that in too. 
 
-The first bullet point is suppose to be you explaining your inquiry. You could google translate what you want to say, or use one of these two suggested phrases:
+Alongside all this info should be two more bullet points after your player name and ID.
 
-![Picture of two suggested phrases to use](https://i.imgur.com/siHMWDN.png)
+### ■お問い合わせ内容：
 
+The first bullet point is suppose to be you explaining your inquiry. You could google translate what you want to say, or use one of these three suggested phrases:
+
+|Phrase in Japanese|English Translation|
+|---------|-------------------|
+|アカウントをなくしたの。スクリーンショットでてんぷしました。我が証拠ぞうしょゆうけんです。助たすけてもらいありがとう。|I lost my account. I have attached some screenshots. It should prove my ownership of the account, thank you for helping me.|
+|アカウントをなくしたの。アカウント回復フォームを添付しました。助たすけてもらいありがとう。|I lost my account. I have attached an account recovery form. Thank you for helping me.|
+
+### ■発生日時：年　月　日　時　分頃
 The second is the date and time of occurence, so fill that out in the format of Year-Month-Day-Hour-Minute
 
 Once you have all this info, hit send, and wait for a reply.
 
 ## Replying
 
-If the info you provided wasn't enough, then they'll likely send a reply asking for more info. You can google translate everything sent back, but here's a list of common responses players have received before to help you with this process:
+If the info you provided wasn't enough, then they'll likely send a reply asking for more info. Check the phrases up above for guidance, and if they aren't enough, then look towards google translate _(or a fellow Japanese translator, if you know any)_
 
-![Common responses from CraftEgg](https://i.imgur.com/NVhdpIi.png)
+If you're sending back additional information to help recover your account, we suggest you attach this following phrase: 
+
+|Phrase in Japanese|English Translation|
+|---------|-------------------|
+| 私は要求された情報を添付しました。 あなたの時間をありがとう。|I attached the requested information. Thank you for your time.|
+
+This isn't mandatory, but it makes the email seem like there is a person behind the email instead of just a machine, which we think helps in the account recovery process
 
 ## Conclusion
 
