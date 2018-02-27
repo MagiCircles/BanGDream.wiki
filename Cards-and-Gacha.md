@@ -25,7 +25,7 @@ In short, cards are the units that support you during lives. However, there are 
 
 As shown up above, cards have levels which effect their stats. Increasing their stats makes them more powerful, so naturally you'd want to level them up, right? To get started on leveling up cards, you must first visit the __Practice__ submenu from the __Band__ menu. From there, you'll be met with a list of cards you can practice! 
 
-To practice a card, you must have practice tickets available _(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)_. By clicking the red button presented at the bottom right, the card will use the tickets, making them disappear from your inventory, and increasing their EXP! 
+To practice a card, you must have practice tickets available *(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)*. By clicking the red button presented at the bottom right, the card will use the tickets, making them disappear from your inventory, and increasing their EXP! 
 
 Depending on the card's rarity, a different amount of EXP is needed to level the card. Alongside this, cards have different maximum levels depending on rarity.
 
@@ -51,7 +51,7 @@ As previously stated, skills are special abilities cards have that activate when
 
 Every skill in the game can be skill leveled with skill EXP. To get skill EXP, you must go to the __Skill Practice__ submenu, which is within the __Band__ menu. This menu will lead you to a menu very similar to the __Practice__ submenu, where you can choose a card to skill practice!
 
-To skill practice a card, you will either need to practice away duplicate cards, or practice with skill EXP tickets _(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)_. Once you skill leveled a card, the duration of their skill will increase! Cards can be skill leveled a maximum of 4 times, with different exp requirements depending on the rarity. 
+To skill practice a card, you will either need to practice away duplicate cards, or practice with skill EXP tickets *(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)*. Once you skill leveled a card, the duration of their skill will increase! Cards can be skill leveled a maximum of 4 times, with different exp requirements depending on the rarity. 
 
 ### Training
 
