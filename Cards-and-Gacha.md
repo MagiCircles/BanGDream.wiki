@@ -8,20 +8,20 @@ Here is a compiled list of elements in a card.
 |Location on Card View|Name|Effect|
 |---------|---------|---------|
 |1.|Title|Title of the card. Used for identification purposes only|
-|2.|Character Name||Name of the [character](https://bandori.party/members/) for this card. Used for teambuilding, story unlocks, and event boosts|
-|Card Art||Art of the card's character. There is an untrained and trained version of the card art, with them being interchangable after training. Card art is simply cosmetics|
-|Attribute|![Pure](https://i.bandori.party/static/img/i_attribute/3.png) ![Cool](https://i.bandori.party/static/img/i_attribute/2.png) ![Happy](https://i.bandori.party/static/img/i_attribute/4.png) ![Power](https://i.bandori.party/static/img/i_attribute/1.png)|This is the type of a card|
-|Rarity|![1&2⭐ star](https://i.bandori.party/static/img/star_untrained.png) ![3 and 4⭐ star](https://i.bandori.party/static/img/star_trained.png)|Represented by ⭐'s, rarity tells players how common the card is, as well as how relatively strong it is. There are 4 rarities overall, with 1 being the lowest and 4 the highest|
-|Level||A number representing how much experience a card has gained. The more experience a card has, the higher its stats|
-|Performance||A card stat colored red. Currently has no effect, minus contributing to Overall|
-|Technique||A card stat colored blue. Currently has no effect, minus contributing to Overall|
-|Visual||A card stat colored yellow. Currently has no effect, minus contributing to Overall|
-|Overall||The card's overall statistical power. Overall is the sum of perfomance, technique, and visual|
-|Skill Name||The name of the card's special ability|
-|Skill Level||A number representing how much skill experience a card has gained. The higher the skill level, the longer its skill will stay activated|
-|Skill||The card's special ability|
-|First Episode||A story specific to a card. This can be unlocked any time with the right materials|
-|Memorial Episode||A story specific to a card. This story can be unlocked after a card is trained and reaches its max level, assuming they have the right materials|
+|2.|Character Name|Name of the [character](https://bandori.party/members/) for this card. Used for teambuilding, story unlocks, and event boosts|
+|3.|Card Art|Art of the card's character. There is an untrained and trained version of the card art, with them being interchangable after training. Card art is simply cosmetics|
+|4.|Attribute|This is the type of a card|
+|5.|Rarity|Represented by ⭐'s, rarity tells players how common the card is, as well as how relatively strong it is. There are 4 rarities overall, with 1 being the lowest and 4 the highest|
+|6.|Level|A number representing how much experience a card has gained. The more experience a card has, the higher its stats|
+|7.|Performance|A card stat colored red. Currently has no effect, minus contributing to Overall|
+|8.|Technique|A card stat colored blue. Currently has no effect, minus contributing to Overall|
+|9.|Visual|A card stat colored yellow. Currently has no effect, minus contributing to Overall|
+|10.|Overall|The card's overall statistical power. Overall is the sum of perfomance, technique, and visual|
+|11.|Skill Name|The name of the card's special ability|
+|12.|Skill Level|A number representing how much skill experience a card has gained. The higher the skill level, the longer its skill will stay activated|
+|13.|Skill|The card's special ability|
+|14.|First Episode|A story specific to a card. This can be unlocked any time with the right materials|
+|15.|Memorial Episode|A story specific to a card. This story can be unlocked after a card is trained and reaches its max level, assuming they have the right materials|
 
 ### Practicing
 As shown up above, cards have levels which effect their stats. Increasing their stats makes them more powerful, so naturally you'd want to level them up, right? To get started on leveling up cards, you must first visit the Practice submenu from the Band menu. From there, you'll be met with a list of cards you can practice! 
