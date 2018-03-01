@@ -66,4 +66,16 @@ For those of you wanting a numbers run-down on training, check out this chart↓
 |3⭐|40|![small fragment](https://i.imgur.com/f6aQ353.png)![medium fragment](https://i.imgur.com/IudOj36.png) 1000 & 300| ![Pink drop](https://i.imgur.com/LZddeY0.png) 3|+300|50|
 |4⭐|50|![medium fragment](https://i.imgur.com/RsCUdg8.png)![large fragment](https://i.imgur.com/5YEnJ7L.png) 500 & 50| ![Pink drop](https://i.imgur.com/LZddeY0.png) 10|+400|60|
 
+### Obtaining Cards
+Knowing about cards are great, but all of this information is pointless unless you have cards! So, let us go over the ways to get a card.
+
+#### Gifts
+Sometimes in GBP, you will receive cards as a gift! They are usually for special moments, like completing the tutorial, reading a band's story, or for some promotional campaign _(1⭐'s and "promos" fill this category)_.
+#### Events
+This is touched upon some in [Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events), but some cards are rewarded to players for their performance during an event! Minus the [first event Kasumi](https://bandori.party/card/601/Kasumi-Toyama-Cool-Cherry-Blossom-Viewing-with-Everyone/) on JP, all of these cards just require you to gain a certain amount of points
+#### Gachas
+The classic staple of mobage games--gachas! We all know how gachas work, so there's no need to go into that!!!
+
+...Just kidding, we're going to go over gachas.
+
 ## What are Gachas? (WIP)
