@@ -5,7 +5,7 @@ In short, cards are the units that support you during lives. However, there are 
 ### Elements of a card
 Here is a compiled list of elements in a card.
 
-|Location on Card View|Name|Effect|
+|Reference Number|Name|Effect|
 |---------|---------|---------|
 |1.|Title|Title of the card. Used for identification purposes only|
 |2.|Character Name|Name of the [character](https://bandori.party/members/) for this card. Used for teambuilding, story unlocks, and event boosts|
