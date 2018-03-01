@@ -5,10 +5,10 @@ In short, cards are the units that support you during lives. However, there are 
 ### Elements of a card
 Here is a compiled list of elements in a card.
 
-|Name|Distinction|Effect|
-|---------|---------|---------|
-|Title||Title of the card. Used for identification purposes only|
-|Character Name||Name of the [character](https://bandori.party/members/) for this card. Used for teambuilding, story unlocks, and event boosts|
+|Location on Card View|Name|Effect|
+|---------|---------|---------|---------|
+|1.|Title|Title of the card. Used for identification purposes only|
+|2.|Character Name||Name of the [character](https://bandori.party/members/) for this card. Used for teambuilding, story unlocks, and event boosts|
 |Card Art||Art of the card's character. There is an untrained and trained version of the card art, with them being interchangable after training. Card art is simply cosmetics|
 |Attribute|![Pure](https://i.bandori.party/static/img/i_attribute/3.png) ![Cool](https://i.bandori.party/static/img/i_attribute/2.png) ![Happy](https://i.bandori.party/static/img/i_attribute/4.png) ![Power](https://i.bandori.party/static/img/i_attribute/1.png)|This is the type of a card|
 |Rarity|![1&2⭐ star](https://i.bandori.party/static/img/star_untrained.png) ![3 and 4⭐ star](https://i.bandori.party/static/img/star_trained.png)|Represented by ⭐'s, rarity tells players how common the card is, as well as how relatively strong it is. There are 4 rarities overall, with 1 being the lowest and 4 the highest|
