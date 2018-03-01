@@ -51,8 +51,17 @@ Every skill in the game can be skill leveled with skill EXP. To get skill EXP, y
 To skill practice a card, you will either need to practice away duplicate cards, or practice with skill EXP tickets *(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)*. Once you skill leveled a card, the duration of their skill will increase! Cards can be skill leveled a maximum of 4 times, with different exp requirements depending on the rarity. 
 
 ### Training
-Do you like unlocking more card art, and boosting the stats of your card? Yeah? Then you'll love training!
+Training is a way to unlock a card's true potential! It increases a card's max level by 10, boosts its stats, makes its final card story unlockable, __AND__ gives you a second piece of art for that respective card! How exactly do you go about doing all this?
 
-Training is 
+So to start off, you must have a 3 or 4⭐ card that is at its current max level. Only 3 and 4⭐'s are trainable, and you won't be able to select them until they're at max level. Go to the Training submenu, which is found within the Band menu. Here, you'll see a list of all your current trainable cards, with symbols of various materials next to them. To train a card, you must have all of the required materials *(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)*. If you do not have enough materials to train a card, the card's row will be dimmed. If it isn't dimmed, that means that you have everything you need to train your card! Hit the red button twice, and the magic begins! 
+
+A little cutscene where your card switches its art will happen, and then a popup with your card's new stats will appear. With that, your card has been trained!
+
+For those of you wanting a numbers run-down on training, check out this chart↓
+
+|Rarity|Untrained Max Level|Attribute Materials Required|Other Materials|Stat Increase|Trained Max Level|
+|---------|---------|---------|---------|---------|---------|
+|3⭐|40|![small fragment](https://i.imgur.com/f6aQ353.png)![medium fragment](https://i.imgur.com/IudOj36.png) 1000 & 300| ![Pink drop](https://i.imgur.com/LZddeY0.png) 3|+300|50|
+|4⭐|50|![medium fragment](https://i.imgur.com/RsCUdg8.png)![large fragment](https://i.imgur.com/5YEnJ7L.png) 500 & 50| ![Pink drop](https://i.imgur.com/LZddeY0.png) 10|+400|60|
 
 ## What are Gachas? (WIP)
