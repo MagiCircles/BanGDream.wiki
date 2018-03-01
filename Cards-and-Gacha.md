@@ -19,7 +19,7 @@ In short, cards are the units that support you during lives. However, there are 
 |Skill Level||A number representing how much skill experience a card has gained. The higher the skill level, the longer its skill will stay activated|
 |Skill||The card's special ability|
 |First Episode||A story specific to a card. This can be unlocked any time with the right materials|
-|Memorial Episode||A story specific to a card. This story can be unlocked after a card reaches its max level, assuming they have the right materials|
+|Memorial Episode||A story specific to a card. This story can be unlocked after a card is trained and reaches its max level, assuming they have the right materials|
 
 ### Practicing
 As shown up above, cards have levels which effect their stats. Increasing their stats makes them more powerful, so naturally you'd want to level them up, right? To get started on leveling up cards, you must first visit the Practice submenu from the Band menu. From there, you'll be met with a list of cards you can practice! 
