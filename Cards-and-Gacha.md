@@ -1,4 +1,4 @@
-## What are Cards?
+## What are Cards? (WIP)
 
 In short, cards are the units that support you during lives. However, there are lots of components and activities revolving around cards. 
 
@@ -57,7 +57,7 @@ Training is a way to unlock a card's true potential! It increases a card's max l
 
 So to start off, you must have a 3 or 4⭐ card that is at its current max level. Only 3 and 4⭐'s are trainable, and you won't be able to select them until they're at max level. Go to the Training submenu, which is found within the Band menu. Here, you'll see a list of all your current trainable cards, with symbols of various materials next to them. To train a card, you must have all of the required materials *(Check out the [item list](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) to find out how to obtain them)*. If you do not have enough materials to train a card, the card's row will be dimmed. If it isn't dimmed, that means that you have everything you need to train your card! Hit the red button twice, and the magic begins! 
 
-A little cutscene where your card switches its art will happen, and then a popup with your card's new stats will appear. With that, your card has been trained!
+A little cutscene where your card gains its trained art will happen, and then a popup with your card's new stats will appear. With that, your card has been trained!
 
 For those of you wanting a numbers run-down on training, check out this chart↓
 
@@ -74,8 +74,72 @@ Sometimes in GBP, you will receive cards as a gift! They are usually for special
 #### Events
 This is touched upon some in [Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events), but some cards are rewarded to players for their performance during an event! Minus the [first event Kasumi](https://bandori.party/card/601/Kasumi-Toyama-Cool-Cherry-Blossom-Viewing-with-Everyone/) on JP, all of these cards just require you to gain a certain amount of points
 #### Gachas
-The classic staple of mobage games--gachas! We all know how gachas work, so there's no need to go into that!!!
+The classic staple of mobage games--gachas! We all know how gachas work, so there's no need to go into that! ^o^/
 
 ...Just kidding, we're going to go over gachas.
 
 ## What are Gachas? (WIP)
+
+A gacha is some kind of container that provides __random__ items in exchange for currency. In terms of Bandori, you can scout in a virtual box that provides a random card in exchange for ⭐'s or special tickets! This act is often called scouting, so we'll use this term for the rest of this section. 
+
+There are 3 rarities you can scout in these boxes currently, with different rates. The most common rates for these rarities are as follows: 
+
+|Rarity|Odds per pull|
+|-|-|
+|4⭐|1.5%|
+|3⭐|8.5%|
+|2⭐|90%|
+
+#### Navigating & Using the Gacha page
+
+To use gachas, you have to first navigate to them! Hit the red button titled "Gacha" between the Band menu and the carousel to access all the current gachas. 
+
+From here, there will be a list of gachas to the left, with details and scouting buttons on the right. If you want to scout, just navigate to your desired gacha, double-check that you have enough currency for your scout, and hit the scouting button. You'll reach a short loading screen, and then will be met with an envelope. The card(s) you scout will pop out one at a time, and at the end you'll have a preview of all the cards you scouted. Now, you can either hit the white button to scout again (if you have enough currency), or hit the red button to return to the gacha page. 
+
+That's all you need to know to use gachas! With these simple instructions, you should be able to collect cards in no time.
+
+### Gacha Box Types
+
+Some gachas have cards available for a limited-time only, while others have cards that will be scoutable forever. Some gachas have rate-up for certain attributes, while others guarantees cards of certain rarities, such as 4⭐'s! Alongside the different currency requirements, the plethora of gacha box types can get quite confusing. So, let us break them down for you hear and now!
+
+#### Main Gacha
+
+* Card Types Available: Limited and/or Permanent
+* Rate-Up: Featured cards
+* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Solo Ticket
+
+The is the main gacha box in the game! This is the box where all the new cards go, getting a rate-up for the duration of their respective event. While limited cards leave this box after their featured period is over, permanent cards will stay for all future gachas too! With so many easy ways to scout, these are the most common gacha boxes to scout in. 
+
+#### Rate-Up Gacha
+
+* Card Types Available: Permanent
+* Rate-Up: A specific attribute and/or band
+* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Solo Ticket
+
+These gachas are similar to the main gacha box, with the exception of their special rate-up! So far the Japanese version has only experienced attribute rate-up gachas, but the Taiwanese version has had band rate-ups too! These gachas are best suited for those trying to build up specific teams, since the game's teambuilding is band and attribute-based. 
+
+#### 4⭐ Guarantee Gacha
+
+* Card Types Available: Permanent
+* Rate-Up: None
+* Scouting: 10 pulls for  2500 __PAID__ ⭐'s
+
+Sometimes when there are special events going on, a 4⭐ guarantee gacha will occur! Minus 1 pull being guaranteed as a 4⭐, these gachas have normal rates. You can only scout once in this gacha per occurence, so anyone who scouts in these only does it once. 
+
+#### Dream Festival Gacha
+
+* Card Types Available: DreamFest and/or Permanent
+* Rate-Up: 3% for a 4⭐, and normal rate-up for featured cards
+* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Red Solo Ticket
+
+Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! They also featured a few cards from the next gacha early, giving players a better chance at some amazing cards. Whether this trend will stay for the next DreamFest is unclear, but the 3% rate-up alone is enough to make players love scouting in these boxes!
+
+#### Golden Ticket Gacha
+
+* Card Types Available: Permanent
+* Rate-Up: 90% for a 3⭐, 10% for a 4⭐
+* Scouting: 1 pull for a GACHA TICKET, 10 pulls for 10 GACHA TICKETs
+
+This never-ending gacha features the majority of permanent cards in the game! Every month or so it gets an additon of permanent cards from a few months back, so that you'll always have a chance at some relatively new cards. Since gacha tickets are earned through michelle stickers, this gacha is not scouted in that often, despite its high rates. 
+
+There are a few other special gacha boxes with their own special conditions, but they're too infrequent to define as a "gacha" type. Every gacha has a short description and showcases every card available with their rates, so with this you should be able to get the gist of what a gacha is. 
