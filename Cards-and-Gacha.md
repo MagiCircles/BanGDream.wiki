@@ -86,9 +86,9 @@ There are 3 rarities you can scout in these boxes currently, with different rate
 
 |Rarity|Odds per pull|
 |-|-|
-|4⭐|1.5%|
+|4⭐|3%|
 |3⭐|8.5%|
-|2⭐|90%|
+|2⭐|88.5%|
 
 #### Navigating & Using the Gacha page
 
@@ -129,7 +129,7 @@ Sometimes when there are special events going on, a 4⭐ guarantee gacha will oc
 #### Dream Festival Gacha
 
 * Card Types Available: DreamFest and/or Permanent
-* Rate-Up: 3% for a 4⭐, and normal rate-up for featured cards
+* Rate-Up: 6% for a 4⭐, and normal rate-up for featured cards
 * Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Red Solo Ticket
 
 Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! They also featured a few cards from the next gacha early, giving players a better chance at some amazing cards. Whether this trend will stay for the next DreamFest is unclear, but the 3% rate-up alone is enough to make players love scouting in these boxes!
