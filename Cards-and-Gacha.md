@@ -110,13 +110,13 @@ Some gachas have cards available for a limited-time only, while others have card
 
 The is the main gacha box in the game! This is the box where all the new cards go, getting a rate-up for the duration of their respective event. While limited cards leave this box after their featured period is over, permanent cards will stay for all future gachas too! With so many easy ways to scout, these are the most common gacha boxes to scout in. 
 
-#### Rate-Up Gacha
+#### Rate-Up & Only Gachas
 
 * Card Types Available: Permanent
-* Rate-Up: A specific attribute and/or band
+* Featured Cards: A specific attribute and/or band
 * Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Solo Ticket
 
-These gachas are similar to the main gacha box, with the exception of their special rate-up! So far the Japanese version has only experienced attribute rate-up gachas, but the Taiwanese version has had band rate-ups too! These gachas are best suited for those trying to build up specific teams, since the game's teambuilding is band and attribute-based. 
+These gachas are similar to the main gacha box, with the exception of their special rate-up! So far the Japanese version has only experienced attribute rate-up and only gachas, but the Taiwanese version has had band rate-ups too! These gachas are best suited for those trying to build up specific teams, since the game's teambuilding is band and attribute-based. 
 
 #### 4⭐ Guarantee Gacha
 
