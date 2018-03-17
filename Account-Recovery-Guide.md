@@ -1,3 +1,5 @@
+#OUTDATED. REWORK WIP
+
 Did you forget your transfer code? Accidentally break your phone in two, and have no way to access your account? If so, we've got you covered! 
 
 The guide that will be presented below is a shortened version of Bandori.Party staff member [Passionate's](https://bandori.party/user/Passionate/) account recovery guide, so please go to the link [HERE](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit#heading=h.pc4zvv8ue1a0) for the full version.
