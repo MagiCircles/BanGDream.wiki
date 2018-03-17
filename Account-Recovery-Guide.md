@@ -1,4 +1,4 @@
-#OUTDATED. REWORK WIP
+# OUTDATED. REWORK WIP
 
 Did you forget your transfer code? Accidentally break your phone in two, and have no way to access your account? If so, we've got you covered! 
 
