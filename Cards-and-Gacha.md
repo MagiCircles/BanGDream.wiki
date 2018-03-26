@@ -119,20 +119,28 @@ The is the main gacha box in the game! This is the box where all the new cards g
 These gachas are similar to the main gacha box, with the exception of their special rate-up! So far the Japanese version has only experienced attribute rate-up and only gachas, but the Taiwanese version has had band rate-ups too! These gachas are best suited for those trying to build up specific teams, since the game's teambuilding is band and attribute-based. 
 
 #### 4⭐ Guarantee Gacha
-![Temp Image fo 4star guarantee gacha](https://cdn.discordapp.com/attachments/320395482247462913/427677466551648276/DTT34E4VMAAwBoI.png)
+![Image fo 4star guarantee gacha](https://cdn.discordapp.com/attachments/320395482247462913/427691018494672896/Screenshot_20180326-005105.png)
 * Card Types Available: Permanent
 * Rate-Up: None
 * Scouting: 10 pulls for  2500 __PAID__ ⭐'s
 
-Sometimes when there are special events going on, a 4⭐ guarantee gacha will occur! Minus 1 pull being guaranteed as a 4⭐, these gachas have normal rates. You can only scout once in this gacha per occurence, so anyone who scouts in these only does it once. 
+Sometimes when there are special events going on, a 4⭐ guarantee gacha will occur! Minus 1 pull being guaranteed as a 4⭐, these gachas have normal rates. You can only scout once in this gacha per occurence, so nobody gets a ridiculous amount of anyone 4⭐'s from these.
 
 #### Dream Festival Gacha
 ![Temp Image of DreamFest Gacha](https://i.imgur.com/vloRx4b.jpg)
 * Card Types Available: DreamFest and/or Permanent
 * Rate-Up: 6% for a 4⭐, and normal rate-up for featured cards
-* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Red Solo Ticket
+* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s
 
 Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! They also featured a few cards from the next gacha early, giving players a better chance at some amazing cards. Whether this trend will stay for the next DreamFest is unclear, but the 3% rate-up alone is enough to make players love scouting in these boxes!
+
+#### Miracle Ticket Gacha
+![Image of Miracle Ticket Gacha](https://cdn.discordapp.com/attachments/420070685151592459/427908247702470668/MIRACLE_TICKET_YAY.jpg)
+* Card Types Available: Permanent
+* Rate-Up: None
+* Scouting: 10 pulls AND a Miracle Ticket for 2500 __PAID__ ⭐'s
+
+Introduced during GBP's 1st anniversary, this gacha is basically just a normal 10-pull a special reward--the Miracle Ticket! Players can trade Miracle Tickets in the exchange shop for a permanent 4⭐ of their choosing, making many people's wishes come true. You may only be able to scout in these once per appearance, but many are satisfied just to _finally_ have that one 4⭐.
 
 #### Golden Ticket Gacha
 ![Image of Golden Ticket Gacha](https://i.imgur.com/Sk1Gs0B.jpg)
