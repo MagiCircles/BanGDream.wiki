@@ -103,7 +103,7 @@ That's all you need to know to use gachas! With these simple instructions, you s
 Some gachas have cards available for a limited-time only, while others have cards that will be scoutable forever. Some gachas have rate-up for certain attributes, while others guarantees cards of certain rarities, such as 4⭐'s! Alongside the different currency requirements, the plethora of gacha box types can get quite confusing. So, let us break them down for you hear and now!
 
 #### Main Gacha
-
+![Image of Main Gacha](https://i.imgur.com/tvjI85s.jpg)
 * Card Types Available: Limited and/or Permanent
 * Rate-Up: Featured cards
 * Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Solo Ticket
@@ -111,7 +111,7 @@ Some gachas have cards available for a limited-time only, while others have card
 The is the main gacha box in the game! This is the box where all the new cards go, getting a rate-up for the duration of their respective event. While limited cards leave this box after their featured period is over, permanent cards will stay for all future gachas too! With so many easy ways to scout, these are the most common gacha boxes to scout in. 
 
 #### Rate-Up & Only Gachas
-
+![Image of Rate Up Gachas](https://i.imgur.com/5eSJ8oc.jpg)
 * Card Types Available: Permanent
 * Featured Cards: A specific attribute and/or band
 * Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Solo Ticket
@@ -127,7 +127,7 @@ These gachas are similar to the main gacha box, with the exception of their spec
 Sometimes when there are special events going on, a 4⭐ guarantee gacha will occur! Minus 1 pull being guaranteed as a 4⭐, these gachas have normal rates. You can only scout once in this gacha per occurence, so anyone who scouts in these only does it once. 
 
 #### Dream Festival Gacha
-
+![Temp Image of DreamFest Gacha](https://i.imgur.com/vloRx4b.jpg)
 * Card Types Available: DreamFest and/or Permanent
 * Rate-Up: 6% for a 4⭐, and normal rate-up for featured cards
 * Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s, 1 pull for a Red Solo Ticket
@@ -135,7 +135,7 @@ Sometimes when there are special events going on, a 4⭐ guarantee gacha will oc
 Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! They also featured a few cards from the next gacha early, giving players a better chance at some amazing cards. Whether this trend will stay for the next DreamFest is unclear, but the 3% rate-up alone is enough to make players love scouting in these boxes!
 
 #### Golden Ticket Gacha
-
+![Image of Golden Ticket Gacha](https://i.imgur.com/Sk1Gs0B.jpg)
 * Card Types Available: Permanent
 * Rate-Up: 90% for a 3⭐, 10% for a 4⭐
 * Scouting: 1 pull for a GACHA TICKET, 10 pulls for 10 GACHA TICKETs
