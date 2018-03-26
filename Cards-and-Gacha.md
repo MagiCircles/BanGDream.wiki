@@ -119,7 +119,7 @@ The is the main gacha box in the game! This is the box where all the new cards g
 These gachas are similar to the main gacha box, with the exception of their special rate-up! So far the Japanese version has only experienced attribute rate-up and only gachas, but the Taiwanese version has had band rate-ups too! These gachas are best suited for those trying to build up specific teams, since the game's teambuilding is band and attribute-based. 
 
 #### 4⭐ Guarantee Gacha
-
+![Temp Image fo 4star guarantee gacha](https://cdn.discordapp.com/attachments/320395482247462913/427677466551648276/DTT34E4VMAAwBoI.png)
 * Card Types Available: Permanent
 * Rate-Up: None
 * Scouting: 10 pulls for  2500 __PAID__ ⭐'s
