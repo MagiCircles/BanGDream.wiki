@@ -44,6 +44,23 @@ Everything else will play out the same as a normal multilive, except for the fin
 With that, you should have all the knowledge you need to create and participate in private multilives!
 
 # Band Management (WIP)
+One big facet to lives is your 5-girl band! With the strength and skills of your cards, you are able to clear higher difficulties, reach higher scores, and achieve higher combos! 
 
-## Team-Building
+However, to truly take advantage of your band, you must know how to manage it!
+
+To start managing your team, tap on "BAND EDIT", which can be found in the __Band__ submenu. Once here, you will be greeted with one of your bands. To the right will be the band's stamina, their initial band power, their overall performance, overall technique, and overall visual. Above all these stats will be buttons labeled with numbers, so that you can easily switch between your different bands. To the left of these is a box to change your band's name and a "Set as Main" button, which will set the currently selected band as your default band.
+
+Band-building for special scenarios such as events is already briefly explained in the [event section of this wiki](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events#general-event-tips), but for normal goals such as getting a high score, here is what you should do.
+
+To start building your band, click on one of your current band member's icons! A screen with all of your available cards will pop up, where you can select who to swap out. By tapping on a card, you can see the difference between the two cards! Try to find the cards with the greatest overall power, and add them to your team. With this, your team should theoretically have it's highest band power! Nice and simple, right?
+
+However, once you factor in equipment, things get a little more tricky.
+
 ## Equipment
+What are equipments? 
+
+Equipments are items that boost the overall power of your band! With the rewards you get from lives and events, you can purchase these items from various overworld shops! The boosts vary in percentage and effects, but they all apply to certain characters and attributes. Because of this, band-building is often done with a focus on certain attributes and members. 
+
+After constructing a base team, we suggest that you look more closely at the different cards you have of each band in each attribute. Do you have lots of high-level pure Roselia cards? Or perhaps all your Hello, Happy World! cards are cool? Try building teams like this, and see what you get! After constructing these teams, click the circle in the bottom right _(can also be found on the overworld)_ to set your equipment! You can search through your equipment and set what you want to use, or you can automatically let the game do it for you with the top right button! Just select which attribute and band you want to focus your boosts on, and the game will set it up for you! After doing this, just enter the multilive menu to see your real band power. Lather, rinse, and repeat this until you get your most powerful band!
+
+Once in a while due to skills or higher stats your teams might be best off mixed, with members of some other group or attributes involved. However, an optimal band would majorly feature one attribute and/or group, so aim for this the next time you set up your band. 
