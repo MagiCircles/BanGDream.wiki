@@ -43,9 +43,6 @@ Everything else will play out the same as a normal multilive, except for the fin
 
 With that, you should have all the knowledge you need to create and participate in private multilives!
 
-
-## Score System
-
 # Band Management (WIP)
 
 ## Team-Building
