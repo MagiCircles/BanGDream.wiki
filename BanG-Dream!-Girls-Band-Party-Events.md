@@ -24,7 +24,7 @@ When you're playing an event, you will always at one point have some boosts to u
 ## Normal Events
 
 * Type of lives: Free and Multi lives
-* 2⭐ Point Goal: ???P
+* 2⭐ Point Goal: 30,000P
 * Sticker Point Goal: 50,000P
 * 3⭐ Point Goal: 150,000P
 * Quirks: Token Exchange Shop
@@ -48,7 +48,7 @@ No matter the method, the result is the same, so make sure to visit the token sh
 
 ### Normal Event Tips
 #### Play Multilives for extra points
-You can play in whichever live room you want, but multilive rooms give significantly more points! Free lives are still good for those who like consistency _(multilives are more prone to DC's and varied scores)_ or have weak internet connections, but you should shoot for multilive rooms to maximize your point gain!
+You can play in either free live or multilive, but multilive rooms give significantly more points! Free lives are still good for those who like consistency _(multilives are more prone to DC's and varied scores)_  have weak internet connections, or want to Full Combo that *one* song and you don't want to pester other players by continuously choosing the same song/risking DC. Regardless, you should shoot for multilive rooms to maximize your point gain!
 
 #### There are no song tiers, so play whatever you want!
 Lots of event types have tiers for your score on a song, but not normal events! Normal events feature only point tiers, so you should just play whatever song suits your fancy _(that you don't exhaust on)_
@@ -87,8 +87,8 @@ To build an optimal team for challenge lives, we suggest you start by building t
 ## Band Battle Events
 
 * Type of lives: Band Battle Lives
-* 2⭐ Point Goal: ???P
-* Sticker Point Goal: ???P
+* 2⭐ Point Goal: 15,000P
+* Sticker Point Goal: 25,000P
 * 3⭐ Point Goal: 75,000P
 * Quirks: VS Coins & Band Battles
 
@@ -102,15 +102,15 @@ Band battle lives? Marina's Gacha? No other events feature these, so they take a
 
 Band Battle lives are the band battle equivalent of a challenge live! Just like for challenge lives, the button to access the lives are purple, but they are beside the multilive button. The reason for this is that band battles are essentially multilives, just with a few differences. 
 
-To start, the gameplay for band battles are the same as free lives! You see all the chibis of the girls on your team instead of everybody's center, and the skills that activate are strictly your own. In the top left you can see the other 4 player's combos, as well as their current scores _(their icon outline matches with the score bar)_, but you are much more seperated from them then in usual multilives. 
+To start, the gameplay for band battles are similar to free lives! You see all the chibis of the girls on your team instead of everybody's center, and the skills that activate are strictly your own. In the top left you can see the other 4 player's combos, as well as their current scores _(their icon outline matches with the score bar)_, but you are much more seperated from them then in usual multilives. 
 
-After the live, unlike normal multilives, you receive placements based off your overall score! Once you arrive at the point gain screen, you will gain points and VS coins based off your performance and placement. After that, you return to the band battle select screen, ready to play another live. 
+After the live, unlike normal multilives, you receive placements based off your overall score! Once you arrive at the point gain screen, you will gain points and VS coins based off your performance and placement. You will gain more points being 1st place than being in 5th. After that, you return to the band battle select screen, ready to play another live. 
 
 ### Band Battle Live Rooms
 
 The differences for band battles don't just stop in their gameplay, as even the available rooms and how they function for matchmaking change too!
 
-The first room to the left is the Event Song room. In this room, you can play a band battle live of the event song for points, as well as for song score tier! You enter the room like normal, but once everyone is inside, the event song is immediately chosen! Once every player is ready to go, you play the song, receive your placement, and gain your rewards. If you got a new record your song score tier will increase, but elsewise that's it! 
+The first room to the left is the Event Song room. In this room, you can play a band battle live of the event song for points, as well as for song score tier! You enter the room like normal, but once everyone is inside, the event song is immediately chosen! Once every player is ready to go, you play the song, receive your placement, and gain your rewards. If you got a new record your song score tier will increase, but elsewise that's it! _(Keep in mind that you will not get ⭐s for FC/S,SS rank. If you want the ⭐s, you will need to play the song in free live.)_
 
 The second room, dubbed the Music Selection room, is a band battle room where you can't receive a song score tier, and where you get to choose the song you play. Everything else is exactly the same as Event Song rooms, so these rooms should be sought after by those who get tired of playing the same song over and over again. 
 
@@ -148,7 +148,7 @@ Even if you hate the event song, you should play it at least once for the song s
 
 Released almost a whole year after the game's release, this event type is by far the freshest. While this event primarily functions the same as a normal event, the addition of __live trials__ makes it a seperate entity.
 
-### Live Trials
+### Live Trials (WIP)
 
 Live Trials are challenges the player can complete for additional rewards during the event! By clicking the checkmark on the event page, you can see your current set of trials! 
 
