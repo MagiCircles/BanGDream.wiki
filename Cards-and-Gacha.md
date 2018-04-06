@@ -1,9 +1,12 @@
-## What are Cards? (WIP)
+## What are Cards? 
 
 In short, cards are the units that support you during lives. However, there are lots of components and activities revolving around cards. 
 
 ### Elements of a card
 Here is a compiled list of elements in a card.
+
+
+![card example](https://i.imgur.com/H5uM1YZ.png)
 
 |Reference Number|Name|Effect|
 |---------|---------|---------|
@@ -70,7 +73,7 @@ For those of you wanting a numbers run-down on training, check out this chart↓
 Knowing about cards are great, but all of this information is pointless unless you have cards! So, let us go over the ways to get a card.
 
 #### Gifts
-Sometimes in GBP, you will receive cards as a gift! They are usually for special moments, like completing the tutorial, reading a band's story, or for some promotional campaign _(1⭐'s and "promos" fill this category)_.
+Sometimes in GBP, you will receive cards as a gift! They are usually for special moments, like completing the tutorial, reading a band's story, or for some promotional campaign _(1⭐'s and 2⭐'s "promos" fill this category)_.
 #### Events
 This is touched upon some in [Events](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events), but some cards are rewarded to players for their performance during an event! Minus the [first event Kasumi](https://bandori.party/card/601/Kasumi-Toyama-Cool-Cherry-Blossom-Viewing-with-Everyone/) on JP, all of these cards just require you to gain a certain amount of points
 #### Gachas
@@ -78,7 +81,7 @@ The classic staple of mobage games--gachas! We all know how gachas work, so ther
 
 ...Just kidding, we're going to go over gachas.
 
-## What are Gachas? (WIP)
+## What are Gachas? 
 
 A gacha is some kind of container that provides __random__ items in exchange for currency. In terms of Bandori, you can scout in a virtual box that provides a random card in exchange for ⭐'s or special tickets! This act is often called scouting, so we'll use this term for the rest of this section. 
 
@@ -110,7 +113,7 @@ Some gachas have cards available for a limited-time only, while others have card
 
 The is the main gacha box in the game! This is the box where all the new cards go, getting a rate-up for the duration of their respective event. While limited cards leave this box after their featured period is over, permanent cards will stay for all future gachas too! With so many easy ways to scout, these are the most common gacha boxes to scout in. 
 
-#### Rate-Up & Only Gachas
+#### Attribute & Band Only Gachas
 ![Image of Rate Up Gachas](https://i.imgur.com/5eSJ8oc.jpg)
 * Card Types Available: Permanent
 * Featured Cards: A specific attribute and/or band
@@ -122,7 +125,7 @@ These gachas are similar to the main gacha box, with the exception of their spec
 ![Image fo 4star guarantee gacha](https://cdn.discordapp.com/attachments/320395482247462913/427691018494672896/Screenshot_20180326-005105.png)
 * Card Types Available: Permanent
 * Rate-Up: None
-* Scouting: 10 pulls for  2500 __PAID__ ⭐'s
+* Scouting: 10 pull for  2500 __PAID__ ⭐'s
 
 Sometimes when there are special events going on, a 4⭐ guarantee gacha will occur! Minus 1 pull being guaranteed as a 4⭐, these gachas have normal rates. You can only scout once in this gacha per occurence, so nobody gets a ridiculous amount of anyone 4⭐'s from these.
 
@@ -130,24 +133,26 @@ Sometimes when there are special events going on, a 4⭐ guarantee gacha will oc
 ![Temp Image of DreamFest Gacha](https://i.imgur.com/vloRx4b.jpg)
 * Card Types Available: DreamFest and/or Permanent
 * Rate-Up: 6% for a 4⭐, and normal rate-up for featured cards
-* Scouting: 1 pull for 250⭐'s, 10 pulls for 2500⭐'s
+* Scouting: 1 pull for 250⭐'s, 10 pull for 2500⭐'s
 
-Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! They also featured a few cards from the next gacha early, giving players a better chance at some amazing cards. Whether this trend will stay for the next DreamFest is unclear, but the 3% rate-up alone is enough to make players love scouting in these boxes!
+Dream Festival(DreamFest) gachas arrive every few months, with an alluring rate-up for 4⭐'s! These gachas contain all of the cards from the main box at the time, except for the latest DreamFest. The last DreamFest featured 2 new "DreamFest" cards, that are only available during Dream Festivals! Additionally, the gacha featured cards next gacha early, giving players a better chance at the new set. The most recent DreamFest gacha included the past DreamFest exclusive cards as well. 
+
+There are 2 DreamFest boxes: Paid and Unpaid. The Paid DreamFest box requires 2000 Paid ⭐s, and you can only scout in it up to three times. The Unpaid DreamFest box requires 2500 Unpaid ⭐s, and you can scout in it infinitely. Both boxes have the same odds and the same cards. Whether this trend will stay for the next DreamFest is unclear, but the 6% rate-up alone is enough to make players love scouting in these boxes!
 
 #### Miracle Ticket Gacha
 ![Image of Miracle Ticket Gacha](https://cdn.discordapp.com/attachments/420070685151592459/427908247702470668/MIRACLE_TICKET_YAY.jpg)
 * Card Types Available: Permanent
 * Rate-Up: None
-* Scouting: 10 pulls AND a Miracle Ticket for 2500 __PAID__ ⭐'s
+* Scouting: 10 pull AND a Miracle Ticket for 2500 __PAID__ ⭐'s
 
-Introduced during GBP's 1st anniversary, this gacha is basically just a normal 10-pull a special reward--the Miracle Ticket! Players can trade Miracle Tickets in the exchange shop for a permanent 4⭐ of their choosing, making many people's wishes come true. You may only be able to scout in these once per appearance, but many are satisfied just to _finally_ have that one 4⭐.
+Introduced during GBP's 1st anniversary, this gacha is a normal 10-pull a special reward--the Miracle Ticket! Players can trade Miracle Tickets in the exchange shop for a permanent 4⭐ of their choosing, making many people's wishes come true. You may only be able to scout in these once per appearance, but many are satisfied just to _finally_ have that one 4⭐.
 
 #### Golden Ticket Gacha
 ![Image of Golden Ticket Gacha](https://i.imgur.com/Sk1Gs0B.jpg)
 * Card Types Available: Permanent
 * Rate-Up: 90% for a 3⭐, 10% for a 4⭐
-* Scouting: 1 pull for a GACHA TICKET, 10 pulls for 10 GACHA TICKETs
+* Scouting: 1 pull for a GACHA TICKET, 10 pull for 10 GACHA TICKETS
 
-This never-ending gacha features the majority of permanent cards in the game! Every month or so it gets an additon of permanent cards from a few months back, so that you'll always have a chance at some relatively new cards. Since gacha tickets are earned through michelle stickers, this gacha is not scouted in that often, despite its high rates. 
+This never-ending gacha features the majority of permanent cards in the game! Every month or so it gets an additon of permanent cards from a few months back, so that you'll always have a chance at some relatively new cards. Since one gacha tickets takes 300 Michelle stickers, this gacha is not scouted in that often, despite its high rates.   
 
 There are a few other special gacha boxes with their own special conditions, but they're too infrequent to define as a "gacha" type. Every gacha has a short description and showcases every card available with their rates, so with this you should be able to get the gist of what a gacha is. 
