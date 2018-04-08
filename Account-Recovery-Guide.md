@@ -1,6 +1,24 @@
-# OUTDATED. REWORK WIP
+Did you forget your transfer code? Accidentally break your phone in two, and have no way to access your account? If so, we've got you covered!
 
-Did you forget your transfer code? Accidentally break your phone in two, and have no way to access your account? If so, we've got you covered! 
+Currently, the Japanese app and the Worldwide/English app are running on two different versions. Because of this, they have two different Recovery Forms.
+
+# Japanese Version
+There are two places where you can reach the Recovery Form. The first is from the title screen. Follow the screenshots below to navigate through the Support. Upon clicking on the button that says "Data Transfer", it will take you to a Recovery Form that is different from the Worldwide/English Version.  
+![p1](https://i.imgur.com/gJV9aka.png)
+![p2](https://i.imgur.com/i6mlCa5.png)
+![p3](https://i.imgur.com/ouVyL5Y.png)
+
+Alternatively, you can access the Recovery Form from the main menu in game by clicking on [this](https://i.imgur.com/x3hgZUp.png) button in the menu. It will take you to the same thing as the third image from above. 
+
+The following is a translated form of the Recovery Form. Credits to [sakikonishi#7548](https://bandori.party/user/sakikonishi) on Discord for translating the entire form! 
+
+![p1](https://i.imgur.com/A03RINJ.png)
+![p2](https://cdn.discordapp.com/attachments/320395482247462913/432024150065020929/ACCT_ID_2.png)
+![p3](https://i.imgur.com/4q4Bqu0.png)
+![p4](https://i.imgur.com/4VJiDfY.png)
+![final](https://i.imgur.com/FgGTLh0.png)
+
+# Worldwide/English Version (WIP)
 
 The guide that will be presented below is a shortened version of Bandori.Party staff member [Passionate's](https://bandori.party/user/Passionate/) account recovery guide, so please go to the link [HERE](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit#heading=h.pc4zvv8ue1a0) for the full version.
 
