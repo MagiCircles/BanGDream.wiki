@@ -18,64 +18,33 @@ The following is a translated form of the Recovery Form. Credits to [sakikonishi
 ![p4](https://i.imgur.com/4VJiDfY.png)
 ![final](https://i.imgur.com/FgGTLh0.png)
 
-# Worldwide/English Version (WIP)
+# Worldwide/English Version 
 
-The guide that will be presented below is a shortened version of Bandori.Party staff member [Passionate's](https://bandori.party/user/Passionate/) account recovery guide, so please go to the link [HERE](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit#heading=h.pc4zvv8ue1a0) for the full version.
+If you lost your account, then you need to get in contact with CraftEgg. The way to do this is through email! You can find their email by going to "Support" under the main menu and/or title screen (it is the same button provided in the JP guide above.) It will have a few sections completed for you, such as your player name and the version your phone is running on. Alternatively, you can send an email to "bangdreamgbp_support@en.bushiroad.com". However, you will need to fill out the form by hand. Regardless of how you do it, you must fill out AT LEAST the following:
 
-## How to contact CraftEgg
-
-If you lost your account, then you need to get in contact with CraftEgg. The way to do this is through email! You'll need to send an email to "support_gbp@craftegg.co.jp" with as much of the following as possible:
-
-| JAPANESE | ENGLISH |
+| Section | Details |
 |---------|-------------------|
-| 引き継ぎID及びパスワード | Transfer ID + Password |
-| プレイヤー名 | Player ID |
-|ランク|Player Rank|
-|所持スター数|Amount of stars|
-|メインバンドのメンバー|Members on main team (the team that shows up on your profile)|
-|スター購入履歴|Star purchase history- date when purchased especially useful|
-ゲーム内で最後に取った行動|Last thing you did in-game|
-|最後にログインした時間帯|Time you last logged in
-|ご利用当時の機種名【※必須※】|Model of your phone|
-|登録の誕生年月|Birthday (year and month only)|
-|アプリご利用開始日|Start date of account|
-|バンドランクが一番高いバンド名とランク|Highest ranking band|
-|バンド名：|Highest ranking band name|
-|ランク：|Highest ranking band rank|
-|(購入履歴がある場合)レシートメールを添付|Receipts on purchases|
+| Player Name | Your In-Game Name. If you do not know what this is, it is the name you see when you're in Mutli-Lives. The default name is "New Staff". This will be automatically completed if you access the Recovery Form directly from the game. |
+|Player ID|Commonly referred to as Friend ID, this is the ID on your profile that users can use to search you in the "ID Search" to add you as a friend. To find it, go to the main menu>profile>and look for this: ![yes](https://i.imgur.com/pmMJLlq.png)|
+|Details|This is where you will talk about your account in great detail. Include screenshots, things you can remember, anything that can help verify that you are the owner of the account. There is a list below indicating things that are helpful.| 
+|Time of occurrence|Provided in DD/MM/YYYY format, input the date in which you lost the account. If you do not remember the exact date, an approximate is fine.|
+|OS|The PHONE version you are currently running, i.e. iOS 11 or Oreo for Android. This will be automatically completed if you access the Recovery Form directly from the game.|
+|Model|The model of your phone, i.e. iPad Air, Samsung Galaxy s8.|  
+|App Version|The current version of the Bandori app. This will be automatically completed if you access the Recovery Form directly from the game.|
 
-If you have screenshots or any more info you can provide to identify the account, then add that in too. 
+While this is the bare minimum, we ***strongly advise*** that you provide everything you can, such as the amount of Star Gems currently on your account, any Star Gem purchase history, etc:  
 
-Alongside all this info should be two more bullet points after your player name and ID.
+- Transfer ID + Password
+- Player Rank
+- Amount of stars
+- Members on main team (the team that shows up on your profile)
+- Star purchase history- date when purchased especially useful
+- Last thing you did in-game
+- Time you last logged in
+- Birthday (year and month only)
+- Start date of account
+- Highest ranking band (seen from your profile)
+- Highest ranking band rank (numerical value of highest ranking band) 
+- Receipts on purchases
 
-### ■お問い合わせ内容：
-
-The first bullet point is suppose to be you explaining your inquiry. You could google translate what you want to say, or use one of these three suggested phrases:
-
-|Phrase in Japanese|English Translation|
-|---------|-------------------|
-|アカウントをなくしたの。スクリーンショットでてんぷしました。我が証拠ぞうしょゆうけんです。助たすけてもらいありがとう。|I lost my account. I have attached some screenshots. It should prove my ownership of the account, thank you for helping me.|
-|アカウントをなくしたの。アカウント回復フォームを添付しました。助たすけてもらいありがとう。|I lost my account. I have attached an account recovery form. Thank you for helping me.|
-
-### ■発生日時：年　月　日　時　分頃
-The second is the date and time of occurence, so fill that out in the format of Year-Month-Day-Hour-Minute
-
-Once you have all this info, hit send, and wait for a reply.
-
-## Replying
-
-If the info you provided wasn't enough, then they'll likely send a reply asking for more info. Check the phrases up above for guidance, and if they aren't enough, then look towards google translate _(or a fellow Japanese translator, if you know any)_
-
-If you're sending back additional information to help recover your account, we suggest you attach this following phrase: 
-
-|Phrase in Japanese|English Translation|
-|---------|-------------------|
-| 私は要求された情報を添付しました。 あなたの時間をありがとう。|I attached the requested information. Thank you for your time.|
-
-This isn't mandatory, but it makes the email seem like there is a person behind the email instead of just a machine, which we think helps in the account recovery process
-
-## Conclusion
-
-This account recovery guide is just a mini version of an account recovery guide from back when the game started, so it might be lackluster. If you've got any tips on how to improve it, feel free to contanct a Bandori.Party staff member (especially Passionate) with your advice, and we'll see about adding it to this guide.
-
-We hope this guide will help everyone get their accounts back!
+This guide was built off of a shortened version of Bandori.Party staff member [Passionate's](https://bandori.party/user/Passionate/) translated account recovery guide back when Bandori was a Japanese game only. Since then it is now available Worldwide. However, if you would like to see the full guide for one reason or another, please go to the link [HERE](https://docs.google.com/document/d/1ku-rmR3gHxVYqfMQEq1rufUCEq_DXohLnTyf5Lz40ZA/edit#heading=h.pc4zvv8ue1a0) for the full version.
