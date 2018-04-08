@@ -27,7 +27,7 @@ If you lost your account, then you need to get in contact with CraftEgg. The way
 | Player Name | Your In-Game Name. If you do not know what this is, it is the name you see when you're in Mutli-Lives. The default name is "New Staff". This will be automatically completed if you access the Recovery Form directly from the game. |
 |Player ID|Commonly referred to as Friend ID, this is the ID on your profile that users can use to search you in the "ID Search" to add you as a friend. To find it, go to the main menu>profile>and look for this: ![yes](https://i.imgur.com/pmMJLlq.png)|
 |Details|This is where you will talk about your account in great detail. Include screenshots, things you can remember, anything that can help verify that you are the owner of the account. There is a list below indicating things that are helpful.| 
-|Time of occurrence|Provided in DD/MM/YYYY format, input the date in which you lost the account. If you do not remember the exact date, an approximate is fine.|
+|Time of occurrence|Provided in MM/DD/YYYY format, input the date in which you lost the account. If you do not remember the exact date, an approximate is fine.|
 |OS|The PHONE version you are currently running, i.e. iOS 11 or Oreo for Android. This will be automatically completed if you access the Recovery Form directly from the game.|
 |Model|The model of your phone, i.e. iPad Air, Samsung Galaxy s8.|  
 |App Version|The current version of the Bandori app. This will be automatically completed if you access the Recovery Form directly from the game.|
