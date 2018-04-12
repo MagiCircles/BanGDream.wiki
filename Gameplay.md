@@ -2,30 +2,39 @@ At the core of every game is gameplay, and GBP is no different. Thus, let's take
 # Lives (WIP)
 
 ## What are Lives?
-Lives are sequences of gameplay where you tap notes to the beat of a song. Doing your best not to exhaust all of your stamina or break your combo, you build up your overall score one tap at a time!
+Lives are the main form of gameplay where you tap notes to the beat of a song. Do your best and try not to exhaust all of your stamina or break (lose) your combo!
+
+In GBP, you build up your overall score one tap at a time, similar to other rhythm or idol games. As you hit notes consecutively, you'll build up your "combo", which will increase the score you get per tap. There are several note types in GBP, with their features and effects below.
 
 |Note Type|Details|
 |-|-|
 |Tap|A standard tap. Sometimes these come in pairs called "Double-Taps", and sometimes yellow taps called "Skill" notes will activate skills|
 |Hold|Tap and hold for the duration of the green bar. Sometimes these will change lanes too, becoming a "Slide".|
 |Flick|A pink note where you flick the in ANY direction|
+|Skill|A yellow note which will activate a random character's skill when tapped. These notes appear as Tap, Double-Taps, or at the beginning or end of Hold notes.|
 
-Depending on how well you tap each note, you will receive a different "Judgement". From best to worst, there is PERFECT, GREAT, GOOD, BAD, and MISS. These judgements will affect how much score that note contributes _(details in [])_
+Depending on the timing you tap each note, you will receive a different "Judgement" - the more accurately you tap, the better the "Judgement" will be. From best to worst, the judgements are PERFECT, GREAT, GOOD, BAD, and MISS. These judgements will affect how much score that note contributes, and upon getting GOOD, BAD, or MISS judgements, your combo will be reset to 0.
+
+At the start of a live, you will have 1000 Stamina, which acts as "Health" in GBP. When you receive BAD or MISS judgements, your health will decrease based on the judgement and the type of note. Be careful! Once your Stamina reaches 0, you will be "Exhausted", which will either prematurely end the Live, or inflict a heavy penalty to your score gain. The effects of Exhaustion will be discussed in further detail in another section.
+
+Upon completion of a Live, the player will receive various rewards such as gold, shards, crystals, and other goodies, as well as various forms of experience. Each of these rewards will affect the the game in different ways and allow you to do different things with them, so gather as much as you can!
+
+
 
 ## Songs
-Lives are identified by the songs that accompany them! With each song having an EASY, NORMAL, HARD, and EXPERT beatmap with varied difficulties (the yellow music notes), there are many different beatmaps to play! There are also various rewards the player can earn for score and combo on each song, so you're encouraged to try them all out. For more info on all the different songs available and their stats, check out our [Songs](https://bandori.party/songs/) section!
+Lives are identified by the songs that accompany them! With each song having an EASY, NORMAL, HARD, and EXPERT beatmaps with varied difficulties (the yellow music notes, ranges from 5-28), there are many different beatmaps to play! There are also various rewards the player can earn for score and combo on each song, so you're encouraged to try them all out. For more info on all the different songs available and specific details, check out our [Songs](https://bandori.party/songs/) section!
 
 ## Live Rooms
-To perform lives, the player must enter what are known as live rooms! From the There are two live rooms to choose from, each with their own little quirks. 
+To perform lives, the player must enter what are known as live rooms! There are two live rooms to choose from, each with their own little quirks. 
 
 ### Free Live
-Represented by a blue icon in the __Live__ menu, Free Lives are lives you play by yourself. You choose a song, it's difficulty, your team, and tap "ライブスタート!" With your team and it's skills, you get a score, and that's that! While this live room does have lower rewards, its simplicity and lessened internet connection requirements make it a common visit for people wanting to FC songs and get high scores.
+Represented by a blue icon in the __Live__ menu, Free Lives are the single-player mode of GBP, where you play lives by yourself. You choose a song, its difficulty, your team, and tap "ライブスタート!" to start. You play through the song and you get a score - and that's it! While this type of live room has lower rewards than the other room, and it is more difficult to obtain high scores, its simplicity and reduced internet usage/connectivity continue to keep it popular. Because of its simplicity, many people often prefer Free Lives when attempting to Full Combo songs. Free Lives are also the only place the game records high scores - so if you want to show off or display your rhythm gaming prowess, this is the place to go!
 ### Multilive
-Represented by a red icon in the __Live__ menu, Multilive rooms are for lives between multiple players! From the first screen, you can choose to [make your own private multilive](https://bandori.party/wiki/Gameplay#private-multilive-room), or to enter a public multilive! You can decide rather to participate in lives with the daily rate-up or not too _(via the buttons on the top right)_. Depending on your band power, you can enter a ANY, REGULAR _(70000+)_, VETERAN _(120000+)_, or MASTER _(180000+)_ public multilive. 
+Represented by a red icon in the __Live__ menu, Multilive rooms are for lives between multiple players! From the first screen, you can choose to [make your own private multilive](https://bandori.party/wiki/Gameplay#private-multilive-room), or to enter a public multilive! There are multiple types of rooms available for you to enter depending on your total band power - ANY _(no requirement)_, REGULAR _(70000+)_, VETERAN _(120000+)_, or MASTER _(180000+)_ public multilive. You can also choose to participate in a "Daily Rate Up Room", where you can obtain an increased amount of a certain resource.
 
-After entering the room, you'll wait for either all 5 players to enter OR for the room host to press the "Room Start" button, and then you'll be sent to song selection. After everyone picks a song, one of the player's selection will be randomly chosen, and you'll be sent to a screen to choose your difficulty! Once you have your settings, boost usage, etc. all configured, you press START and play the live! 
+After entering the room, you'll wait for either all 5 players to enter OR for the room host to press the "Room Start" button. Once either of the conditions have been fulfilled, you'll be sent to song selection, where you can select the song you want to play. You can select a song by scrolling through the song menu on the left, and select the song by using the pink button on the bottom left (insert the japanese text here pls <3). You can also choose not to select a song and go "Random" by pressing the button beside the pink one (insert japanese text here). After everyone picks a song, one of the player's selection will be randomly chosen, and you'll be sent to a screen to choose your difficulty! On this screen, you can also adjust your settings if needed. Once you have everything figured out, press START and play the live! 
 
-During the live, the majority of play will be the same. However, the center of each player's teams will be the chibis on screen, and only your leader's skill will activate during the song. Also, during one point in the song, a FEVER bar will appear. If each player achieves enough perfects, a FEVER will occur, granting 200% more score per tap for a limited time! Once the song is over, you will see the score accumulated by all the player's combined. There will also be another optional screen you can tap on to see other players' performances, but the rest of the UI will be the same as usual, and when done you'll return to the overworld. 
+During the live, the majority of play will be the same. However, only the "Center" (the middle unit) of each player's band will be displayed on-screen, and only your Center's skill will activate during the song. Also, during the song, a FEVER bar will appear just before the climax of the song. If every player achieves enough PERFECT/GREAT judgements, a FEVER will occur, doubling the score per tap for a limited time! Once the song is over, you will see the score accumulated by all the player's combined. There will also be another optional screen you can tap on to see other players' performances, but the rest of the UI will be the same as usual, and when done you'll return to the overworld. 
 
 With that, you've done a multilive! While multilives are a bit more demanding when it comes to internet, they are good for gaining extra rewards, so they're frequented a lot during events. 
 #### Private multilive room
