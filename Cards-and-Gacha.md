@@ -113,7 +113,7 @@ Some gachas have cards available for a limited-time only, while others have card
 
 The is the main gacha box in the game! This is the box where all the new cards go, getting a rate-up for the duration of their respective event. While limited cards leave this box after their featured period is over, permanent cards will stay for all future gachas too! With so many easy ways to scout, these are the most common gacha boxes to scout in. 
 
-#### Attribute & Band Only Gachas
+#### Attribute & Band Rate-Up/Only Gachas
 ![Image of Rate Up Gachas](https://i.imgur.com/5eSJ8oc.jpg)
 * Card Types Available: Permanent
 * Featured Cards: A specific attribute and/or band
