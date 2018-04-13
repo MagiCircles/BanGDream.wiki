@@ -88,6 +88,6 @@ After constructing a base team, we suggest that you look more closely at the dif
 While the "best" band will be one where all your characters have matching bands and attributes, mixed bands with characters from different bands and/or attributes will often be better due to the fact that most people will not be able to obtain every card. As such, be flexible in band building, and above all, have fun!
 
 # Conclusion
-In the end, Bang Dream! Girl's Band Party! is a game - something that's meant for you to have fun. While our guide gives you a quick introduction to the game and its mechanics, there is so much more for you to explore! If there are any questions, you can always refer back to our FAQ(hyperlink FAQ here), or ask on our [Discord server](https://discord.gg/8wrXKX3)!
+In the end, BanG Dream! Girls Band Party! is a game - something that's meant for you to have fun. While our guide gives you a quick introduction to the game and its mechanics, there is so much more for you to explore! At the same time, no single method of playing is the "correct" way to play, so advance and play at your own pace! If there are any questions, you can always refer back to our FAQ(hyperlink FAQ here), or ask on our [Discord server](https://discord.gg/8wrXKX3)!
 
 Now, go out there as a new staff at CiRCLE Live House, meet the girls, play some lives, and have fun!
