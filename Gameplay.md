@@ -8,9 +8,9 @@ In GBP, you build up your overall score one tap at a time, similar to other rhyt
 
 |Note Type|Details|
 |-|-|
-|Tap|A standard tap. Sometimes these come in pairs called "Double-Taps", and sometimes yellow taps called "Skill" notes will activate skills|
+|Tap|A standard tap. Sometimes these come in pairs called "Double-Taps".|
 |Hold|Tap and hold for the duration of the green bar. Sometimes these will change lanes too, becoming a "Slide".|
-|Flick|A pink note where you flick the in ANY direction|
+|Flick|A pink note where you flick in ANY direction|
 |Skill|A yellow note which will activate a random character's skill (a special ability that every character has; will be explained in more detail in another section) when tapped. These notes appear as Tap, Double-Taps, or at the beginning or end of Hold notes. 6 Skill notes will appear per song.|
 
 Depending on the timing you tap each note, you will receive a different "Judgement" - the more accurately you tap, the better the "Judgement" will be. From best to worst, the judgements are PERFECT, GREAT, GOOD, BAD, and MISS. These judgements will affect how much score that note contributes, and upon getting GOOD, BAD, or MISS judgements, your combo will be reset to 0.
