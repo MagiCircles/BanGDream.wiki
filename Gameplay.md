@@ -76,6 +76,14 @@ There is a band auto-building function in the Japanese version of the game, whic
 
 So what exactly are these "Skills" that were mentioned over and over again? Skills are a special ability that all cards have, which are triggered during Lives upon hitting a skill note. As mentioned above, skill notes are special Tap, Double-Tap, or Hold Notes that will provide a special benefit during the live. Each card has their own skill, with each having unique names, though skill effects are often shared amongst cards. Though skill effects and duration differ based on the type of skill, the basic types of skills are listed below.
 
+|Skill Type|Effect|
+|-|-|
+|Score Up|Increases score per tap for a limited time. Score gained increases based on the character's rarity.|
+|Perfect Lock|Makes all notes better than a certain judgement into PERFECTS for a limited time. Also slightly increases score per tap during this time. The minimum judgement and score gained is based on the character's rarity.|
+|Healing|Restores a certain amount of Stamina. Also slightly increases score per tap for a limited time. Amount healed and score gained is based on the character's rarity.|
+|Score-PL Hybrid|Combines the effects of Score Up and Perfect Lock skills. Similar to a regular Perfect Lock skill, but the minimum judgement is increased by one stage in exchange for a better score increase effect. The minimum judgement and score gained is based on the character's rarity, and this skill is exclusive to characters of rarity 3 and 4.|
+|Score-Heal Hybrid|Combines the effects of Score Up and Healing skills. Similar to a regular Healing skill, but the amount of Stamina restored is decreased in exchange for a better score increase effect. The Stamina restored and score gained is based on the character's rarity. This skill is exclusive to characters of rarity 3 and 4.|
+
 ## Area Items
 What are Area Items? 
 
@@ -84,14 +92,6 @@ Area Items are items that boost the overall power of your band! With the rewards
 After constructing a base team, we suggest that you look more closely at the different cards you have of each band in each attribute. Do you have lots of high-level pure Roselia cards? Or perhaps all your Hello, Happy World! cards are cool? Try building teams like this, and see what you get! After constructing these teams, click the circle in the bottom right _(can also be found on the overworld)_ to set your equipment! You can search through your equipment and manually set what you want to use, or you can automatically let the game do it for you with the top right button - just select which attribute and band you want to focus your boosts on, and the game will set it up for you! After doing this, simply enter the multilive menu to see your real band power. Rinse and repeat this until you get your most powerful band!
 
 While the "best" band will be one where all your characters have matching bands and attributes, mixed bands with characters from different bands and/or attributes will often be better due to the fact that most people will not be able to obtain every card. As such, be flexible in band building, and above all, have fun!
-
-|Skill Type|Effect|
-|-|-|
-|Score Up|Increases score per tap for a limited time. Score gained increases based on the character's rarity.|
-|Perfect Lock|Makes all notes better than a certain judgement into PERFECTS for a limited time. Also slightly increases score per tap during this time. The minimum judgement and score gained is based on the character's rarity.|
-|Healing|Restores a certain amount of Stamina. Also slightly increases score per tap for a limited time. Amount healed and score gained is based on the character's rarity.|
-|Score-PL Hybrid|Combines the effects of Score Up and Perfect Lock skills. Similar to a regular Perfect Lock skill, but the minimum judgement is increased by one stage in exchange for a better score increase effect. The minimum judgement and score gained is based on the character's rarity, and this skill is exclusive to characters of rarity 3 and 4.|
-|Score-Heal Hybrid|Combines the effects of Score Up and Healing skills. Similar to a regular Healing skill, but the amount of Stamina restored is decreased in exchange for a better score increase effect. The Stamina restored and score gained is based on the character's rarity. This skill is exclusive to characters of rarity 3 and 4.|
 
 There are many, many ways to play the game - adjust your band according to your needs! Need the highest score possible? Try a band of scorers or a band with high band power! Having trouble surviving a song? Why not use some healers? Want to Full Combo songs? Some perfect lockers will do the trick! The key to running a successful Live often lies in how you organize your team's band power and skills, so try to get the hang of it as fast as you can!
 
