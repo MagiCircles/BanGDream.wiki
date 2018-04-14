@@ -70,19 +70,7 @@ Band-building for special scenarios such as events is already briefly explained 
 
 To start building your band, click on one of your current band member's icons! A screen with all of your available cards will pop up, where you can select who to swap out. By tapping on a card, you can see the difference between the two cards! Try to find the cards with the greatest overall power, and add them to your team. When doing this, there is one thing to note - a single character cannot be added to a band twice, even if you have two different cards of that girl. For example, if you have [[Matching Scrunchies] Saya](https://bandori.party/card/516/Saaya-Yamabuki-Pure-Matching-Scrunchies/) in your band, you will not be able to add any other Saya cards into your band. You must complete the team completely - if a band is incomplete (has 4 or less members), you will not be able to start any lives.
 
-There is a band auto-building function in the Japanese version of the game, which you can access by pressing the button labelled "(insert japanese text here)", located beneath the left-most member of your band. There, you can set restrictions for the band builder, and based on the restrictions given, the game will create the highest band power band it can make! With this, your team should theoretically have it's highest band power! Nice and simple, right? Not quite. You need to take into consideration Skills and Area Items. 
-
-## Skills
-
-So what exactly are these "Skills" that were mentioned over and over again? Skills are a special ability that all cards have, which are triggered during Lives upon hitting a skill note. As mentioned above, skill notes are special Tap, Double-Tap, or Hold Notes that will provide a special benefit during the live. Each card has their own skill, with each having unique names, though skill effects are often shared amongst cards. Though skill effects and duration differ based on the type of skill, the basic types of skills are listed below.
-
-|Skill Type|Effect|
-|-|-|
-|Score Up|Increases score per tap for a limited time. Score gained increases based on the character's rarity.|
-|Perfect Lock|Makes all notes better than a certain judgement into PERFECTS for a limited time. Also slightly increases score per tap during this time. The minimum judgement and score gained is based on the character's rarity.|
-|Healing|Restores a certain amount of Stamina. Also slightly increases score per tap for a limited time. Amount healed and score gained is based on the character's rarity.|
-|Score-PL Hybrid|Combines the effects of Score Up and Perfect Lock skills. Similar to a regular Perfect Lock skill, but the minimum judgement is increased by one stage in exchange for a better score increase effect. The minimum judgement and score gained is based on the character's rarity, and this skill is exclusive to characters of rarity 3 and 4.|
-|Score-Heal Hybrid|Combines the effects of Score Up and Healing skills. Similar to a regular Healing skill, but the amount of Stamina restored is decreased in exchange for a better score increase effect. The Stamina restored and score gained is based on the character's rarity. This skill is exclusive to characters of rarity 3 and 4.|
+There is a band auto-building function in the Japanese version of the game, which you can access by pressing the button labelled "(insert japanese text here)", located beneath the left-most member of your band. There, you can set restrictions for the band builder, and based on the restrictions given, the game will create the highest band power band it can make! With this, your team should theoretically have it's highest band power! Nice and simple, right? Not quite. You need to take into consideration [Skills](https://bandori.party/wiki/Cards%20and%20Gacha#skills) and Area Items. 
 
 ## Area Items
 What are Area Items? 
