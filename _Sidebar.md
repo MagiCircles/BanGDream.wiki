@@ -1,22 +1,22 @@
-# The Game
+### The Game
 
 - [[Get started with BanG Dream! Girls Band Party|Home]]
 - [[BanG Dream! Girls Band Party Events]]
 - [[Cards and Gacha]]
 - [[Gameplay]]
 
-# Our Activities
+### Our Activities
 
 - [[Battle of the Bands]]
 - [[Rules on Posting Activities]]
 
-# Miscellaneous
+### Miscellaneous
 
 - [[Account Recovery Guide]]
 - [[Translations Hub]]
 
-# API
+### API
 
 - [[BanG Dream! Girls Band API]]
 
-### [Help](https://bandori.party/help/)
+##### [Help](https://bandori.party/help/)
