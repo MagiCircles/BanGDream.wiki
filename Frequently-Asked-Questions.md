@@ -15,7 +15,7 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 * These are obtainable via rare drops by playing in lives. Additionally, they can be bought from the badge exchange shop for events, earned via event points, or exchanged in the Michelle seal shop (HIGHLY not recommended). 
 
 **I keep pulling in gachas, but I never get any good cards. Why?** 
-* Just a stroke of bad luck. Don't worry, we've had our times of bad luck as well. Sorry this happened to you, but all you can do is just keep on scouting in hopes of a brand new 4 :star:!
+* Just a stroke of bad luck. Don't worry, we've had our times of bad luck as well. Sorry this happened to you, but all you can do is just keep on scouting in hopes of a brand new 4 ⭐️ !
 
 **What are leaks? When do they come? Where can I see them?**
 * Leaks are information that we get prior to their release in-game. This can be for the next event, the next gacha cards, and even upcoming songs! For example, our dataminers typically know what the next cards are approximately 4 hours before the event starts. We make posts about said leaks on our [Twitter](https://twitter.com/BandoriParty). We don't have an exact time when they come - it varies with whatever CraftEgg does. You can find the full art, stats, skills, and more about each card leaks 30 minutes after they are leaked on our twitter by going to our [Cards section](https://bandori.party/cards).
@@ -31,7 +31,7 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 
 **How can I get more star gems? Is there a difference between paid/unpaid star gems?** 
 * There are many ways to get more star gems. The most common way to farm stars is by participating in events, daily log-ins, random special log-in bonuses, FC'ing songs on Hard AND Expert, and S and SS score. 
-* Paid stars and unpaid stars are similar, but paid stars can be used in paid-only gachas, as well as for daily 60 :star: scouts! Additionally, paid stars will be used first if you have both. After using paid stars, the game will switch to unpaid stars. 
+* Paid stars and unpaid stars are similar, but paid stars can be used in paid-only gachas, as well as for daily 60 ⭐️  scouts! Additionally, paid stars will be used first if you have both. After using paid stars, the game will switch to unpaid stars. 
 
 **Why is there only a 2 day period of downtime between events?**
 * We don't know, it was an executive decision from CraftEgg. However, it is likely to keep the game lively, so that those who don't like playing without incentive don't have to wait for too long. We're just as tired as you guys are 😅 
