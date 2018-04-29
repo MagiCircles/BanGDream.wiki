@@ -4,6 +4,7 @@
 - [[BanG Dream! Girls Band Party Events]]
 - [[Cards and Gacha]]
 - [[Gameplay]]
+- [[Frequently Asked Questions]]
 
 ### Our Activities
 
