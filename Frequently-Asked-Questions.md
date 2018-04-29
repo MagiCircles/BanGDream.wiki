@@ -1,6 +1,6 @@
 WIP.
 
-Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) is a list of items in the game. Familiarize yourself with these items in order to 
+Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yAF52sAKaPrmT-Y0e0K2AMPY/view) is a list of items in the game. Familiarize yourself with these items so you understand the basic elements of the game. 
 
 What are these attributes? What do they mean?
 * Attributes are a trait given to cards. With this attribute, they are able to be enhanced by certain attribute-specific equipment. A common feature rhythm games have is that they have attributes that correspond with songs. That is not the case in Bandori, however having the same attribute in your team may help boost your team score. They also are able to give boosts in attribute-specific events! Learn more about optimizing attributes [here](https://bandori.party/wiki/Gameplay)
