@@ -9,7 +9,7 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 * You can connect your account to Game Center or Google Play, but it is purely for achievements. If you want to safely secure your account, you need to use transfer codes. If you link your account and then delete the game, you will lose the account. Reinstalling the app will take you to a completely new account, instead of logging back into your account, even if you have it linked to your Game Center/Google Play account. 
 
 **What is the best way to play Bandori?**
-*  The best way to play Bandori is however you want to! If you like just occasionally playing a song or two, then go do that! However, if you prefer to top 10 every event, or to collect every card in the game, that's fine too. It also doesn't matter if you play with your thumbs, your fingers, or even if you play with your toes. As long as you're hitting the notes and playing well, it works. The best way to play is YOUR way to play :sunglasses: 
+*  The best way to play Bandori is however you want to! If you like just occasionally playing a song or two, then go do that! However, if you prefer to top 10 every event, or to collect every card in the game, that's fine too. It also doesn't matter if you play with your thumbs, your fingers, or even if you play with your toes. As long as you're hitting the notes and playing well, it works. The best way to play is YOUR way to play 😎 
 
 **How do I get Miracle Crystals/Pink Teardrop looking thing?**
 * These are obtainable via rare drops by playing in lives. Additionally, they can be bought from the badge exchange shop for events, earned via event points, or exchanged in the Michelle seal shop (HIGHLY not recommended). 
