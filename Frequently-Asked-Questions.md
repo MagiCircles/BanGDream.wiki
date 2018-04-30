@@ -31,7 +31,7 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 
 **How can I get more star gems? Is there a difference between paid/unpaid star gems?** 
 * There are many ways to get more star gems. The most common way to farm stars is by participating in events, daily log-ins, random special log-in bonuses, FC'ing songs on Hard AND Expert, and S and SS score. 
-* Paid stars and unpaid stars are similar, but paid stars can be used in paid-only gachas, as well as for daily 60 ⭐️ scouts! Additionally, paid stars will be used first if you have both. After using paid stars, the game will switch to unpaid stars. 
+* Paid stars and unpaid stars are similar, but paid stars can be used in paid-only gachas, as well as for daily 60 ⭐️ scouts! Additionally, when using stars, unpaid stars will be used first if you have both (except in paid-only gachas). Paid stars will only be used after unpaid stars have been depleted.
 
 **Why is there only a 2 day period of downtime between events?**
 * We don't know, it was an executive decision from CraftEgg. However, it is likely to keep the game lively, so that those who don't like playing without incentive don't have to wait for too long. We're just as tired as you guys are 😅 
