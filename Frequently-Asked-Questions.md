@@ -45,3 +45,5 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 **Can I sell cards I don't need/want?** 
 * No. Fortunately, Bandori does not have a limit as to how many cards you can have in your member's box, so you don't need to worry about making space for new cards. Regardless of whether you like a card or not, it's stuck with you. CraftEgg just wants you to love all of the girls! 
 
+**How can I unlock more songs?**
+* You can get more songs by purchasing them in CiRCLE using the Rainbow Teardrops, leveling up each band, and by simply waiting. Typically there are 1-2 new songs released per event. For those playing WW Bandori, please note that the song pool is quite diminished compared to the JP song pool!
