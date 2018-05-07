@@ -21,7 +21,10 @@ Before reading, [here](https://docs.google.com/document/d/12KJG1uLtVt2eQ2bau2_yA
 * Leaks are information that we get prior to their release in-game. This can be for the next event, the next gacha cards, and even upcoming songs! For example, our dataminers typically know what the next cards are approximately 4 hours before the event starts. We make posts about said leaks on our [Twitter](https://twitter.com/BandoriParty). We don't have an exact time when they come - it varies with whatever CraftEgg does. You can find the full art, stats, skills, and more about each card leaks 30 minutes after they are leaked on our twitter by going to our [Cards section](https://bandori.party/cards).
 
 **Follow up questions: what are the next leaks/girls for the next gacha? What is the next event? What band is next? Is there any specific patterns to the gacha?**
-* We have no idea whatsoever who the next cards are, what the next event is, etc. While Bandori follows an attribute pattern (Pure > Cool > Happy > Powerful), there are instances when they have switched up the norm. 
+* We have no idea whatsoever who the next cards are, what the next event is, etc for JP. While Bandori follows an attribute pattern (Pure > Cool > Happy > Powerful), there are instances when they have switched up the norm. WW events will follow JP. 
+
+**When will _insert event/gacha name here_ come to WW?**
+* It will be a year & 1-2 weeks after the event has happened on JP. For example, our very first [event](https://bandori.party/event/2/SAKURA-BLOOMING-PARTY/) started on March 24th, 2017 on JP. The same event started on April 5th, 2018 on EN. 
 
 **What attribute and girls are rate up for the current event?** 
 * To see what attribute and girls are rate up for the current event, either read the rules for the event OR check out the [Event page](https://bandori.party/wiki/BanG%20Dream!%20Girls%20Band%20Party%20Events) on our wiki!
