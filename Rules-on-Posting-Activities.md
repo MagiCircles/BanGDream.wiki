@@ -23,7 +23,7 @@ Rudeness will only be warned, and users are expected to apologize. However, ther
 We will consider "discourse posting" as apart of harassment/rudeness at varying degrees. From overseeing our sister sites, we thought it best to nip this problematic and upsetting vernacular in the bud.
 On this site, the term 'discourse' will be defined as the following:
 * Intentionally posting memes/images/text to upset a significant or particular part of the fanbase.
-* Harmful "unpopular opinion" posts. (Example: "Unpopular Opinion but Lisa is a sh*tty character!")
+* Harmful "unpopular opinion" posts. (Example: "Unpopular Opinion but Lisa is a sh*tty character!" -- No basis or intelligible discussion)
 * Discussion that leads to no conclusion and ends up in hate-posts toward characters or individual users because of said discussion.
 * Debate on sexual intention/sexualization of characters in official art, fan works, etc.
 
