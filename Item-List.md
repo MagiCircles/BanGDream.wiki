@@ -4,54 +4,54 @@ Bandori has lots of items, so here's a list of them!
 # Currency
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|Stars||Scout cards. Refill boosts. Continue a failed attempt of a song|∞|Stories. Character Memorials. Event & Mission Rewards. Clear EX or Hard w/ 200 Combo+Achieve Song Score S or SS|
-|Boosts||Increase live rewards gain. Increase event point gain|1x, 2x, 3x|Refill with star gems+Regeneration over Time+Leveling|
-|Gold||Purchase items|∞|Live Rewards. Event Rewards. Event shop purchase|
+|Stars|![stars](https://i.imgur.com/MZIkKVc.png)|Scout cards. Refill boosts. Continue a failed attempt of a song|∞|Stories. Character Memorials. Event & Mission Rewards. Clear EX or Hard w/ 200 Combo+Achieve Song Score S or SS|
+|Boosts|![boosts](https://i.imgur.com/UWhsHm4.png)|Increase live rewards gain. Increase event point gain|1x, 2x, 3x|Refill with star gems+Regeneration over Time+Leveling|
+|Gold|![gold](https://i.imgur.com/v4NvYXz.png)|Purchase items|∞|Live Rewards. Event Rewards. Event shop purchase|
 
 # Tickets
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
+|-|![small exp ticket](https://i.imgur.com/h9DKJKt.png)|To award cards exp|-|-|
+|-|![medium exp ticket](https://i.imgur.com/4wfWoRx.png)|To award cards exp|-|-|
+|-|![large exp ticket](https://i.imgur.com/eOIuj3B.png)|To award cards exp|-|-|
+|-|![ex-large exp ticket](https://i.imgur.com/X7AFgHf.png)|To award cards exp|-|-|
+|-|![small sl exp ticket](https://i.imgur.com/FPrgtYe.png)|To award cards skill exp|-|-|
+|-|![medium sl exp ticket](https://i.imgur.com/JU1wZN6.png)|To award cards skill exp|-|-|
+|-|![large sl exp ticket](https://i.imgur.com/mYXrWgc.png)|To award cards skill exp|-|-|
+|-|![ex-large sl exp ticket](https://i.imgur.com/4MODyHt.png)|To award cards skill exp|-|-|
+|-|![single scout ticket](https://i.imgur.com/XrKIcpN.png)|-|-|-|
+|-|![3*+ scout ticket](https://i.imgur.com/B4Ng4yr.png)|-|-|-|
 
 # Gems
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
+|-|![small pure gem](https://i.imgur.com/aEbzFMK.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![small cool gem](https://i.imgur.com/weEVGiK.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![small happy gem](https://i.imgur.com/KbFEIYx.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![small powerful gem](https://i.imgur.com/UJ2y61y.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![medium pure gem](https://i.imgur.com/CsyNGqR.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
+|-|![medium cool gem](https://i.imgur.com/UEGSY2l.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
+|-|![medium happy gem](https://i.imgur.com/MQYM0hg.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![medium powerful gem](https://i.imgur.com/AC7sPxv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![large pure gem](https://i.imgur.com/Mtuxc0T.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
+|-|![large cool gem](https://i.imgur.com/uoL21e7.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![large happy gem](https://i.imgur.com/FpXQUjv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![large powerful gem](https://i.imgur.com/g2yOglv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
 
 # Event
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
+|-|![pure token](https://i.imgur.com/tHZnhGm.png)|-|-|-|
+|-|![cool token](https://i.imgur.com/6SBYCX6.png)|-|-|-|
+|-|![happy token](https://i.imgur.com/5fGTHSy.png)|-|-|-|
+|-|![powerful token](https://i.imgur.com/1lcC9Dp.png)|-|-|-|
+|-|![CP](https://i.imgur.com/9ijC5ac.png)|-|-|-|
 
 # Other
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
-|-|-|-|-|-|
+|-|![pink crystal](https://i.imgur.com/52CHSXB.png)|-|-|-|
+|-|![song crystal](https://i.imgur.com/AltqQvw.png)|-|-|-|
+|-|![michelle cookie](https://i.imgur.com/uLIW35z.png)|-|-|-|
+|-|![small boost can](https://i.imgur.com/NTyJkzi.png)|-|-|-|
+|-|![large boost can](https://i.imgur.com/tCGU7FA.png)|-|-|-|
