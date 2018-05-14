@@ -12,7 +12,7 @@ Here are the values that we use when calculating, **sorted by highest priority f
 | Attribute | ✅/❌ | If you select a preferred attribute, the cards with that attribute will show up first. |
 | Skill value | Number | If you select a preferred skill, a value will be calculated to determine how good is the card for this skill, and the cards with the highest value will show up first. See below. |
 | Skill type | ![Score up, Life recovery, Perfect lock](https://i.imgur.com/n40y23b.png) | If you select a preferred skill, the cards with that skill (as main, not side) will show up first. |
-| Overall statistics | Number | The Performance, Technique and Visual statistics points will be summed into a single, overall value, and the cards with the highest value will show up first. Points will correspond to either points at max level or points at max level when trained, depending on whether or not you added this card to your collection as "trained". |
+| Overall statistics | Number | The Performance, Technique and Visual statistics points will be summed into a single, overall value, and the cards with the highest value will show up first. Points will correspond to either points at max level or points at max level when trained, depending on whether or not you added this card to your collection as "trained". In other words, because we don't know the exact level your card is at, we always assume you leveled your cards to the max possible at trained/untrained status. |
 
 ### How do we calculate the value of a card's skill?
 
