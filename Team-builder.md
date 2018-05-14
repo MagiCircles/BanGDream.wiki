@@ -32,4 +32,6 @@ Here are the values that we use when calculating, **sorted by highest priority f
 
         BAD = 4, GOOD = 3, GREAT = 2.
 
+    Note: Side skills are also taken into account when calculating the skill value.
+
 3. We **multiply** previously calculated values for real duration and main value of skill.
