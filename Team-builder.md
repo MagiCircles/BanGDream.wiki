@@ -24,7 +24,7 @@ Here are the values that we use when calculating, **sorted by highest priority f
 2. We then calculate the **main value of skill**:
     - *Score up*: The percentage value.
 
-        If the score up skill is special (based on stamina or limited to PERFECT notes), we reduce this value to 80%.
+        If the score up skill is special (based on stamina or limited to PERFECT notes), we reduce this value to 80% (default) or the value you entered in "How often do you hit PERFECT notes?" and "How often is your life above 900?".
 
     - *Life recovery*: The stamina value.
 
