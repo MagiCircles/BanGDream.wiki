@@ -15,6 +15,7 @@
 
 - [[Account Recovery Guide]]
 - [[Translations Hub]]
+- [[Team builder]]
 
 ### API
 
