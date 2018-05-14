@@ -4,7 +4,7 @@
 
 Your cards are sorted by a bunch of values. These values are determined by what you want to prioritize when building your team.
 
-Here are the values that we use when calculating, sorted by highest priority first:
+Here are the values that we use when calculating, **sorted by highest priority first**:
 
 | Value | Type | How is the value calculated? |
 |-------|------|------------------------------|
