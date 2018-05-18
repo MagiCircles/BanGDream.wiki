@@ -11,16 +11,16 @@ Bandori has lots of items, so here's a list of them!
 # Tickets
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|![small exp ticket](https://i.imgur.com/h9DKJKt.png)|To award cards exp|-|-|
-|-|![medium exp ticket](https://i.imgur.com/4wfWoRx.png)|To award cards exp|-|-|
-|-|![large exp ticket](https://i.imgur.com/eOIuj3B.png)|To award cards exp|-|-|
-|-|![ex-large exp ticket](https://i.imgur.com/X7AFgHf.png)|To award cards exp|-|-|
-|-|![small sl exp ticket](https://i.imgur.com/FPrgtYe.png)|To award cards skill exp|-|-|
-|-|![medium sl exp ticket](https://i.imgur.com/JU1wZN6.png)|To award cards skill exp|-|-|
-|-|![large sl exp ticket](https://i.imgur.com/mYXrWgc.png)|To award cards skill exp|-|-|
-|-|![ex-large sl exp ticket](https://i.imgur.com/4MODyHt.png)|To award cards skill exp|-|-|
-|-|![single scout ticket](https://i.imgur.com/XrKIcpN.png)|-|-|-|
-|-|![3*+ scout ticket](https://i.imgur.com/B4Ng4yr.png)|-|-|-|
+|-|![small exp ticket](https://i.imgur.com/h9DKJKt.png)|To award cards exp|500 XP|Live reward|
+|-|![medium exp ticket](https://i.imgur.com/4wfWoRx.png)|To award cards exp|2000 XP|Live reward|
+|-|![large exp ticket](https://i.imgur.com/eOIuj3B.png)|To award cards exp|5000 XP|Live reward, Event shop purchase|
+|-|![ex-large exp ticket](https://i.imgur.com/X7AFgHf.png)|To award cards exp|10000 XP|Event reward, Event shop purchase, Event item gacha reward|
+|-|![small sl exp ticket](https://i.imgur.com/FPrgtYe.png)|To award cards skill exp|1 Skill XP|Event reward|
+|-|![medium sl exp ticket](https://i.imgur.com/JU1wZN6.png)|To award cards skill exp|5 Skill XP|Event reward|
+|-|![large sl exp ticket](https://i.imgur.com/mYXrWgc.png)|To award cards skill exp|30 Skill XP _(If a Character-Specific Skill Ticket, amount is doubled for specified character)_|Event reward, Event shop purchase, Event item gacha reward|
+|-|![ex-large sl exp ticket](https://i.imgur.com/4MODyHt.png)|To award cards skill exp|100 Skill XP|Event Reward|
+|-|![single scout ticket](https://i.imgur.com/XrKIcpN.png)|-|N/A|Michelle Sticker Shop|
+|-|![3*+ scout ticket](https://i.imgur.com/B4Ng4yr.png)|-|N/A|Campaign|
 
 # Gems
 |Name|Image|Purpose|Values|Methods of Obtainment|
