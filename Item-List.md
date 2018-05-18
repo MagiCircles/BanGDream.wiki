@@ -19,33 +19,33 @@ Bandori has lots of items, so here's a list of them!
 |-|![medium sl exp ticket](https://i.imgur.com/JU1wZN6.png)|To award cards skill exp|5 Skill XP|Event reward|
 |-|![large sl exp ticket](https://i.imgur.com/mYXrWgc.png)|To award cards skill exp|30 Skill XP _(If a Character-Specific Skill Ticket, amount is doubled for specified character)_|Event reward, Event shop purchase, Event item gacha reward|
 |-|![ex-large sl exp ticket](https://i.imgur.com/4MODyHt.png)|To award cards skill exp|100 Skill XP|Event Reward|
-|-|![single scout ticket](https://i.imgur.com/XrKIcpN.png)|-|N/A|Michelle Sticker Shop|
-|-|![3*+ scout ticket](https://i.imgur.com/B4Ng4yr.png)|-|N/A|Campaign|
+|-|![single scout ticket](https://i.imgur.com/XrKIcpN.png)|Scout once|N/A|Michelle Sticker Shop|
+|-|![3⭐+ scout ticket](https://i.imgur.com/B4Ng4yr.png)|Scout a 3⭐+ card from 3⭐+ Gacha|N/A|Campaign|
 
 # Gems
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|![small pure gem](https://i.imgur.com/aEbzFMK.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![small cool gem](https://i.imgur.com/weEVGiK.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![small happy gem](https://i.imgur.com/KbFEIYx.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![small powerful gem](https://i.imgur.com/UJ2y61y.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![medium pure gem](https://i.imgur.com/CsyNGqR.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
-|-|![medium cool gem](https://i.imgur.com/UEGSY2l.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
-|-|![medium happy gem](https://i.imgur.com/MQYM0hg.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![medium powerful gem](https://i.imgur.com/AC7sPxv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![large pure gem](https://i.imgur.com/Mtuxc0T.png)|Purchase band/area items, Unlock card stories, Train cards|-|-|
-|-|![large cool gem](https://i.imgur.com/uoL21e7.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![large happy gem](https://i.imgur.com/FpXQUjv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
-|-|![large powerful gem](https://i.imgur.com/g2yOglv.png)|Purchase band/area items, Unlock card stories, Train card|-|-|
+|-|![small pure gem](https://i.imgur.com/aEbzFMK.png)|Purchase band/area items, Unlock card stories, Train card|Pure|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![small cool gem](https://i.imgur.com/weEVGiK.png)|Purchase band/area items, Unlock card stories, Train card|Cool|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![small happy gem](https://i.imgur.com/KbFEIYx.png)|Purchase band/area items, Unlock card stories, Train card|Happy|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![small powerful gem](https://i.imgur.com/UJ2y61y.png)|Purchase band/area items, Unlock card stories, Train card|Powerful|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![medium pure gem](https://i.imgur.com/CsyNGqR.png)|Purchase band/area items, Unlock card stories, Train cards|Pure|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![medium cool gem](https://i.imgur.com/UEGSY2l.png)|Purchase band/area items, Unlock card stories, Train cards|Cool|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![medium happy gem](https://i.imgur.com/MQYM0hg.png)|Purchase band/area items, Unlock card stories, Train card|Happy|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![medium powerful gem](https://i.imgur.com/AC7sPxv.png)|Purchase band/area items, Unlock card stories, Train card|Powerful|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![large pure gem](https://i.imgur.com/Mtuxc0T.png)|Purchase band/area items, Unlock card stories, Train cards|Pure|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![large cool gem](https://i.imgur.com/uoL21e7.png)|Purchase band/area items, Unlock card stories, Train card|Cool|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![large happy gem](https://i.imgur.com/FpXQUjv.png)|Purchase band/area items, Unlock card stories, Train card|Happy|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
+|-|![large powerful gem](https://i.imgur.com/g2yOglv.png)|Purchase band/area items, Unlock card stories, Train card|Powerful|Live reward, Michelle sticker purchase, Event reward, Event shop purchase|
 
 # Event
 |Name|Image|Purpose|Values|Methods of Obtainment|
 |-|-|-|-|-|
-|-|![pure token](https://i.imgur.com/tHZnhGm.png)|-|-|-|
-|-|![cool token](https://i.imgur.com/6SBYCX6.png)|-|-|-|
-|-|![happy token](https://i.imgur.com/5fGTHSy.png)|-|-|-|
-|-|![powerful token](https://i.imgur.com/1lcC9Dp.png)|-|-|-|
-|-|![CP](https://i.imgur.com/9ijC5ac.png)|-|-|-|
+|-|![pure token](https://i.imgur.com/tHZnhGm.png)|Purchase things in the event shop|Pure Event|Live plays during a Normal/Live Try Pure event|
+|-|![cool token](https://i.imgur.com/6SBYCX6.png)|Purchase things in the event shop|Cool Event|Live plays during a Normal/Live Try Cool event|
+|-|![happy token](https://i.imgur.com/5fGTHSy.png)|Purchase things in the event shop|Happy Event|Live plays during a Normal/Live Try Happy event|
+|-|![powerful token](https://i.imgur.com/1lcC9Dp.png)|Purchase things in the event shop|Powerful Event|Live plays during a Normal/Live Try Powerful event|
+|-|![CP](https://i.imgur.com/9ijC5ac.png)|Play event songs|Challenge Event|Live plays during an event, Visit Event Page Once|
 
 # Other
 |Name|Image|Purpose|Values|Methods of Obtainment|
