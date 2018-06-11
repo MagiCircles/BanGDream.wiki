@@ -1,3 +1,5 @@
+⚠️ This documentation has been entirely written by an external contributor. We DO NOT maintain it and we do not guarantee that it is up-to-date. Additionally, because it's currently a beta API, any endpoint or field can change at any time without prior notice. We do plan to provide a stable and fully documented API in the future. Follow [magicircles_dev](https://twitter.com/magicircles_dev) for developers' updates.
+
 # Welcome
 If you're a developer and you would like to get the cards of the game in a convenient format, we provide a public REST API to get the cards and members!
 
