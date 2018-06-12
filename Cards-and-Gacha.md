@@ -1,3 +1,9 @@
+__Quick Access__ 
+
+🎴 __[Cards](https://bandori.party/wiki/Cards-and-Gacha#what-are-cards)__ : [Elements](https://bandori.party/wiki/Cards-and-Gacha#elements-of-a-card) | [Practicing](https://bandori.party/wiki/Cards%20and%20Gacha#practicing) | [Skills](https://bandori.party/wiki/Cards%20and%20Gacha#skills) | [Training](https://bandori.party/wiki/Cards%20and%20Gacha#training) | [Obtainment](https://bandori.party/wiki/Cards-and-Gacha#obtaining-cards) 
+
+🗃 __[Gacha](https://bandori.party/wiki/Cards%20and%20Gacha#what-are-gachas)__ : [How-to](https://bandori.party/wiki/Cards%20and%20Gacha#navigating--using-the-gacha-page) | [Types](https://bandori.party/wiki/Cards%20and%20Gacha#gacha-box-types)
+
 ## What are Cards? 
 
 In short, cards are the units that support you during lives. However, there are lots of components and activities revolving around cards. 
