@@ -5,6 +5,7 @@
 - [[Cards and Gacha]]
 - [[Gameplay]]
 - [[Frequently Asked Questions]]
+- [[Any problem with the game?|Problem with the game]]
 
 ### Our Activities
 
