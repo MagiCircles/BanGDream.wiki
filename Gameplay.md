@@ -20,7 +20,7 @@ At the start of a live, you will have 1000 Stamina, which acts as "Health" in GB
 Upon completion of a Live, the player will receive various rewards such as gold, shards, crystals, and other goodies, as well as various forms of experience. Each of these rewards will affect the the game in different ways and allow you to do different things with them, so gather as much as you can!
 
 ## Songs
-Lives are identified by the songs that accompany them! With each song having an EASY, NORMAL, HARD, and EXPERT beatmaps with varied difficulties (the yellow music notes, ranges from 5-28), there are many different beatmaps to play! There are also various rewards the player can earn for score and combo on each song, so you're encouraged to try them all out. For more info on all the different songs available and specific details, check out our [Songs](https://bandori.party/songs/) section!
+Lives are identified by the songs that accompany them! With each song having an EASY, NORMAL, HARD, EXPERT, & SPECIAL beatmaps with varied difficulties (the yellow music notes, ranges from 5-28), there are many different beatmaps to play! There are also various rewards the player can earn for score and combo on each song, so you're encouraged to try them all out. For more info on all the different songs available and specific details, check out our [Songs](https://bandori.party/songs/) section!
 
 ## Live Rooms
 To perform lives, the player must enter what are known as live rooms! There are two live rooms to choose from, each with their own little quirks. 
@@ -36,7 +36,6 @@ Represented by a red icon in the __Live__ menu, Multilive rooms are for lives be
 |Regular|70000+|
 |Veteran|120000+|
 |Master|180000+|
-
 
 After entering the room, you'll wait for either all 5 players to enter OR for the room host to press the "Room Start" button. Once either of the conditions have been fulfilled, you'll be sent to song selection, where you can select the song you want to play. You can select a song by scrolling through the song menu on the left, and select the song by using the pink button on the bottom right (決定 in JP). You can also choose not to select a song and go "Random" by pressing the button beside the pink one (おまかせ in JP). After everyone picks a song, one of the player's selection will be randomly chosen, and you'll be sent to a screen to choose your difficulty! On this screen, you can also adjust your settings if needed. Once you have everything figured out, press START and play the live! 
 
