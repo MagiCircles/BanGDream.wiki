@@ -19,7 +19,7 @@ The Battle of the Bands is a special event hosted by the staff of Bandori.Party 
 BoBv4 will be split up into 2 sections: Missions and Battles. Both of these have been integral aspects in previous BoBs, however we’re revamping both this time around! Our focus will shift from playing matches (aka Battles) to completing Missions! You are not required to participate in both Missions and Battles, however you must participate in at least one.
 Both Missions and Battles will give you points that will add up to create your band’s total points! The band that gets the most points from both aspects will be the winner of BoBv4!
 
-[Read more about Missions!]() | [Read more about Battles!]()
+[Read more about Missions!](https://bandori.party/wiki/Battle-of-the-Bands#missions) | [Read more about Battles!](https://bandori.party/wiki/Battle-of-the-Bands#battles)
 
 ## Missions
 Introduced in BoBv2, Missions are one way to gain points for your band! The IE team (the staff in charge of missions) assigns groupies challenges each day in #missions_info, and upon completion they are awarded points for your band!
