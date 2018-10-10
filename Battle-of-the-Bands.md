@@ -71,9 +71,6 @@ These missions are the same as Regular Group missions, except that these mission
 ### Non-Bandori Missions
 These missions will allow you to get points for your team without having to play lives in the game itself! As for what the missions are… it’s a secret! You’ll have to wait and see each day what special missions are in store for you!
 
-## How is this judged?
-The scoring system is based off a “Perfect Million” scoring system, where each player will be scored out of one million points based on their performance. More details and formulas are available here. Players will also receive bonuses to their score based on their chosen difficulty and combo.
-
 ## How to submit missions?
 Have one of the participants of the mission go to #[your team name]_missions_submissions, and make a post with the following: 
 
