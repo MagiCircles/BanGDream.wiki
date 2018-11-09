@@ -43,3 +43,10 @@ All artwork not made by yourself MUST be correctly sourced to the original artis
 Commercial transactions are prohibited anywhere on the site. Users are expected to take this off-site and not involve the Bandori.Party site with their dealings. This is defined as selling, and/or trading of goods and services. Users will have their activity deleted and will receive the standard message from our system as a reminder. Consistent commercial posts will result in account restriction. It is OK for you to redirect someone if they ask where to purchase official merchandised goods that support the *BanG Dream!* Franchise. It is also okay to post about the upcoming goods and discussing splitting or purchasing, as long as the arrangements are made off of the site.
 
 The exchange of accounts is strictly prohibited. This is against Bandori’s Terms of Service (along with most games in general), and as such, will not be tolerated. You can ask for help in these matters or make suggestions, but all specifics must be done outside.
+
+***
+
+See also:
+
+- [What should I do if I see something I don't like?](https://bandori.party/help/Report)
+- [How to block someone?](https://bandori.party/help/Block)
