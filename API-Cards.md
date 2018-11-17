@@ -24,6 +24,10 @@
 |                    | ``technique_min``           |   Int  |                                    3123                                   |
 |                    | ``technique_max``           |   Int  |                                    6163                                   |
 |                    | ``technique_trained_max``   |   Int  |                                    9493                                   |
+|                    | ``visual_min``           |   Int  |                                    3177                                   |
+|                    | ``visual_max``           |   Int  |                                    6259                                   |
+|                    | ``visual_trained_max``   |   Int  |                                    9640                                   |
+|                    | ``cameo_members``   |   Array  |                                    [6,7]                                   |
 ## Methods
 ### Get the list of cards
 `GET http://bandori.party/api/cards/`
