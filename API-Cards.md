@@ -28,6 +28,15 @@
 |                    | ``visual_max``           |   Int  |                                    6259                                   |
 |                    | ``visual_trained_max``   |   Int  |                                    9640                                   |
 |                    | ``cameo_members``   |   Array  |                                    [6,7]                                   |
+|                    | ``i_side_skill_type``   |   String  |                                    null                                   |
+|                    | ``skill_template``   |   String  |                                    For the next {duration} seconds, score of all notes boosted by +{percentage}%  |
+|                    | ``skill_variables``   |   JSONObject  |                 {"duration":5,"percentage":60.0}                                  |
+|                    | ``side_skill_template``   |   String  |                                    null                                   |
+|                    | ``side_skill_variables``   |   String |                                \<Missing\>  |
+|                    | ``full_skill``   |   String  |                                    For the next 5 seconds, score of all notes boosted by +60.0%                                 |
+|                    | ``release_date``   |   String  |                                    2017-03-16                                   |
+|                    | ``is_original``   |   Boolean |                                true |
+|                    | ``is_promo``   |   Boolean |                                false |
 ## Methods
 ### Get the list of cards
 `GET http://bandori.party/api/cards/`
