@@ -11,7 +11,7 @@
 
 - [[Battle of the Bands]]
 - [[Rules on Posting Activities]]
-- [[Ban Appeal Form]]
+- [[Discord Ban Appeal Form]]
 
 ### Miscellaneous
 
