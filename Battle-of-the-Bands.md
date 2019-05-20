@@ -1,6 +1,8 @@
 # Battle of the Bands Homepage
 Welcome to our landing page for our event, "Battle of the Bands"! The schedule at which we hold these are a little irregular, but we try to host them during break times around school schedules for younger players, and peak times of work requests off for the older! You can follow our [Twitter](http://www.twitter.com/BandoriParty) for the most recent updates, and when we announce a new one you'll catch it! There is also a [discord server](https://discord.gg/8wrXKX3) for our community, so come hang out!
 
+## As of 2019, we will no longer be hosting Battle of the Bands. 
+
 ### Past Winners
 **Battle of the Bands: Round 1** // Held May 19-21, 2017
 * Pastel*Palettes [2610 Total Points]
@@ -10,6 +12,9 @@ Welcome to our landing page for our event, "Battle of the Bands"! The schedule a
 
 **Battle of the Bands: Round 3** // Held February 9th thru February 17th, 2018
 * Afterglow [9189 Total Points]
+
+**Battle of the Bands: Round 4** // Held October 26th thru November 4th, 2018
+* Poppin' Party [25159 Total Points]
 
 ## General Outline
 The Battle of the Bands is a special event hosted by the staff of Bandori.Party and other community members! After filling out the [sign-up sheet](https://goo.gl/forms/zzJ3kp3SgdnAvOHB2), @Server Event Staff will assign you to a team based off of personal preference, skill level, and availability. You will be placed into your bands prior to the start of the BoB (Battle of the Bands), and then the event will commence! Through Battles and Missions,  you’ll earn points for the team you’re representing! Once everything is over, the final results will be calculated, rewards will be handed out, and that’s that! Sounds simple, right?
