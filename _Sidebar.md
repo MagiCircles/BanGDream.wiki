@@ -11,6 +11,7 @@
 
 - [[Battle of the Bands]]
 - [[Rules on Posting Activities]]
+- [[Ban Appeal Form]]
 
 ### Miscellaneous
 
