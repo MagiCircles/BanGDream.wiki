@@ -1,7 +1,5 @@
 Did you forget your transfer code? Accidentally break your phone in two, and have no way to access your account? If so, we've got you covered!
 
-Currently, the Japanese app and the Worldwide/English app have the same Recovery Form system.
-
 # Japanese Version
 There are two places where you can reach the Recovery Form. The first is from the title screen. Follow the screenshots below to navigate through the Support. Upon clicking on the button that says "Data Transfer", it will take you to the Recovery Form.  
 ![p1](https://i.imgur.com/SFEYcnv.jpg)
@@ -10,7 +8,13 @@ There are two places where you can reach the Recovery Form. The first is from th
 
 Alternatively, you can access the Recovery Form from the main menu in game by clicking on [this](https://i.imgur.com/x3hgZUp.png) button in the menu. It will take you to the same thing as the third image from above. 
 
-See below for the translation of the form. 
+# Filling Out the Form
+The Recovery Form has become more simplified since it was last updated. The following is a translated version of the guide as of Version 3.4.0 on the Japanese Version. 
+![guide](https://i.imgur.com/teU9bI0.png)
+
+
+***
+ 
 
 # Worldwide/English Version 
 Accessing the Recovery Form is similar on the Worldwide server as well: 
