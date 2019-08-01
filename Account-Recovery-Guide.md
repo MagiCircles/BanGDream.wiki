@@ -10,7 +10,7 @@ Alternatively, you can access the Recovery Form from the main menu in game by cl
 
 # Filling Out the Form
 The Recovery Form has become more simplified since it was last updated. The following is a translated version of the guide as of Version 3.4.0 on the Japanese Version. 
-![guide](https://i.imgur.com/teU9bI0.png)
+![guide](https://i.imgur.com/CYibjZt.png)
 
 
 ***
