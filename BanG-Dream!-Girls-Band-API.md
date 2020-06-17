@@ -30,3 +30,18 @@ The guaranteed JSON fields are marked with :white_check_mark:. You can consider 
 2. **[[Members|API Members]]**
    - [Objects](//bandori.party/help/API-Members#objects)
    - [Methods](//bandori.party/help/API-Members#methods)
+3. **[[Events|API Events]]**
+   - [Objects](https://github.com/MagiCircles/BanGDream/wiki/API-Events#events-endpoint)
+   - [Methods](https://github.com/MagiCircles/BanGDream/wiki/API-Events#methods)
+4. **[[Items|API Items]]**
+   - [Objects](https://github.com/MagiCircles/BanGDream/wiki/API-Items#items-endpoint)
+   - [Methods](https://github.com/MagiCircles/BanGDream/wiki/API-Items#methods)
+5. **[[Costumes|API Costumes]]**
+   - [Objects](https://github.com/MagiCircles/BanGDream/wiki/API-Costumes#costumes-endpoint)
+   - [Methods](https://github.com/MagiCircles/BanGDream/wiki/API-Costumes#methods)
+5. **[[Assets|API Assets]]**
+   - [Objects](https://github.com/MagiCircles/BanGDream/wiki/API-Assets#assets-endpoint)
+   - [Methods](https://github.com/MagiCircles/BanGDream/wiki/API-Assets#methods)
+5. **[[Areaitems|API Areaitems]]**
+   - [Objects](https://github.com/MagiCircles/BanGDream/wiki/API-Areaitems#areaitems-endpoint)
+   - [Methods](https://github.com/MagiCircles/BanGDream/wiki/API-Areaitems#methods)
