@@ -36,7 +36,15 @@ For this site, the term “spam” will be defined as:
 In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offences will be applicable to account restriction.
 
 # Regarding Artwork
-All artwork not made by yourself MUST be correctly sourced to the original artist. We have a **Zero Tolerance** policy for unsourced and stolen artwork. If you use official Bandori images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own art work, be sure to link all information about exchanging money or goods off of the site.
+All artwork not made by yourself **must** be correctly sourced to the original artist. We have a **zero tolerance** policy for unsourced and stolen artwork. This does not apply to official BanG Dream! images as they are pulled from official sources.
+
+Examples of unsourced artwork include:
+* Any type of fanart (irregardless of whether it is BanG Dream!-related) that do not contain a link to either the original artist or a post by the artist within the activity post;
+* Any unsourced fanart drawn by Osamu Nobusawa/Canvas2929 which has **only** been uploaded to his Twitter account, @Canvas2929, and not retweeted or reposted by the official BanG Dream! social media accounts;
+* Any content made using Picrew that **does not** link back to the original Picrew used within the activity post; and
+* Any AI-generated art. This is a Circles-wide policy.
+
+If you wish to advertise commissions for your work, all information regarding exchanging money or goods must be linked off-site.
 
 
 # Transactions
